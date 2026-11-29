@@ -1,6 +1,6 @@
 ; ACP observing plan -- Nieves Observatory
-; Generated 2026-11-28 11:08 PST
-; Observing window starts 2026-11-28 18:12 PST  (LST 22:53:00)
+; Generated 2026-11-29 11:08 PST
+; Observing window starts 2026-11-29 18:12 PST  (LST 22:56:57)
 ; Targets sorted by RA from the western horizon eastward.
 
 #AUTOFOCUS
@@ -103,14 +103,6 @@ Neptune
 #filter r'
 Saturn
 #WAITINLIMITS 60
-
-; Galaxy  mag 8.1  size 7.74'
-#posang 0
-#count 1,1,1,1
-#interval 600,600,600,600
-#binning 1,1,1,1
-#filter r',g',i',z'
-M 32
 
 ; Galaxy  mag 3.4  size 177.83'  Andromeda Galaxy
 #posang 0
@@ -418,6 +410,14 @@ NGC 4567
 #binning 1,1,1,1
 #filter r',g',i',z'
 NGC 4568
+
+; Galaxy  mag 8.6  size 8.45'  Sombrero Galaxy
+#posang 0
+#count 1,1,1,1
+#interval 600,600,600,600
+#binning 1,1,1,1
+#filter r',g',i',z'
+M 104
 
 ; Galaxy  mag 9.2  size 14.45'  Whale Galaxy
 #posang 0
