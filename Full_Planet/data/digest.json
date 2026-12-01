@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-30T09:04:45.028627+00:00",
-  "generated_human": "30 November 2026, 09:04 UTC",
-  "total_items": 130,
+  "generated": "2026-12-01T09:04:05.074915+00:00",
+  "generated_human": "01 December 2026, 09:04 UTC",
+  "total_items": 134,
   "channels": [
     {
       "key": "ai",
@@ -9,6 +9,38 @@
       "tagline": "AI put to work in science and engineering — new materials, proteins, medicines, and discoveries.",
       "accent": "#5AA9E6",
       "items": [
+        {
+          "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+          "source": "ScienceDaily",
+          "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device.",
+          "published": "2026-12-01T00:06:49+00:00",
+          "regional": false
+        },
+        {
+          "title": "Here’s what you need to know about AI’s potential threat to encryption",
+          "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+          "source": "MIT Technology Review",
+          "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here.",
+          "published": "2026-11-30T16:40:30+00:00",
+          "regional": false
+        },
+        {
+          "title": "AI learns from us. How can we learn from AI?",
+          "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+          "source": "MIT Technology Review",
+          "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science.",
+          "published": "2026-11-30T10:00:00+00:00",
+          "regional": false
+        },
+        {
+          "title": "Inside the global effort to make sense of AI’s massive Riemann proof",
+          "link": "https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof",
+          "source": "Science (AAAS)",
+          "summary": "How an ad hoc alliance of mathematicians raced to verify and prune its 17 million lines of code",
+          "published": "2026-11-30T03:00:00+00:00",
+          "regional": false
+        },
         {
           "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
           "link": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
@@ -74,36 +106,44 @@
           "regional": false
         },
         {
-          "title": "Dueling claims of Riemann hypothesis proofs emerge",
-          "link": "https://www.scientificamerican.com/article/dueling-claims-of-riemann-hypothesis-proofs-emerge/",
-          "source": "Scientific American",
-          "summary": "Mere hours after a blockbuster announcement of an AI-assisted solution to the most famous problem in math, a second claim has emerged",
-          "published": "2026-11-20T20:40:00+00:00",
-          "regional": false
+          "title": "Huawei Cloud brings Ascend 950 AI computing service to overseas markets",
+          "link": "https://technode.com/2026/12/01/huawei-cloud-brings-ascend-950-ai-computing-service-to-overseas-markets/",
+          "source": "TechNode",
+          "summary": "Huawei Cloud’s Ascend 950 computing cluster service became commercially available to overseas customers on November 30, extending access to its AI infrastructure beyond China.",
+          "published": "2026-12-01T06:58:05+00:00",
+          "regional": true
         },
         {
-          "title": "What the Riemann hypothesis proof really means about AI and the future",
-          "link": "https://www.scientificamerican.com/article/what-the-riemann-hypothesis-proof-really-means-about-ai-and-the-future/",
-          "source": "Scientific American",
-          "summary": "A human-AI team may have solved the biggest problem in math. But will it change anything for the rest of us?",
-          "published": "2026-11-20T18:10:00+00:00",
-          "regional": false
+          "title": "DeepSeek recruits for office and computer-use AI agent teams",
+          "link": "https://technode.com/2026/12/01/deepseek-recruits-for-office-and-computer-use-ai-agent-teams/",
+          "source": "TechNode",
+          "summary": "DeepSeek is recruiting staff for office and computer-use AI agent teams in Hangzhou and Beijing, with openings for both interns and full-time employees.",
+          "published": "2026-12-01T06:55:31+00:00",
+          "regional": true
         },
         {
-          "title": "The AI ‘supertelescope’ that could transform the universe",
-          "link": "https://www.scientificamerican.com/article/the-ai-supertelescope-that-could-transform-the-universe/",
-          "source": "Scientific American",
-          "summary": "Astronomers want to combine data from three new giant telescope surveys into a fourth virtual observatory",
-          "published": "2026-11-19T14:00:00+00:00",
-          "regional": false
+          "title": "Are excavators and mining trucks becoming robots? SANY wants to give construction machinery an AI brain",
+          "link": "https://technode.com/2026/12/01/are-excavators-and-mining-trucks-becoming-robots-sany-wants-to-give-construction-machinery-an-ai-brain/",
+          "source": "TechNode",
+          "summary": "What if excavators no longer needed human operators in their cabins, mining trucks could navigate routes and transport materials on their own, and dozens of machines at a construction site could work together like a…",
+          "published": "2026-12-01T02:18:28+00:00",
+          "regional": true
         },
         {
-          "title": "Ancient Maya site uncovered with ‘vibe archaeology’ ignites firestorm over AI in science",
-          "link": "https://www.scientificamerican.com/article/ancient-maya-site-uncovered-with-vibe-archaeology-ignites-firestorm-over-ai-in-science/",
-          "source": "Scientific American",
-          "summary": "Contrary to online claims, AI did not discover an ancient Maya site. But it did spark a clash over how the technology should be used in science",
-          "published": "2026-11-19T11:00:00+00:00",
-          "regional": false
+          "title": "AI ROI targets likely to elude over half of Indian CIOs in 2027: Forrester",
+          "link": "https://www.thehindu.com/business/Industry/ai-roi-targets-likely-to-elude-over-half-of-indian-cios-in-2027-forrester/article71761637.ece",
+          "source": "The Hindu",
+          "summary": "The report identifies 10 trends expected to shape India’s technology landscape, with enterprise modernisation, autonomous AI agents and financial services emerging as major areas of transformation.",
+          "published": "2026-11-30T17:01:22+00:00",
+          "regional": true
+        },
+        {
+          "title": "Why monetisation remains the missing piece in AI growth story",
+          "link": "https://www.scmp.com/business/markets/article/3376310/why-monetisation-remains-missing-piece-ai-growth-story",
+          "source": "South China Morning Post",
+          "summary": "Amid the artificial intelligence race between the US and China, the monetisation of AI – rather than infrastructure buildout or adoption – will be the key focus for markets in 2027, according to asset manager Amundi.",
+          "published": "2026-11-30T10:30:19+00:00",
+          "regional": true
         },
         {
           "title": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
@@ -111,38 +151,6 @@
           "source": "South China Morning Post",
           "summary": "Fresh off a strong Hong Kong trading debut, mainland Chinese chip packaging specialist Xinde Semiconductor is betting that tightening US export controls and booming artificial intelligence hardware demand will help it…",
           "published": "2026-11-29T13:00:11+00:00",
-          "regional": true
-        },
-        {
-          "title": "[Global Finance Awards] Mirae Asset Securities strengthens consumer protection with AI-driven innovation",
-          "link": "https://www.koreaherald.com/article/10952942",
-          "source": "The Korea Herald",
-          "summary": "Mirae Asset Securities is stepping up efforts to protect investors and build customer trust by strengthening its consumer protection framework, introducing artificial intelligence-powered monitoring systems and…",
-          "published": "2026-11-29T07:17:40+00:00",
-          "regional": true
-        },
-        {
-          "title": "[Global Finance Awards] Kakao Bank drives growth with AI innovation, global expansion",
-          "link": "https://www.koreaherald.com/article/10952934",
-          "source": "The Korea Herald",
-          "summary": "Kakao Bank is accelerating its transformation into a digital bank powered by artificial intelligence while expanding its international footprint, combining record customer engagement with technological innovation and a…",
-          "published": "2026-11-29T07:14:08+00:00",
-          "regional": true
-        },
-        {
-          "title": "GS lays first stone of Asia's biggest AI data center campus",
-          "link": "https://www.koreaherald.com/article/10952880",
-          "source": "The Korea Herald",
-          "summary": "GS Group has broken ground on an artificial intelligence data center campus in Donghae, Gangwon Province, forming the first phase of plans to turn Korea into a premier artificial intelligence hub.",
-          "published": "2026-11-29T06:03:16+00:00",
-          "regional": true
-        },
-        {
-          "title": "Lee vows all-out efforts to lead AI race at data center groundbreaking in Gangwon",
-          "link": "https://www.koreaherald.com/article/10952453",
-          "source": "The Korea Herald",
-          "summary": "President Lee Jae Myung pledged Saturday to mobilize all government resources to make South Korea a leading country in the global artificial intelligence race, as he attended a groundbreaking ceremony for GS Group's AI…",
-          "published": "2026-11-28T05:06:25+00:00",
           "regional": true
         },
         {
@@ -176,14 +184,6 @@
           "summary": "Minds by Animoca Brands, an agentic artificial intelligence platform created by the Web3 firm, is riding on Hong Kong’s push to turn automated agents into everyday shopping tools, piloting live transactions on Visa’s…",
           "published": "2026-11-21T02:30:05+00:00",
           "regional": true
-        },
-        {
-          "title": "AI100 Report: AI has entered the mainstream and is reshaping society",
-          "link": "https://www.mpg.de/27078596/ai100-report-ai-has-entered-the-mainstream-and-is-reshaping-society",
-          "source": "Max Planck Society",
-          "summary": "Generative AI is transforming science, industry, and society while raising urgent questions about governance and public participation.",
-          "published": "2026-11-09T23:00:00+00:00",
-          "regional": true
         }
       ]
     },
@@ -193,6 +193,14 @@
       "tagline": "New molecules, metals, and polymers for cleaner energy, water, and air.",
       "accent": "#E8A13A",
       "items": [
+        {
+          "title": "This bullet-stopping metal foam could make cars dramatically safer",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+          "source": "ScienceDaily",
+          "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs.",
+          "published": "2026-11-30T12:45:40+00:00",
+          "regional": false
+        },
         {
           "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
           "link": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
@@ -338,12 +346,36 @@
           "regional": false
         },
         {
-          "title": "A quantum breakthrough makes light behave like both a solid and a liquid",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261105224536.htm",
-          "source": "ScienceDaily",
-          "summary": "Scientists have observed a bizarre quantum state of matter that combines the structure of a crystal with the frictionless flow of a liquid, all at room temperature.",
-          "published": "2026-11-09T11:19:39+00:00",
-          "regional": false
+          "title": "Novelis supplies recycled aluminum for Hyundai’s next-generation vehicles",
+          "link": "https://www.koreaherald.com/article/10955733",
+          "source": "The Korea Herald",
+          "summary": "Novelis, a global aluminum rolling and recycling company, said Tuesday it supplied aluminum sheets containing approximately 75 percent recycled material for Hyundai Motor Group’s Study Car 2.0, a research vehicle…",
+          "published": "2026-12-01T08:16:29+00:00",
+          "regional": true
+        },
+        {
+          "title": "Unique alloy-design approach overcomes performance trade-off in aluminum-foil anodes",
+          "link": "https://sj.jst.go.jp/news/202612/n1201-02k.html",
+          "source": "Science Japan",
+          "summary": "To achieve higher energy densities in lithium-ion batteries, researchers are developing high-capacity alloy-based anodes as alternatives to conventional graphite anodes.",
+          "published": "2026-12-01T06:23:57+00:00",
+          "regional": true
+        },
+        {
+          "title": "Samsung SDI develops tech to boost sodium battery cycle life 18-fold",
+          "link": "https://www.koreaherald.com/article/10955247",
+          "source": "The Korea Herald",
+          "summary": "Samsung SDI said Tuesday it developed a new coating technology that extends the lifespan of anode-free sodium metal batteries about 18-fold, addressing a major barrier to their commercialization.",
+          "published": "2026-12-01T04:06:07+00:00",
+          "regional": true
+        },
+        {
+          "title": "Seoul stocks open higher on US tech gains",
+          "link": "https://www.koreaherald.com/article/10954803",
+          "source": "The Korea Herald",
+          "summary": "South Korean stocks opened higher Tuesday, tracking overnight gains on Wall Street led by artificial intelligence and semiconductor shares.",
+          "published": "2026-12-01T00:36:28+00:00",
+          "regional": true
         },
         {
           "title": "Seoul stocks jump over 6% on tech rally, market support fund hopes",
@@ -351,6 +383,14 @@
           "source": "The Korea Herald",
           "summary": "South Korean shares rallied Monday as a gain in semiconductor shares and hopes for the activation of a stock market stabilization fund boosted investor sentiment. The Korean won weakened against the US dollar.",
           "published": "2026-11-30T07:06:05+00:00",
+          "regional": true
+        },
+        {
+          "title": "Stabilization fund hopes push Kospi up 6%, but foreign banks flag risks",
+          "link": "https://www.koreaherald.com/article/10954181",
+          "source": "The Korea Herald",
+          "summary": "The Kospi surged 6.21 percent to close at 5,221.17 points on Monday, as gains in US technology and semiconductor stocks last week and expectations that a 10.76 trillion won ($8.1 billion) market stabilization fund here…",
+          "published": "2026-11-30T06:22:51+00:00",
           "regional": true
         },
         {
@@ -367,38 +407,6 @@
           "source": "The Hindu",
           "summary": "India imports most of the chips it uses, which are inputs for almost every manufactured product; semiconductors are seen as a matter of national and economic security and the Semicon India programme has approved 12…",
           "published": "2026-11-29T16:55:44+00:00",
-          "regional": true
-        },
-        {
-          "title": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
-          "link": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap",
-          "source": "South China Morning Post",
-          "summary": "Fresh off a strong Hong Kong trading debut, mainland Chinese chip packaging specialist Xinde Semiconductor is betting that tightening US export controls and booming artificial intelligence hardware demand will help it…",
-          "published": "2026-11-29T13:00:11+00:00",
-          "regional": true
-        },
-        {
-          "title": "China’s tech ambitions to stay on track despite Shanghai party chief’s ouster: analysts",
-          "link": "https://www.scmp.com/tech/big-tech/article/3375938/chinas-tech-ambitions-stay-track-despite-shanghai-party-chiefs-ouster-analysts",
-          "source": "South China Morning Post",
-          "summary": "The ousting of Shanghai Communist Party chief Chen Jining, a prominent technocrat who championed the city’s artificial intelligence and semiconductor sectors, could heighten scrutiny of state-backed tech investments,…",
-          "published": "2026-11-26T13:00:14+00:00",
-          "regional": true
-        },
-        {
-          "title": "Huawei forms patent teams for chips and AI, eyeing ecosystem to rival Nvidia",
-          "link": "https://www.scmp.com/tech/big-tech/article/3375756/huawei-forms-patent-teams-chips-and-ai-eyeing-ecosystem-rival-nvidia",
-          "source": "South China Morning Post",
-          "summary": "Huawei Technologies has established dedicated patent teams for semiconductors and artificial intelligence as it seeks to establish an overseas foothold for a computing ecosystem to rival Nvidia’s.",
-          "published": "2026-11-25T10:30:07+00:00",
-          "regional": true
-        },
-        {
-          "title": "Nvidia faces further blow after shock US export permit data release: analysts",
-          "link": "https://www.scmp.com/tech/big-tech/article/3375287/nvidia-faces-further-blow-after-shock-us-export-permit-data-release-analysts",
-          "source": "South China Morning Post",
-          "summary": "US lawmakers have thrown the cross-border semiconductor trade into fresh turmoil after releasing confidential licensing records showing Washington approved the sale of nearly 880,000 advanced AI chips to Chinese tech…",
-          "published": "2026-11-21T01:00:13+00:00",
           "regional": true
         },
         {
@@ -425,6 +433,14 @@
       "tagline": "Engineered organisms and programmed DNA — cells built for computing, data storage, and chemical synthesis.",
       "accent": "#5FBF9B",
       "items": [
+        {
+          "title": "AIDS Day: from a cancer drug to CRISPR, science still hunts a true HIV cure",
+          "link": "https://www.thehindu.com/sci-tech/science/aids-day-from-a-cancer-drug-to-crispr-science-still-hunts-a-true-hiv-cure/article71757337.ece",
+          "source": "The Hindu",
+          "summary": "Antiretroviral therapy remains our greatest, and to date only, success against HIV. It is not a cure in the true sense of the word but it is by no means a trivial achievement either.",
+          "published": "2026-11-29T11:02:41+00:00",
+          "regional": true
+        },
         {
           "title": "DREADD: Chinese scientists have started testing daring brain therapy",
           "link": "https://www.thehindu.com/sci-tech/science/dreadd-chinese-scientists-have-started-testing-daring-brain-therapy/article71757188.ece",
@@ -482,19 +498,35 @@
           "regional": false
         },
         {
+          "title": "Samsung SDI develops tech to boost sodium battery cycle life 18-fold",
+          "link": "https://www.koreaherald.com/article/10955247",
+          "source": "The Korea Herald",
+          "summary": "Samsung SDI said Tuesday it developed a new coating technology that extends the lifespan of anode-free sodium metal batteries about 18-fold, addressing a major barrier to their commercialization.",
+          "published": "2026-12-01T04:06:07+00:00",
+          "regional": true
+        },
+        {
+          "title": "Hyundai Engineering targets 250,000 EV chargers by 2035",
+          "link": "https://www.koreaherald.com/article/10955244",
+          "source": "The Korea Herald",
+          "summary": "Hyundai Engineering has set out a goal to operate 250,000 electric vehicle chargers by 2035, consolidating Hyundai Motor Group's charging operations under the E-pit brand as it seeks to expand beyond infrastructure into…",
+          "published": "2026-12-01T03:59:48+00:00",
+          "regional": true
+        },
+        {
+          "title": "Who pays to keep small irrigation schemes running? Insights from Mozambique and Tanzania",
+          "link": "https://theconversation.com/who-pays-to-keep-small-irrigation-schemes-running-insights-from-mozambique-and-tanzania-296176",
+          "source": "The Conversation",
+          "summary": "Deciding who pays for operation and maintenance, and how costs are determined, must happen before irrigation schemes are put in place.",
+          "published": "2026-11-30T13:29:33+00:00",
+          "regional": true
+        },
+        {
           "title": "New method predicts tunnel water inflow from groundwater pathway dimensionality",
           "link": "https://sj.jst.go.jp/news/202611/n1130-02k.html",
           "source": "Science Japan",
           "summary": "During tunnel excavation, groundwater can flow into the tunnel, making it necessary to predict inflow rates in advance and implement countermeasures such as grouting.",
           "published": "2026-11-30T05:44:21+00:00",
-          "regional": true
-        },
-        {
-          "title": "HD Hydrogen secures W400b in state-backed investment",
-          "link": "https://www.koreaherald.com/article/10953932",
-          "source": "The Korea Herald",
-          "summary": "HD Hydrogen, a fuel cell and water electrolysis specialist under HD Korea Shipbuilding & Offshore Engineering, said Monday it has secured 400 billion won ($298.7 million) ininvestment through South Korea’s National…",
-          "published": "2026-11-30T04:30:00+00:00",
           "regional": true
         },
         {
@@ -554,11 +586,27 @@
       "accent": "#F0894E",
       "items": [
         {
+          "title": "Hubble Studies Galaxy Similar to Milky Way",
+          "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+          "source": "NASA",
+          "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026.",
+          "published": "2026-11-30T16:16:57+00:00",
+          "regional": false
+        },
+        {
           "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
           "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
           "source": "NASA",
           "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services…",
           "published": "2026-11-29T20:17:39+00:00",
+          "regional": false
+        },
+        {
+          "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+          "source": "ScienceDaily",
+          "summary": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate.",
+          "published": "2026-11-29T12:55:28+00:00",
           "regional": false
         },
         {
@@ -722,27 +770,11 @@
           "regional": false
         },
         {
-          "title": "NASA’s CHAPEA Mars crew finally emerges after more than a year in isolation",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261109205406.htm",
-          "source": "ScienceDaily",
-          "summary": "After more than a year of simulated life on Mars, four NASA volunteers have finally emerged from isolation, bringing a remarkable space exploration experiment to an end.",
-          "published": "2026-11-10T05:00:41+00:00",
-          "regional": false
-        },
-        {
-          "title": "NASA offers $500,000 to develop next-generation electric rocket engines",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261109205404.htm",
-          "source": "ScienceDaily",
-          "summary": "NASA is putting $500,000 on the line in a new competition to accelerate the development of advanced electric rocket engines for satellites and future space exploration. The AMPERE Challenge will reward up to two U.S.",
-          "published": "2026-11-10T02:36:21+00:00",
-          "regional": false
-        },
-        {
-          "title": "NASA reveals bold new plan to return astronauts to the Moon in 2028",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261108233054.htm",
-          "source": "ScienceDaily",
-          "summary": "NASA has revealed an accelerated plan to land astronauts on the Moon in 2028, with SpaceX and Blue Origin developing competing lunar landers and a crucial orbital test scheduled for 2027.",
-          "published": "2026-11-09T09:13:28+00:00",
+          "title": "Hera spacecraft in ‘rectangular orbit’ around target asteroids",
+          "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-spacecraft-in-rectangular-orbit-around-target-asteroids",
+          "source": "ESA",
+          "summary": "The European Space Agency’s Hera mission for planetary defence has arrived at its target asteroids. Positioned just 30-25 km away from the binary Didymos system, the small-car-sized spacecraft has commenced its ‘early…",
+          "published": "2026-11-11T13:00:00+00:00",
           "regional": false
         },
         {
@@ -802,6 +834,14 @@
           "regional": true
         },
         {
+          "title": "NASA’s Voyager 1 reaches one light-day from Earth on November 18: What does it mean?",
+          "link": "https://www.thehindu.com/sci-tech/science/voyager-1-reaches-one-light-day-from-earth-on-november-18-what-it-means-nasa-latest-news/article71704297.ece",
+          "source": "The Hindu",
+          "summary": "NASA’s Voyager 1, humanity’s farthest spacecraft, is about to reach one light-day from Earth, more than 16 billion miles away; Know what it means",
+          "published": "2026-11-24T08:46:48+00:00",
+          "regional": true
+        },
+        {
           "title": "Japan-Europe spacecraft BepiColombo begins orbit of Mercury, with a glitch reported",
           "link": "https://www.thehindu.com/sci-tech/science/japan-europe-spacecraft-bepicolombo-begins-orbit-of-mercury-with-a-glitch-reported/article71733234.ece",
           "source": "The Hindu",
@@ -815,14 +855,6 @@
           "source": "The Hindu",
           "summary": "Pakistani payload specialist Zeeshan Ali's participation is ‌part of bilateral cooperation under Beijing’s ‌Belt ⁠and Road Initiative",
           "published": "2026-11-24T04:22:29+00:00",
-          "regional": true
-        },
-        {
-          "title": "How did ISRO pick astronaut candidates for the Gaganyaan mission?",
-          "link": "https://www.thehindu.com/sci-tech/science/how-did-isro-pick-astronaut-candidates-for-the-gaganyaan-mission/article71707743.ece",
-          "source": "The Hindu",
-          "summary": "As India embarks on its first manned space mission, developing indigenous capabilities in crew selection and training not only lays the foundation for sustained space activities but also gives an impetus to…",
-          "published": "2026-11-18T12:10:13+00:00",
           "regional": true
         }
       ]
@@ -938,6 +970,14 @@
           "regional": false
         },
         {
+          "title": "Listen to the sounds of a baby star as it explodes into life",
+          "link": "https://www.scientificamerican.com/article/listen-to-the-sounds-of-a-baby-star-as-it-explodes-into-life/",
+          "source": "Scientific American",
+          "summary": "NASA just released a new album of sounds created from observations of stellar formation",
+          "published": "2026-11-22T11:00:00+00:00",
+          "regional": false
+        },
+        {
           "title": "A giant star swallowed another star. James Webb reveals the aftermath",
           "link": "https://www.sciencedaily.com/releases/2026/11/261120075556.htm",
           "source": "ScienceDaily",
@@ -946,27 +986,19 @@
           "regional": false
         },
         {
+          "title": "Weirdly accelerating space rock keeps puzzling astronomers",
+          "link": "https://www.scientificamerican.com/article/weirdly-accelerating-space-rock-keeps-puzzling-astronomers/",
+          "source": "Scientific American",
+          "summary": "The strange “dark comet” 1998 KY26 is moving in a way scientists have yet to fully understand. A Japanese space probe was set to visit in 2031, but engine trouble will prevent that encounter, leaving the mystery unsolved",
+          "published": "2026-11-21T12:00:00+00:00",
+          "regional": false
+        },
+        {
           "title": "Two massive stars may be secretly feeding the Milky Way’s supermassive black hole",
           "link": "https://www.sciencedaily.com/releases/2026/11/261119194605.htm",
           "source": "ScienceDaily",
           "summary": "Astronomers have traced mysterious gas clouds near the Milky Way's central supermassive black hole to a massive pair of stars whose colliding winds appear to create dense clumps of material.",
           "published": "2026-11-20T05:41:16+00:00",
-          "regional": false
-        },
-        {
-          "title": "Astronomers just witnessed a dying star gobble up its neighbor in real time",
-          "link": "https://www.scientificamerican.com/article/astronomers-just-witnessed-a-dying-star-gobble-up-its-neighbor-in-real-time/",
-          "source": "Scientific American",
-          "summary": "The stellar collision of a dying star with its smaller companion may have left behind a single, rejuvenated remnant, astronomers say",
-          "published": "2026-11-19T17:00:00+00:00",
-          "regional": false
-        },
-        {
-          "title": "The AI ‘supertelescope’ that could transform the universe",
-          "link": "https://www.scientificamerican.com/article/the-ai-supertelescope-that-could-transform-the-universe/",
-          "source": "Scientific American",
-          "summary": "Astronomers want to combine data from three new giant telescope surveys into a fourth virtual observatory",
-          "published": "2026-11-19T14:00:00+00:00",
           "regional": false
         },
         {
@@ -1030,7 +1062,7 @@
           "link": "https://www.thehindu.com/news/national/arunachal-pradesh/anini-observatory-northeast-first-astro-tourism-arunachal-pradesh/article71759539.ece",
           "source": "The Hindu",
           "summary": "Set against the backdrop of the Matu Waterfall, Anini’s new observatory aims to put Arunachal Pradesh on India’s astro-tourism map while introducing visitors to the wonders of its dark skies",
-          "published": "2026-11-30T07:17:49+00:00",
+          "published": "2026-12-01T06:52:03+00:00",
           "regional": true
         },
         {
