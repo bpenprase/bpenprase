@@ -67,7 +67,7 @@ body {
   margin: 0 auto;
   padding: 20px 16px 28px;
   display: grid;
-  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1fr) 320px;
+  grid-template-columns: var(--c1, minmax(0, 0.82fr)) var(--c2, minmax(0, 1fr)) 320px;
   gap: 18px;
   align-items: start;
 }
@@ -131,8 +131,30 @@ button.primary:hover { filter: brightness(1.08); border-color: var(--blue); }
 .pzoom { position: absolute; top: 8px; right: 8px; z-index: 3; display: flex; align-items: center; gap: 4px; background: rgba(247, 248, 246, 0.92);
   border: 1px solid rgba(34, 39, 42, 0.18); border-radius: 6px; padding: 4px; }
 .pzoom[hidden], .pstatus[hidden] { display: none; }
-.pzoom button { min-width: 30px; padding: 3px 8px; font-size: 13px; color: #22272a; border-color: #c5cbc8; background: transparent; }
+.pzoom button { white-space: nowrap; min-width: 30px; padding: 3px 8px; font-size: 13px; color: #22272a; border-color: #c5cbc8; background: transparent; }
 .pzoom output { min-width: 42px; text-align: center; font-size: 12.5px; color: #586064; font-variant-numeric: tabular-nums; }
+.guidebox { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink); cursor: pointer; white-space: nowrap; }
+.guidebox input { accent-color: var(--blue); width: 15px; height: 15px; margin: 0; }
+.board .bar { position: relative; }
+#photoBoard .bar { padding-right: 30px; }
+#board .bar { padding-left: 30px; }
+/* corner grips: drag to make a picture larger or smaller, double-click to go back to the automatic size */
+.grip { position: absolute; bottom: 0; width: 22px; height: 22px; z-index: 4; touch-action: none; border: 0; padding: 0; background: transparent; border-radius: 0; }
+.grip::before { content: ""; position: absolute; inset: 5px; opacity: 0.55;
+  background: repeating-linear-gradient(135deg, transparent 0 3px, var(--muted) 3px 4.5px); }
+.grip:hover::before, .grip:focus-visible::before, .grip.on::before { opacity: 1; }
+.grip.se { right: 0; cursor: nwse-resize; }
+.grip.se::before { clip-path: polygon(100% 0, 100% 100%, 0 100%); }
+.grip.sw { left: 0; cursor: nesw-resize; }
+.grip.sw::before { clip-path: polygon(0 0, 100% 100%, 0 100%); background: repeating-linear-gradient(45deg, transparent 0 3px, var(--muted) 3px 4.5px); }
+body.sizing, body.sizing * { user-select: none; }
+.pzoom .short { display: none; }
+@media (max-width: 720px) {
+  .pzoom { top: 4px; right: 4px; padding: 2px; gap: 2px; }
+  .pzoom output, .pzoom .long { display: none; }
+  .pzoom .short { display: inline; }
+  .pzoom button { min-width: 24px; padding: 2px 6px; font-size: 12px; }
+}
 .pstatus { font-size: 13px; font-weight: 600; color: var(--ink); padding: 8px 12px; border-top: 1px solid var(--rule); background: var(--panel); }
 details.group > summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 2px 0; cursor: pointer; }
 details.group > summary::-webkit-details-marker { display: none; }
@@ -203,7 +225,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
 .empty[hidden] { display: none; }
 @media (max-width: 1180px) {
   /* photo and head side by side on top, the controls below in their own scrolling area */
-  .app { grid-template-columns: minmax(0, 0.82fr) minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); height: 100vh; height: 100dvh; padding: 10px 10px 12px; gap: 10px; }
+  .app { grid-template-columns: var(--c1, minmax(0, 0.82fr)) var(--c2, minmax(0, 1fr)); grid-template-rows: auto minmax(0, 1fr); height: 100vh; height: 100dvh; padding: 10px 10px 12px; gap: 10px; }
   .board { position: relative; top: 0; }
   .tray { grid-column: 1 / -1; position: relative; top: 0; max-height: none; height: 100%; min-height: 0; }
 }
@@ -230,13 +252,15 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
       <output id="pzPct">100%</output>
       <button type="button" id="pzIn" aria-label="Zoom into the photo">+</button>
       <button type="button" id="pzFace">Face</button>
-      <button type="button" id="pzFit">Whole photo</button>
+      <button type="button" id="pzFit" aria-label="Show the whole photo"><span class="long">Whole photo</span><span class="short">All</span></button>
     </div>
     <div class="pstatus" id="pstatus" role="status" hidden></div>
+    <button type="button" class="grip se" id="gripPhoto" aria-label="Resize the photo. Drag the corner, or use the arrow keys. Double-click to reset." title="Drag to resize. Double-click to reset."></button>
     <div class="bar">
       <label class="filebtn"><input type="file" id="file" accept="image/*">Choose a photo</label>
       <button type="button" id="useExample">Mona Lisa example</button>
       <button type="button" id="findFace" hidden>Find the face again</button>
+      <label class="guidebox"><input type="checkbox" id="gPhoto" checked>Dots and lines</label>
       <span>Use a photo facing the camera or turned a little. Your own photos stay on your device.</span>
     </div>
   </div>
@@ -244,12 +268,14 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
   <div class="board" id="board">
     <canvas id="view" tabindex="0" role="img" aria-label="The head with the photo mapped onto it, turning with the sliders"></canvas>
     <div class="bar">
+      <label class="guidebox"><input type="checkbox" id="gHead" checked>Guide lines</label>
       <span class="hint2">Drag the head to turn it</span>
       <span class="status" id="fileStatus" role="status"></span>
       <button type="button" id="saveBtn">Save</button>
       <button type="button" id="loadBtn">Load</button>
       <input type="file" id="loadFile" accept=".json,application/json" hidden>
     </div>
+    <button type="button" class="grip sw" id="gripHead" aria-label="Resize the head view. Drag the corner, or use the arrow keys. Double-click to reset." title="Drag to resize. Double-click to reset."></button>
   </div>
 
   <div class="dialog-back" id="saveDialog" hidden>
@@ -801,10 +827,11 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
     });
   }
 
+  var userHeadH = 0, userPhotoH = 0;       // heights set by dragging a corner (0 = automatic)
   function resize() {
     cssW = Math.max(140, board.clientWidth);
     var vh = window.innerHeight || 800, w = window.innerWidth || 1300;
-    cssH = Math.round(w <= 720 ? Math.max(150, Math.min(cssW * 1.15, vh * 0.36 - 40)) :         // room below for the Save and Load bar
+    cssH = userHeadH ? Math.round(userHeadH) : Math.round(w <= 720 ? Math.max(150, Math.min(cssW * 1.15, vh * 0.36 - 40)) :         // room below for the Save and Load bar
                       w <= 1180 ? Math.max(200, Math.min(cssW * 1.02, vh * 0.5 - 46)) :
                       Math.max(300, Math.min(cssW * 1.02, vh - 100, 760)));
     dpr = Math.min(2, window.devicePixelRatio || 1);
@@ -1012,7 +1039,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
   function resizePhoto() {
     if (!photo) return;
     var vh = window.innerHeight || 800, w = window.innerWidth || 1300, bar = 46;
-    var maxH = w <= 720 ? vh * 0.36 - 40 : w <= 1180 ? vh * 0.5 - bar : vh - 54 - bar;      // never taller than the window allows
+    var maxH = userPhotoH || (w <= 720 ? vh * 0.36 - 40 : w <= 1180 ? vh * 0.5 - bar : vh - 54 - bar);      // never taller than the window allows, unless resized
     pScale = Math.min(Math.max(140, photoBoard.clientWidth) / photo.w, Math.max(180, maxH) / photo.h);
     pW = Math.round(photo.w * pScale); pH = Math.round(photo.h * pScale);
     var k = Math.min(2, window.devicePixelRatio || 1);
@@ -1052,6 +1079,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
     pctx.fillStyle = "#2a2d2f"; pctx.fillRect(0, 0, pW, pH);
     pctx.imageSmoothingQuality = "high";
     pctx.drawImage(photo.canvas, pv.x, pv.y, pW * pv.z, pH * pv.z);
+    if (!showGuides()) return;                 // "Dots and lines" off: just the photo
     var f = frame();
     function L(a, b) { var p = S(a), q = S(b); pctx.moveTo(p[0], p[1]); pctx.lineTo(q[0], q[1]); }
     // the eye line and the center line the fit is using
@@ -1084,7 +1112,10 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
   var grabbed = -1, pan = null, touches = {}, pinch = null;
   function screenPt(e) { var b = pcan.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top]; }
   function photoPoint(e) { var q = screenPt(e); return [(q[0] - pv.x) / (pScale * pv.z), (q[1] - pv.y) / (pScale * pv.z)]; }
+  function showGuides() { return document.getElementById("gPhoto").checked; }
+  document.getElementById("gPhoto").addEventListener("change", drawPhoto);
   function nearDot(e) {
+    if (!showGuides()) return -1;            // hidden dots cannot be grabbed
     var q = screenPt(e), best = 22, hit = -1;
     dots.forEach(function (d, i) { var sp = S(d), dist = Math.hypot(sp[0] - q[0], sp[1] - q[1]); if (dist < best) { best = dist; hit = i; } });
     return hit;
@@ -1229,7 +1260,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
     if (needBuild) { build(); needBuild = false; texDirty = true; }
     if (texDirty) { computeTex(); texDirty = false; }
     var W = cssW, H = cssH;
-    var labelCol = opt.labels ? (W < 560 ? 92 : 150) : 0;
+    var labelCol = opt.labels && opt.guides ? (W < 560 ? 92 : 150) : 0;
     var sq = Math.min(H, W - labelCol), sc = sq / SPAN, cx = (W - labelCol) / 2, cy = H / 2;
     var ya = state.turn * Math.PI / 180, pa = state.tilt * Math.PI / 180;
     var ca = Math.cos(ya), sa = Math.sin(ya), cp = Math.cos(pa), sp = Math.sin(pa);
@@ -1330,6 +1361,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
     // 4. construction lines and features
     var labels = [];
     var show = { lat: opt.lat, center: opt.center, circle: opt.circle, feature: opt.features || !photo };      // with no photo yet, show the drawn features
+    if (!opt.guides) show = {};                        // "Guide lines" off: only the photo on the form
     for (var pass = 0; pass < 2; pass++) {             // pass 0: hidden parts, pass 1: visible parts
       for (var li2 = 0; li2 < lines.length; li2++) {
         var L = lines[li2];
@@ -1360,6 +1392,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
     ctx.globalAlpha = 1; ctx.setLineDash([]);
 
     // 5. the outline: edges where the form turns away from view
+    if (opt.guides) {
     ctx.beginPath();
     for (i = 0; i < EDGE.length; i += 4) {
       if (facing[EDGE[i + 2]] * facing[EDGE[i + 3]] >= 0) continue;
@@ -1370,9 +1403,10 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
       ctx.moveTo(SX(TV[a3]), SY(TV[a3 + 1])); ctx.lineTo(SX(TV[b3]), SY(TV[b3 + 1]));
     }
     ctx.strokeStyle = colors.ink; ctx.lineWidth = 2.2; ctx.stroke();
+    }
 
     // a small dial showing where the light is: filled dot = in front of the head, ring = behind it
-    if (opt.shade && light.strength > 0) {
+    if (opt.guides && opt.shade && light.strength > 0) {
       var gx = 34, gy = 34, gr = 17;
       ctx.beginPath(); ctx.arc(gx, gy, gr, 0, 2 * Math.PI);
       ctx.moveTo(gx - gr, gy); ctx.lineTo(gx + gr, gy); ctx.moveTo(gx, gy - gr); ctx.lineTo(gx, gy + gr);
@@ -1385,7 +1419,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
     }
 
     // 6. labels in the right margin
-    if (opt.labels) {
+    if (opt.labels && opt.guides) {
       head(chinPoint[0], chinPoint[1], chinPoint[2], o);
       if (visible(o[0], o[1], o[2] + 0.05)) labels.push({ text: "Chin", x: SX(o[0]), y: SY(o[1]) });
       labels.sort(function (a, b) { return a.y - b.y; });
@@ -1432,6 +1466,9 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
     opt[toggles[id]] = el.checked;
     el.addEventListener("change", function () { opt[toggles[id]] = el.checked; schedule(); });
   });
+  var gHead = document.getElementById("gHead");
+  opt.guides = gHead.checked;
+  gHead.addEventListener("change", function () { opt.guides = gHead.checked; schedule(); });
 
   /* ------------------------------------------------------------------
      SAVE AND LOAD. A settings file holds the photo, the dots, the fit,
@@ -1592,6 +1629,78 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outl
     if (mq.addEventListener) mq.addEventListener("change", recolor);
   }
   if (window.ResizeObserver) new ResizeObserver(resize).observe(board);
+
+  /* ---- resizing the two pictures by dragging a corner. The photo keeps its
+     shape and the board grows to fit it; the head view can be any shape. Making
+     one wider takes the room from the other. Double-click a corner to go back
+     to the automatic size. */
+  var appEl = document.querySelector(".app");
+  function boardsRoom() {                    // the width the two boards share
+    return photoBoard.getBoundingClientRect().width + board.getBoundingClientRect().width;
+  }
+  function setCols(which, w) {
+    var room = boardsRoom();
+    w = Math.round(clamp(w, 260, Math.max(260, room - 300)));
+    appEl.style.setProperty(which === "photo" ? "--c1" : "--c2", w + "px");
+    appEl.style.removeProperty(which === "photo" ? "--c2" : "--c1");
+    return w;
+  }
+  function sizePhoto(w, h) {                  // fit the photo board to a photo of about this size
+    if (photo) {
+      var k = Math.max(w / photo.w, h / photo.h);
+      k = Math.min(k, (boardsRoom() - 300) / photo.w);
+      k = clamp(k, 160 / Math.min(photo.w, photo.h), 2600 / photo.h);
+      userPhotoH = photo.h * k;
+      setCols("photo", photo.w * k + 2);
+    } else setCols("photo", w);
+    resizePhoto();
+  }
+  function sizeHead(w, h) {
+    userHeadH = clamp(h, 180, 2400);
+    setCols("head", w);
+    resize();
+  }
+  function grip(el, which) {
+    var drag = null;
+    function startSize() {
+      return which === "photo" ? [photo ? pW : photoBoard.clientWidth, photo ? pH : 300] : [board.clientWidth, cssH];
+    }
+    el.addEventListener("pointerdown", function (e) {
+      e.preventDefault();
+      drag = { x: e.clientX, y: e.clientY, s: startSize() };
+      try { el.setPointerCapture(e.pointerId); } catch (err) {}
+      el.classList.add("on"); document.body.classList.add("sizing");
+    });
+    el.addEventListener("pointermove", function (e) {
+      if (!drag) return;
+      var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+      if (which === "photo") sizePhoto(drag.s[0] + dx, drag.s[1] + dy);
+      else sizeHead(drag.s[0] - dx, drag.s[1] + dy);           // the head's grip is on its left corner
+    });
+    ["pointerup", "pointercancel"].forEach(function (n) { el.addEventListener(n, function () {
+      drag = null; el.classList.remove("on"); document.body.classList.remove("sizing");
+    }); });
+    el.addEventListener("dblclick", function () {
+      appEl.style.removeProperty(which === "photo" ? "--c1" : "--c2");
+      if (which === "photo") { userPhotoH = 0; resizePhoto(); } else { userHeadH = 0; resize(); }
+    });
+    el.addEventListener("keydown", function (e) {             // arrow keys resize too
+      var st = 24, d = { ArrowRight: [st, 0], ArrowLeft: [-st, 0], ArrowDown: [0, st], ArrowUp: [0, -st] }[e.key];
+      if (!d) return;
+      e.preventDefault();
+      var sz = startSize();
+      if (which === "photo") sizePhoto(sz[0] + d[0], sz[1] + d[1]);
+      else sizeHead(sz[0] - d[0], sz[1] + d[1]);
+    });
+  }
+  grip(document.getElementById("gripPhoto"), "photo");
+  grip(document.getElementById("gripHead"), "head");
+  window.addEventListener("resize", function () {           // keep a set width within a smaller window
+    ["--c1", "--c2"].forEach(function (v) {
+      var w = parseFloat(appEl.style.getPropertyValue(v));
+      if (w && w > boardsRoom() - 300) appEl.style.setProperty(v, Math.max(260, boardsRoom() - 300) + "px");
+    });
+  });
   window.addEventListener("resize", resize);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(schedule);
 
