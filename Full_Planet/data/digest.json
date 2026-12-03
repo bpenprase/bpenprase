@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T09:04:05.074915+00:00",
-  "generated_human": "01 December 2026, 09:04 UTC",
+  "generated": "2026-12-03T10:49:41.309953+00:00",
+  "generated_human": "03 December 2026, 10:49 UTC",
   "total_items": 134,
   "channels": [
     {
@@ -9,6 +9,30 @@
       "tagline": "AI put to work in science and engineering — new materials, proteins, medicines, and discoveries.",
       "accent": "#5AA9E6",
       "items": [
+        {
+          "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+          "source": "ScienceDaily",
+          "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment.",
+          "published": "2026-12-02T12:25:20+00:00",
+          "regional": false
+        },
+        {
+          "title": "A tiny electronic device that learns like the brain could transform AI",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+          "source": "ScienceDaily",
+          "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity.",
+          "published": "2026-12-01T12:25:47+00:00",
+          "regional": false
+        },
+        {
+          "title": "Extraordinary missions in science",
+          "link": "https://www.scientificamerican.com/article/extraordinary-missions-in-science/",
+          "source": "Scientific American",
+          "summary": "These were the biggest science stories of 2026—from AI’s upending of math to the true cause of heart disease",
+          "published": "2026-12-01T11:00:00+00:00",
+          "regional": false
+        },
         {
           "title": "Princeton scientists build a computer with living brain cells that could transform AI",
           "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
@@ -74,14 +98,6 @@
           "regional": false
         },
         {
-          "title": "What is a thought made of? Why human consciousness may be beyond AI’s reach",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
-          "source": "ScienceDaily",
-          "summary": "A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals.",
-          "published": "2026-11-25T09:30:54+00:00",
-          "regional": false
-        },
-        {
           "title": "AI uncovers hidden bladder cancer warning signs years before diagnosis",
           "link": "https://www.sciencedaily.com/releases/2026/11/261120075604.htm",
           "source": "ScienceDaily",
@@ -90,51 +106,43 @@
           "regional": false
         },
         {
-          "title": "AI may not work like the human brain after all, scientists discover",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm",
-          "source": "ScienceDaily",
-          "summary": "AI may not think like the human brain after all, according to a striking new discovery that challenges how scientists understand artificial intelligence.",
-          "published": "2026-11-21T15:24:58+00:00",
-          "regional": false
-        },
-        {
-          "title": "The AI Riemann hypothesis proof is true, independent mathematicians confirm",
-          "link": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/",
-          "source": "Scientific American",
-          "summary": "Researchers have verified a claimed solution to the most important unsolved problem in math",
-          "published": "2026-11-20T21:00:00+00:00",
-          "regional": false
-        },
-        {
-          "title": "Huawei Cloud brings Ascend 950 AI computing service to overseas markets",
-          "link": "https://technode.com/2026/12/01/huawei-cloud-brings-ascend-950-ai-computing-service-to-overseas-markets/",
-          "source": "TechNode",
-          "summary": "Huawei Cloud’s Ascend 950 computing cluster service became commercially available to overseas customers on November 30, extending access to its AI infrastructure beyond China.",
-          "published": "2026-12-01T06:58:05+00:00",
+          "title": "DeepSeek open-sources code to run AI models on Huawei chips amid US Nvidia scrutiny",
+          "link": "https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny",
+          "source": "South China Morning Post",
+          "summary": "Artificial intelligence start-up DeepSeek announced a milestone in running its models on Huawei Technologies’ chips, as China’s AI industry steps up efforts to use home-grown semiconductors to power large-scale AI…",
+          "published": "2026-12-02T08:30:12+00:00",
           "regional": true
         },
         {
-          "title": "DeepSeek recruits for office and computer-use AI agent teams",
-          "link": "https://technode.com/2026/12/01/deepseek-recruits-for-office-and-computer-use-ai-agent-teams/",
-          "source": "TechNode",
-          "summary": "DeepSeek is recruiting staff for office and computer-use AI agent teams in Hangzhou and Beijing, with openings for both interns and full-time employees.",
-          "published": "2026-12-01T06:55:31+00:00",
+          "title": "S. Korea to speed up drug review, approval with AI starting 2027: minister",
+          "link": "https://www.koreaherald.com/article/10957134",
+          "source": "The Korea Herald",
+          "summary": "South Korea's drug ministry vowed to establish a speedy new drug review and approval system with the help of artificial intelligence starting next year, its minister said Wednesday.",
+          "published": "2026-12-02T08:10:47+00:00",
           "regional": true
         },
         {
-          "title": "Are excavators and mining trucks becoming robots? SANY wants to give construction machinery an AI brain",
-          "link": "https://technode.com/2026/12/01/are-excavators-and-mining-trucks-becoming-robots-sany-wants-to-give-construction-machinery-an-ai-brain/",
-          "source": "TechNode",
-          "summary": "What if excavators no longer needed human operators in their cabins, mining trucks could navigate routes and transport materials on their own, and dozens of machines at a construction site could work together like a…",
-          "published": "2026-12-01T02:18:28+00:00",
+          "title": "AI services developed under gov't-led project to be launched on Dec. 15",
+          "link": "https://www.koreaherald.com/article/10957047",
+          "source": "The Korea Herald",
+          "summary": "South Korea will roll out its artificial intelligence-based services developed on domestic models this month, the science ministry said Wednesday.",
+          "published": "2026-12-02T07:13:56+00:00",
           "regional": true
         },
         {
-          "title": "AI ROI targets likely to elude over half of Indian CIOs in 2027: Forrester",
-          "link": "https://www.thehindu.com/business/Industry/ai-roi-targets-likely-to-elude-over-half-of-indian-cios-in-2027-forrester/article71761637.ece",
-          "source": "The Hindu",
-          "summary": "The report identifies 10 trends expected to shape India’s technology landscape, with enterprise modernisation, autonomous AI agents and financial services emerging as major areas of transformation.",
-          "published": "2026-11-30T17:01:22+00:00",
+          "title": "AI power chip boom revives 8-inch fabs as SK Keyfoundry, DB HiTek race to expand",
+          "link": "https://www.koreaherald.com/article/10956863",
+          "source": "The Korea Herald",
+          "summary": "Demand for power semiconductors is climbing on the back of the artificial intelligence data center boom, and South Korea's two 8-inch foundries are adding capacity to capture it.",
+          "published": "2026-12-02T05:52:48+00:00",
+          "regional": true
+        },
+        {
+          "title": "AI services developed under govt.-led project to launch Dec. 15",
+          "link": "https://www.koreaherald.com/article/10956696",
+          "source": "The Korea Herald",
+          "summary": "South Korea will roll out artificial intelligence-based services developed on domestic models this month, the science ministry said Wednesday.",
+          "published": "2026-12-02T04:33:17+00:00",
           "regional": true
         },
         {
@@ -176,14 +184,6 @@
           "summary": "Chinese artificial intelligence company Z.ai has credited an emerging technique – one that has drawn scrutiny from AI safety researchers – with helping its newly released flagship model achieve significant performance…",
           "published": "2026-11-24T02:30:08+00:00",
           "regional": true
-        },
-        {
-          "title": "AI agents are getting wallets. Is Hong Kong ready for them?",
-          "link": "https://www.scmp.com/tech/big-tech/article/3375253/ai-agents-are-getting-wallets-hong-kong-ready-them",
-          "source": "South China Morning Post",
-          "summary": "Minds by Animoca Brands, an agentic artificial intelligence platform created by the Web3 firm, is riding on Hong Kong’s push to turn automated agents into everyday shopping tools, piloting live transactions on Visa’s…",
-          "published": "2026-11-21T02:30:05+00:00",
-          "regional": true
         }
       ]
     },
@@ -193,6 +193,22 @@
       "tagline": "New molecules, metals, and polymers for cleaner energy, water, and air.",
       "accent": "#E8A13A",
       "items": [
+        {
+          "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+          "source": "ScienceDaily",
+          "summary": "Scientists have discovered an unusual semiconductor that strongly absorbs sunlight while reducing the rate of electrical charge loss by approximately 75% compared with conventional materials with similar light…",
+          "published": "2026-12-03T03:23:42+00:00",
+          "regional": false
+        },
+        {
+          "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+          "source": "ScienceDaily",
+          "summary": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength.",
+          "published": "2026-12-01T12:42:15+00:00",
+          "regional": false
+        },
         {
           "title": "This bullet-stopping metal foam could make cars dramatically safer",
           "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
@@ -234,14 +250,6 @@
           "regional": false
         },
         {
-          "title": "Europe’s earliest farmers offered milk to their dead",
-          "link": "https://www.science.org/content/article/europe-s-earliest-farmers-offered-milk-their-dead",
-          "source": "Science (AAAS)",
-          "summary": "Pitted ceramic bowls suggest dairy, not booze, was the preferred libation 5300 years ago",
-          "published": "2026-11-25T07:01:00+00:00",
-          "regional": false
-        },
-        {
           "title": "A simple metal is hiding a strange new form of magnetism",
           "link": "https://www.sciencedaily.com/releases/2026/11/261123005341.htm",
           "source": "ScienceDaily",
@@ -271,14 +279,6 @@
           "source": "ScienceDaily",
           "summary": "A surprising discovery at Brown University is challenging one of chemistry's most fundamental textbook explanations.",
           "published": "2026-11-20T12:56:02+00:00",
-          "regional": false
-        },
-        {
-          "title": "The U.S. Army is about to blow up a cache of dangerous lead azide in Iowa—here’s what to know",
-          "link": "https://www.scientificamerican.com/article/the-u-s-army-is-about-to-blow-up-a-cache-of-dangerous-lead-azide-in-iowa-heres-what-to-know/",
-          "source": "Scientific American",
-          "summary": "Lead azide is used to make explosives, but it can also form unstable crystals that can detonate spontaneously",
-          "published": "2026-11-19T21:20:00+00:00",
           "regional": false
         },
         {
@@ -346,11 +346,75 @@
           "regional": false
         },
         {
-          "title": "Novelis supplies recycled aluminum for Hyundai’s next-generation vehicles",
-          "link": "https://www.koreaherald.com/article/10955733",
+          "title": "Korea must look beyond chips to shape AI era",
+          "link": "https://www.koreaherald.com/article/10958337",
           "source": "The Korea Herald",
-          "summary": "Novelis, a global aluminum rolling and recycling company, said Tuesday it supplied aluminum sheets containing approximately 75 percent recycled material for Hyundai Motor Group’s Study Car 2.0, a research vehicle…",
-          "published": "2026-12-01T08:16:29+00:00",
+          "summary": "South Korea must leverage its semiconductor manufacturing strengths to build an AI ecosystem and secure technological sovereignty, says digital revolution expert Don Tapscott.",
+          "published": "2026-12-03T06:29:45+00:00",
+          "regional": true
+        },
+        {
+          "title": "Future Fund expected to set sail with more than W200tr",
+          "link": "https://www.koreaherald.com/article/10957914",
+          "source": "The Korea Herald",
+          "summary": "South Korea's new fund to channel tax revenue from the semiconductor upcycle into long-term investments is expected to launch next year with at least 200 trillion won ($151.3 billion) in capital, sources said Thursday.",
+          "published": "2026-12-03T02:20:54+00:00",
+          "regional": true
+        },
+        {
+          "title": "Samsung SDI ships first LFP battery-based ESS solution in US",
+          "link": "https://www.koreaherald.com/article/10957886",
+          "source": "The Korea Herald",
+          "summary": "Samsung SDI has begun shipping its first energy storage system solution equipped with lithium iron phosphate, or LFP, batteries in the US, stepping up its expansion in the North American market.",
+          "published": "2026-12-03T02:12:12+00:00",
+          "regional": true
+        },
+        {
+          "title": "DeepSeek open-sources code to run AI models on Huawei chips amid US Nvidia scrutiny",
+          "link": "https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny",
+          "source": "South China Morning Post",
+          "summary": "Artificial intelligence start-up DeepSeek announced a milestone in running its models on Huawei Technologies’ chips, as China’s AI industry steps up efforts to use home-grown semiconductors to power large-scale AI…",
+          "published": "2026-12-02T08:30:12+00:00",
+          "regional": true
+        },
+        {
+          "title": "Seoul shares rise for 5th day on tech rally",
+          "link": "https://www.koreaherald.com/article/10957122",
+          "source": "The Korea Herald",
+          "summary": "Seoul shares ended higher Tuesday, extending their winning streak to the fifth consecutive trading session, as gains in US semiconductor stocks boosted investor sentiment toward artificial intelligence-related stocks.",
+          "published": "2026-12-02T07:56:07+00:00",
+          "regional": true
+        },
+        {
+          "title": "OCI signs W806b polysilicon supply deal with SK Siltron",
+          "link": "https://www.koreaherald.com/article/10956865",
+          "source": "The Korea Herald",
+          "summary": "OCI said Wednesday it has signed a long-term supply agreement worth 806.5 billion won ($609 million) with semiconductor wafer manufacturer SK Siltron, strengthening its position in the semiconductor materials market.",
+          "published": "2026-12-02T05:52:58+00:00",
+          "regional": true
+        },
+        {
+          "title": "AI power chip boom revives 8-inch fabs as SK Keyfoundry, DB HiTek race to expand",
+          "link": "https://www.koreaherald.com/article/10956863",
+          "source": "The Korea Herald",
+          "summary": "Demand for power semiconductors is climbing on the back of the artificial intelligence data center boom, and South Korea's two 8-inch foundries are adding capacity to capture it.",
+          "published": "2026-12-02T05:52:48+00:00",
+          "regional": true
+        },
+        {
+          "title": "Korea's potential growth rate edges up for first time since 2000s: BOK",
+          "link": "https://www.koreaherald.com/article/10956858",
+          "source": "The Korea Herald",
+          "summary": "South Korea's potential growth rate is projected to rise for the first time since the 2000s, buoyed by a surge in semiconductor exports, the Bank of Korea said Wednesday.",
+          "published": "2026-12-02T05:49:12+00:00",
+          "regional": true
+        },
+        {
+          "title": "Strongly acidic anion helps overcome a longstanding challenge in photocatalysis",
+          "link": "https://sj.jst.go.jp/news/202612/n1202-02k.html",
+          "source": "Science Japan",
+          "summary": "Photocatalysts, which absorb light and transfer energy to reacting molecules, are indispensable for chemical reactions that use light as an energy source.",
+          "published": "2026-12-02T05:00:09+00:00",
           "regional": true
         },
         {
@@ -359,70 +423,6 @@
           "source": "Science Japan",
           "summary": "To achieve higher energy densities in lithium-ion batteries, researchers are developing high-capacity alloy-based anodes as alternatives to conventional graphite anodes.",
           "published": "2026-12-01T06:23:57+00:00",
-          "regional": true
-        },
-        {
-          "title": "Samsung SDI develops tech to boost sodium battery cycle life 18-fold",
-          "link": "https://www.koreaherald.com/article/10955247",
-          "source": "The Korea Herald",
-          "summary": "Samsung SDI said Tuesday it developed a new coating technology that extends the lifespan of anode-free sodium metal batteries about 18-fold, addressing a major barrier to their commercialization.",
-          "published": "2026-12-01T04:06:07+00:00",
-          "regional": true
-        },
-        {
-          "title": "Seoul stocks open higher on US tech gains",
-          "link": "https://www.koreaherald.com/article/10954803",
-          "source": "The Korea Herald",
-          "summary": "South Korean stocks opened higher Tuesday, tracking overnight gains on Wall Street led by artificial intelligence and semiconductor shares.",
-          "published": "2026-12-01T00:36:28+00:00",
-          "regional": true
-        },
-        {
-          "title": "Seoul stocks jump over 6% on tech rally, market support fund hopes",
-          "link": "https://www.koreaherald.com/article/10954253",
-          "source": "The Korea Herald",
-          "summary": "South Korean shares rallied Monday as a gain in semiconductor shares and hopes for the activation of a stock market stabilization fund boosted investor sentiment. The Korean won weakened against the US dollar.",
-          "published": "2026-11-30T07:06:05+00:00",
-          "regional": true
-        },
-        {
-          "title": "Stabilization fund hopes push Kospi up 6%, but foreign banks flag risks",
-          "link": "https://www.koreaherald.com/article/10954181",
-          "source": "The Korea Herald",
-          "summary": "The Kospi surged 6.21 percent to close at 5,221.17 points on Monday, as gains in US technology and semiconductor stocks last week and expectations that a 10.76 trillion won ($8.1 billion) market stabilization fund here…",
-          "published": "2026-11-30T06:22:51+00:00",
-          "regional": true
-        },
-        {
-          "title": "China's CXMT to showcase next-gen DRAM research alongside SK hynix",
-          "link": "https://www.koreaherald.com/article/10954029",
-          "source": "The Korea Herald",
-          "summary": "China's ChangXin Memory Technologies will showcase a next-generation DRAM chip alongside South Korea's SK hynix at a major semiconductor conference in February, as the Chinese memory-maker moves into advanced designs…",
-          "published": "2026-11-30T05:20:41+00:00",
-          "regional": true
-        },
-        {
-          "title": "Late to silicon age, India faces long climb to chip independenc",
-          "link": "https://www.thehindu.com/sci-tech/science/late-to-silicon-age-india-faces-long-climb-to-chip-independenc/article71757881.ece",
-          "source": "The Hindu",
-          "summary": "India imports most of the chips it uses, which are inputs for almost every manufactured product; semiconductors are seen as a matter of national and economic security and the Semicon India programme has approved 12…",
-          "published": "2026-11-29T16:55:44+00:00",
-          "regional": true
-        },
-        {
-          "title": "Green chemistry: Producing hydrogen peroxide more efficiently",
-          "link": "https://www.mpg.de/27052948/making-the-sustainable-production-of-hydrogen-peroxide-more-efficient",
-          "source": "Max Planck Society",
-          "summary": "The versatile substance can be produced sustainably and with high yield using a custom-designed photocatalyst.",
-          "published": "2026-11-10T12:00:00+00:00",
-          "regional": true
-        },
-        {
-          "title": "Turning scrap impurities into enhanced alloys",
-          "link": "https://www.mpg.de/27038557/turning-scrap-impurities-into-enhanced-alloys",
-          "source": "Max Planck Society",
-          "summary": "New machine learning framework makes metal recycling more sustainable without compromising on mechanical properties.",
-          "published": "2026-11-10T11:00:00+00:00",
           "regional": true
         }
       ]
@@ -458,19 +458,11 @@
       "accent": "#33C6D6",
       "items": [
         {
-          "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
-          "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Science",
-          "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
-          "published": "2026-11-30T00:20:52+00:00",
-          "regional": false
-        },
-        {
-          "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-          "link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Science",
-          "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
-          "published": "2026-11-28T21:24:22+00:00",
+          "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+          "source": "ScienceDaily",
+          "summary": "Scientists have discovered an unusual semiconductor that strongly absorbs sunlight while reducing the rate of electrical charge loss by approximately 75% compared with conventional materials with similar light…",
+          "published": "2026-12-03T03:23:42+00:00",
           "regional": false
         },
         {
@@ -498,19 +490,59 @@
           "regional": false
         },
         {
-          "title": "Samsung SDI develops tech to boost sodium battery cycle life 18-fold",
-          "link": "https://www.koreaherald.com/article/10955247",
+          "title": "Hyundai opens first new Korean plant in 30 years to power EV drive",
+          "link": "https://www.koreaherald.com/article/10958313",
           "source": "The Korea Herald",
-          "summary": "Samsung SDI said Tuesday it developed a new coating technology that extends the lifespan of anode-free sodium metal batteries about 18-fold, addressing a major barrier to their commercialization.",
-          "published": "2026-12-01T04:06:07+00:00",
+          "summary": "ULSAN — Hyundai Motor Co. has opened a dedicated electric vehicle plant at its Ulsan complex — the world’s largest single automobile manufacturing site — marking the automaker’s first new assembly plant in South Korea…",
+          "published": "2026-12-03T06:02:26+00:00",
           "regional": true
         },
         {
-          "title": "Hyundai Engineering targets 250,000 EV chargers by 2035",
-          "link": "https://www.koreaherald.com/article/10955244",
+          "title": "Gov't aims to expand local EV production to 2 million units a year by 2030: PM",
+          "link": "https://www.koreaherald.com/article/10958203",
           "source": "The Korea Herald",
-          "summary": "Hyundai Engineering has set out a goal to operate 250,000 electric vehicle chargers by 2035, consolidating Hyundai Motor Group's charging operations under the E-pit brand as it seeks to expand beyond infrastructure into…",
-          "published": "2026-12-01T03:59:48+00:00",
+          "summary": "The government aims to expand local electric vehicle (EV) production volume to 2 million units a year by 2030 from the current 400,000-unit level, while seeking to commercialize self-driving vehicles at a level…",
+          "published": "2026-12-03T05:11:38+00:00",
+          "regional": true
+        },
+        {
+          "title": "Imported car sales jump 12.5 pct in Nov. on strong EV demand",
+          "link": "https://www.koreaherald.com/article/10958150",
+          "source": "The Korea Herald",
+          "summary": "Sales of imported vehicles in South Korea rose 12.5 percent in November from a year earlier, driven by strong demand for electric vehicles (EVs), industry data showed Thursday.",
+          "published": "2026-12-03T04:39:53+00:00",
+          "regional": true
+        },
+        {
+          "title": "Samsung SDI ships first LFP battery-based ESS solution in US",
+          "link": "https://www.koreaherald.com/article/10957886",
+          "source": "The Korea Herald",
+          "summary": "Samsung SDI has begun shipping its first energy storage system solution equipped with lithium iron phosphate, or LFP, batteries in the US, stepping up its expansion in the North American market.",
+          "published": "2026-12-03T02:12:12+00:00",
+          "regional": true
+        },
+        {
+          "title": "Korea eyes 2 million EV output by 2030 with support package",
+          "link": "https://www.koreaherald.com/article/10956957",
+          "source": "The Korea Herald",
+          "summary": "South Korea is set to roll out a support package for the electric vehicle industry, including tax credits for vehicles and key components produced domestically as it seeks to lift annual EV output to 2 million by 2030.",
+          "published": "2026-12-02T06:37:16+00:00",
+          "regional": true
+        },
+        {
+          "title": "Biogas from farm waste can offer clean energy and organic fertiliser – building a value chain in rural South Africa",
+          "link": "https://theconversation.com/biogas-from-farm-waste-can-offer-clean-energy-and-organic-fertiliser-building-a-value-chain-in-rural-south-africa-293905",
+          "source": "The Conversation",
+          "summary": "Limpopo’s smallholder farmers could turn cattle dung into cooking gas and use the nutrient-rich leftovers as biofertiliser for crops.",
+          "published": "2026-12-01T14:25:32+00:00",
+          "regional": true
+        },
+        {
+          "title": "US green energy booms, defying Trump rollbacks",
+          "link": "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss_en_environment-22607-xml-mrss",
+          "source": "Deutsche Welle",
+          "summary": "Despite the Trump administration's efforts to wind back solar and wind energy, an oil crisis and rush to cash in on tax credits have helped renewables outpace fossil fuels — for now.",
+          "published": "2026-12-01T10:41:00+00:00",
           "regional": true
         },
         {
@@ -522,14 +554,6 @@
           "regional": true
         },
         {
-          "title": "New method predicts tunnel water inflow from groundwater pathway dimensionality",
-          "link": "https://sj.jst.go.jp/news/202611/n1130-02k.html",
-          "source": "Science Japan",
-          "summary": "During tunnel excavation, groundwater can flow into the tunnel, making it necessary to predict inflow rates in advance and implement countermeasures such as grouting.",
-          "published": "2026-11-30T05:44:21+00:00",
-          "regional": true
-        },
-        {
           "title": "Super El Niño : quand le calendrier des semis devient un atout pour nourrir le bétail",
           "link": "https://theconversation.com/super-el-nino-quand-le-calendrier-des-semis-devient-un-atout-pour-nourrir-le-betail-296716",
           "source": "The Conversation",
@@ -538,43 +562,11 @@
           "regional": true
         },
         {
-          "title": "Super El Niño could leave South Africa short of grazing. Timing of livestock fodder crops is crucial",
-          "link": "https://theconversation.com/super-el-nino-could-leave-south-africa-short-of-grazing-timing-of-livestock-fodder-crops-is-crucial-294630",
-          "source": "The Conversation",
-          "summary": "Timing matters: planting fodder radish in the right months can help South African farmers grow more nutritious livestock feed even without irrigation.",
-          "published": "2026-11-15T09:21:31+00:00",
-          "regional": true
-        },
-        {
-          "title": "Can global leaders put their money where their mouth is on climate?",
-          "link": "https://www.dw.com/en/can-global-leaders-put-their-money-where-their-mouth-is-on-climate/a-79918744?maca=en-rss_en_environment-22607-xml-mrss",
-          "source": "Deutsche Welle",
-          "summary": "World leaders warn that geopolitical divisions are distracting from the climate crisis as negotiations focus on clean energy and financing, while Iran calls for compensation for war-related environmental damage.",
-          "published": "2026-11-11T14:21:00+00:00",
-          "regional": true
-        },
-        {
-          "title": "Germany slips in climate protection rankings as other countries make gains",
-          "link": "https://www.dw.com/en/germany-slips-in-climate-protection-rankings-as-other-countries-make-gains/a-79913635?maca=en-rss_en_environment-22607-xml-mrss",
-          "source": "Deutsche Welle",
-          "summary": "Record renewable energy growth is driving climate progress in some countries, but Germany and many major emitters are falling behind.",
-          "published": "2026-11-11T06:41:00+00:00",
-          "regional": true
-        },
-        {
           "title": "Green chemistry: Producing hydrogen peroxide more efficiently",
           "link": "https://www.mpg.de/27052948/making-the-sustainable-production-of-hydrogen-peroxide-more-efficient",
           "source": "Max Planck Society",
           "summary": "The versatile substance can be produced sustainably and with high yield using a custom-designed photocatalyst.",
           "published": "2026-11-10T12:00:00+00:00",
-          "regional": true
-        },
-        {
-          "title": "Why electrification is the climate game changer we need",
-          "link": "https://www.dw.com/en/why-electrification-is-the-climate-game-changer-we-need/a-79615979?maca=en-rss_en_environment-22607-xml-mrss",
-          "source": "Deutsche Welle",
-          "summary": "From EVs and electric buses on the road, heat pumps warming homes and solar panels powering appliances, the shift to electrifying tech is already in full swing. But what exactly does \"electrification\" mean?",
-          "published": "2026-11-10T08:00:00+00:00",
           "regional": true
         }
       ]
@@ -586,43 +578,51 @@
       "accent": "#F0894E",
       "items": [
         {
-          "title": "Hubble Studies Galaxy Similar to Milky Way",
-          "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
-          "source": "NASA",
-          "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026.",
-          "published": "2026-11-30T16:16:57+00:00",
+          "title": "Surfers, sinkholes and rescue missions - California battered by storms",
+          "link": "https://www.bbc.co.uk/news/videos/c61wr92rdpnjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Science",
+          "summary": "A slow-moving winter storm brought life-threatening flash flooding to parts of southern California.",
+          "published": "2026-12-02T16:27:36+00:00",
           "regional": false
         },
         {
-          "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-          "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-          "source": "NASA",
-          "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services…",
-          "published": "2026-11-29T20:17:39+00:00",
+          "title": "Astronomers are aghast at SpaceX’s one-million-satellite ‘Starmind’ plan",
+          "link": "https://www.scientificamerican.com/article/astronomers-are-aghast-at-spacexs-one-million-satellite-starmind-plan/",
+          "source": "Scientific American",
+          "summary": "Soaring numbers of satellites are already causing major problems for space science, but some experts say a newly approved proposal for a million more poses an existential threat",
+          "published": "2026-12-02T16:00:00+00:00",
           "regional": false
         },
         {
-          "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+          "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
           "source": "ScienceDaily",
-          "summary": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate.",
-          "published": "2026-11-29T12:55:28+00:00",
+          "summary": "NASA’s Europa Clipper is preparing for a high-speed flyby of Earth that will slingshot it toward Jupiter and one of the solar system’s most promising potentially habitable moons.",
+          "published": "2026-12-02T12:40:02+00:00",
           "regional": false
         },
         {
-          "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-          "link": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-          "source": "NASA",
-          "summary": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov.",
-          "published": "2026-11-27T15:01:00+00:00",
+          "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+          "source": "ScienceDaily",
+          "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste.",
+          "published": "2026-12-02T03:25:23+00:00",
           "regional": false
         },
         {
-          "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-          "link": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-          "source": "NASA",
-          "summary": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency.",
-          "published": "2026-11-27T14:22:00+00:00",
+          "title": "Hera Assemble! 10 ways we made ESA's asteroid mission",
+          "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission",
+          "source": "ESA",
+          "summary": "Space missions are the last word in ‘form follows function’. Why then did the European Space Agency’s Hera spacecraft – extending human presence far beyond the limits of astronaut survivability, to a binary asteroid…",
+          "published": "2026-12-01T14:23:26+00:00",
+          "regional": false
+        },
+        {
+          "title": "NASA’s moon rover PROMISE marks a new era for lunar exploration",
+          "link": "https://www.scientificamerican.com/article/nasas-moon-rover-promise-marks-a-new-era-for-lunar-exploration/",
+          "source": "Scientific American",
+          "summary": "The space agency is going all in on “opportunistic science” with a moon rover originally designed for Mars",
+          "published": "2026-12-01T12:45:00+00:00",
           "regional": false
         },
         {
@@ -770,12 +770,12 @@
           "regional": false
         },
         {
-          "title": "Hera spacecraft in ‘rectangular orbit’ around target asteroids",
-          "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-spacecraft-in-rectangular-orbit-around-target-asteroids",
-          "source": "ESA",
-          "summary": "The European Space Agency’s Hera mission for planetary defence has arrived at its target asteroids. Positioned just 30-25 km away from the binary Didymos system, the small-car-sized spacecraft has commenced its ‘early…",
-          "published": "2026-11-11T13:00:00+00:00",
-          "regional": false
+          "title": "China tested new space weapon in orbit in October: report",
+          "link": "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece",
+          "source": "The Hindu",
+          "summary": "The ‌test did not create a debris field that would endanger other spacecraft, two people said; a Pentagon official confirmed the department was ‌aware of China’s space weapon test",
+          "published": "2026-12-02T08:05:49+00:00",
+          "regional": true
         },
         {
           "title": "China’s Shenzhou-23 spacecraft with Pakistani astronaut returns safely: state media",
@@ -848,14 +848,6 @@
           "summary": "The mission will seek to answer questions about Mercury such as why it has a magnetic field, why ice exists in the polar craters of a sun-scorched planet, and what is the nature of enigmatic depressions called \"hollows\"…",
           "published": "2026-11-24T04:52:01+00:00",
           "regional": true
-        },
-        {
-          "title": "China's Shenzhou-24 spaceship to include first foreign astronaut from Pakistan",
-          "link": "https://www.thehindu.com/sci-tech/science/chinas-shenzhou-24-spaceship-to-include-first-foreign-astronaut-from-pakistan/article71737165.ece",
-          "source": "The Hindu",
-          "summary": "Pakistani payload specialist Zeeshan Ali's participation is ‌part of bilateral cooperation under Beijing’s ‌Belt ⁠and Road Initiative",
-          "published": "2026-11-24T04:22:29+00:00",
-          "regional": true
         }
       ]
     },
@@ -865,6 +857,30 @@
       "tagline": "New telescopes, satellites, and discoveries across the cosmos.",
       "accent": "#B98CE0",
       "items": [
+        {
+          "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
+          "source": "ScienceDaily",
+          "summary": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark…",
+          "published": "2026-12-02T12:58:22+00:00",
+          "regional": false
+        },
+        {
+          "title": "Gaia’s latest, greatest data release is a gold mine of galactic discovery",
+          "link": "https://www.scientificamerican.com/article/gaias-latest-greatest-data-release-is-a-gold-mine-of-galactic-discovery/",
+          "source": "Scientific American",
+          "summary": "Although this European mission to map the Milky Way ended last year, it’s set to shape astronomy for generations to come with newfound exoplanets, black holes, and much more from its vast catalog",
+          "published": "2026-12-02T09:00:00+00:00",
+          "regional": false
+        },
+        {
+          "title": "A star exploded nearly 850 years ago but somehow survived",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+          "source": "ScienceDaily",
+          "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181.",
+          "published": "2026-12-01T13:26:31+00:00",
+          "regional": false
+        },
         {
           "title": "Black hole collisions may obey a surprisingly simple law of nature",
           "link": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
@@ -914,27 +930,11 @@
           "regional": false
         },
         {
-          "title": "When humans walloped an asteroid, we left a stadium-size crater",
-          "link": "https://www.science.org/content/article/when-humans-walloped-asteroid-we-left-stadium-size-crater",
-          "source": "Science (AAAS)",
-          "summary": "European spacecraft Hera surveys damage left in 2022 during a key NASA planetary defense test",
-          "published": "2026-11-25T12:30:00+00:00",
-          "regional": false
-        },
-        {
           "title": "A space telescope hunting for dark matter just discovered something unexpected",
           "link": "https://www.sciencedaily.com/releases/2026/11/261124055852.htm",
           "source": "ScienceDaily",
           "summary": "ESA’s Euclid space telescope has discovered its first previously unknown comet, despite being designed to study distant galaxies and the mysteries of the dark Universe.",
           "published": "2026-11-25T10:35:04+00:00",
-          "regional": false
-        },
-        {
-          "title": "Europe looks beyond its giant telescope to its next big bet",
-          "link": "https://www.science.org/content/article/europe-looks-beyond-its-giant-telescope-its-next-big-bet",
-          "source": "Science (AAAS)",
-          "summary": "With its 39-meter scope nearly complete, the European Southern Observatory weighs bids for a next-generation instrument",
-          "published": "2026-11-25T06:00:00+00:00",
           "regional": false
         },
         {
@@ -994,6 +994,14 @@
           "regional": false
         },
         {
+          "title": "After 8 years in space, a groundbreaking X-ray telescope finally opens its eyes",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261120075547.htm",
+          "source": "ScienceDaily",
+          "summary": "After eight years and 10 billion kilometers in space, a groundbreaking X-ray telescope heading to Mercury has captured its first cosmic observations and is performing even better than scientists expected.",
+          "published": "2026-11-21T02:11:14+00:00",
+          "regional": false
+        },
+        {
           "title": "Two massive stars may be secretly feeding the Milky Way’s supermassive black hole",
           "link": "https://www.sciencedaily.com/releases/2026/11/261119194605.htm",
           "source": "ScienceDaily",
@@ -1026,43 +1034,43 @@
           "regional": false
         },
         {
-          "title": "A massive new simulation reveals how the universe emerged from darkness",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261110042534.htm",
+          "title": "A giant icy world hiding beyond Pluto could be our sixth dwarf planet",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261112230447.htm",
           "source": "ScienceDaily",
-          "summary": "A groundbreaking new supercomputer simulation is revealing how the universe escaped its cosmic dark age and transformed into a cosmos filled with stars and galaxies.",
-          "published": "2026-11-12T04:07:24+00:00",
+          "summary": "Astronomers have uncovered a potentially enormous new dwarf planet beyond Pluto, hidden for years in one of the most crowded regions of the night sky.",
+          "published": "2026-11-14T11:58:42+00:00",
           "regional": false
         },
         {
-          "title": "A radical theory says the universe is twice as old as we thought",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261108233040.htm",
+          "title": "Dark energy may have flipped from negative to positive 9.5 billion years ago",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261111005901.htm",
           "source": "ScienceDaily",
-          "summary": "A provocative new cosmological model suggests the Universe could be 26.7 billion years old and might not need dark matter or dark energy to explain its behavior.",
-          "published": "2026-11-11T06:46:30+00:00",
+          "summary": "A mysterious force driving the expansion of the Universe may have undergone a dramatic reversal billions of years ago.",
+          "published": "2026-11-13T11:08:34+00:00",
           "regional": false
         },
         {
-          "title": "Astronomers discover hidden alien planet in James Webb images",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261108233028.htm",
-          "source": "ScienceDaily",
-          "summary": "A breakthrough in telescope imaging could reveal countless alien worlds that have been hiding in plain sight. Scientists developed a new technique that uses a digital twin of the James Webb Space Telescope to remove the…",
-          "published": "2026-11-10T23:56:04+00:00",
-          "regional": false
+          "title": "Why is the universe creating fewer stars?",
+          "link": "https://www.thehindu.com/sci-tech/science/science-newsletter-why-is-the-universe-creating-fewer-stars/article71764641.ece",
+          "source": "The Hindu",
+          "summary": "The Hindu’s weekly Science for All newsletter explains all things Science, without the jargon.",
+          "published": "2026-12-03T06:21:19+00:00",
+          "regional": true
         },
         {
-          "title": "A mysterious 93-billion-mile cosmic structure may be the wreckage of colliding worlds",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261105224555.htm",
-          "source": "ScienceDaily",
-          "summary": "NASA's Hubble Space Telescope has revealed surprising new details about a mysterious, 93-billion-mile-long cloud of dark, fluffy dust that may have formed when massive planetary bodies collided.",
-          "published": "2026-11-10T12:30:09+00:00",
-          "regional": false
-        },
-        {
-          "title": "Northeast India gets its first astro tourism observatory in Arunchal Pradesh",
+          "title": "Northeast India gets its first astro tourism observatory in Arunachal Pradesh",
           "link": "https://www.thehindu.com/news/national/arunachal-pradesh/anini-observatory-northeast-first-astro-tourism-arunachal-pradesh/article71759539.ece",
           "source": "The Hindu",
           "summary": "Set against the backdrop of the Matu Waterfall, Anini’s new observatory aims to put Arunachal Pradesh on India’s astro-tourism map while introducing visitors to the wonders of its dark skies",
-          "published": "2026-12-01T06:52:03+00:00",
+          "published": "2026-12-02T06:51:45+00:00",
+          "regional": true
+        },
+        {
+          "title": "Oddball: the immense neutron star refusing to collapse into a black hole",
+          "link": "https://www.thehindu.com/sci-tech/science/oddball-the-immense-neutron-star-refusing-to-collapse-into-a-black-hole/article71764487.ece",
+          "source": "The Hindu",
+          "summary": "Before they explode as supernovae, stars drift at moderate speeds of a few kilometres per second. But after they explode, the resulting neutron stars move at hundreds of kilometres per second, as if they have been…",
+          "published": "2026-12-01T09:48:11+00:00",
           "regional": true
         },
         {
@@ -1095,14 +1103,6 @@
           "source": "The Hindu",
           "summary": "The mission will seek to answer questions about Mercury such as why it has a magnetic field, why ice exists in the polar craters of a sun-scorched planet, and what is the nature of enigmatic depressions called \"hollows\"…",
           "published": "2026-11-24T04:52:01+00:00",
-          "regional": true
-        },
-        {
-          "title": "Why is life so hard to find in the universe?",
-          "link": "https://www.thehindu.com/sci-tech/science/why-is-life-so-hard-to-find-in-the-universe/article71734257.ece",
-          "source": "The Hindu",
-          "summary": "",
-          "published": "2026-11-23T11:05:27+00:00",
           "regional": true
         },
         {
