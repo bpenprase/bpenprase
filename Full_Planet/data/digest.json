@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-06T17:33:23.063496+00:00",
-  "generated_human": "06 December 2026, 17:33 UTC",
-  "total_items": 134,
+  "generated": "2026-12-07T22:16:25.821072+00:00",
+  "generated_human": "07 December 2026, 22:16 UTC",
+  "total_items": 138,
   "channels": [
     {
       "key": "ai",
@@ -58,14 +58,6 @@
           "regional": false
         },
         {
-          "title": "AI learns from us. How can we learn from AI?",
-          "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-          "source": "MIT Technology Review",
-          "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science.",
-          "published": "2026-11-30T10:00:00+00:00",
-          "regional": false
-        },
-        {
           "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
           "link": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
           "source": "IEEE Spectrum",
@@ -82,19 +74,19 @@
           "regional": false
         },
         {
-          "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-          "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Science",
-          "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
-          "published": "2026-11-26T09:27:44+00:00",
-          "regional": false
-        },
-        {
           "title": "Why AI’s proof of the Riemann hypothesis is so bittersweet",
           "link": "https://www.scientificamerican.com/article/why-ais-proof-of-the-riemann-hypothesis-is-so-bittersweet/",
           "source": "Scientific American",
           "summary": "The proof of the Riemann hypothesis should have been cause for celebration for someone who literally wears a piece of it on their skin",
           "published": "2026-11-25T16:20:00+00:00",
+          "regional": false
+        },
+        {
+          "title": "What is a thought made of? Why human consciousness may be beyond AI’s reach",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
+          "source": "ScienceDaily",
+          "summary": "A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals.",
+          "published": "2026-11-25T09:30:54+00:00",
           "regional": false
         },
         {
@@ -106,19 +98,35 @@
           "regional": false
         },
         {
-          "title": "[Tech Thoughts] Stronger labor rights needed as AI upends work",
-          "link": "https://www.rappler.com/technology/tech-thoughts-stronger-labor-rights-needed-ai-upends-work/",
-          "source": "Rappler",
-          "summary": "There is work to be done when it comes to addressing, and fighting, for labor rights as AI acceleration imperils job security",
-          "published": "2026-12-06T06:00:00+00:00",
+          "title": "AI may not work like the human brain after all, scientists discover",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm",
+          "source": "ScienceDaily",
+          "summary": "AI may not think like the human brain after all, according to a striking new discovery that challenges how scientists understand artificial intelligence.",
+          "published": "2026-11-21T15:24:58+00:00",
+          "regional": false
+        },
+        {
+          "title": "US NSA weighing restrictions on AI-powered cryptography work",
+          "link": "https://indianexpress.com/article/technology/tech-news-technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work-10995438/",
+          "source": "Indian Express",
+          "summary": "",
+          "published": "2026-12-07T12:36:38+00:00",
           "regional": true
         },
         {
-          "title": "SK hynix upgrades Japan operations to advance custom AI memory",
-          "link": "https://www.koreaherald.com/article/10960419",
+          "title": "What is Pillowfort, Google’s new AI tool for creating and remixing 2D, 3D games?",
+          "link": "https://indianexpress.com/article/technology/artificial-intelligence/google-pillowfort-custom-games-ai-tool-10995197/",
+          "source": "Indian Express",
+          "summary": "",
+          "published": "2026-12-07T10:25:52+00:00",
+          "regional": true
+        },
+        {
+          "title": "Samsung, SK hynix to pay more for memory substrates as AI demand grows",
+          "link": "https://www.koreaherald.com/article/10961395",
           "source": "The Korea Herald",
-          "summary": "SK hynix is elevating its Japanese operations and expanding research and development in Taiwan as the world's leading supplier of high-bandwidth memory seeks greater involvement in next-generation AI chips.",
-          "published": "2026-12-06T05:34:57+00:00",
+          "summary": "Samsung Electronics and SK hynix are moving to pay more for conventional memory chip components for the second time this year, as booming demand for artificial intelligence servers gives their Korean suppliers unusual…",
+          "published": "2026-12-07T05:12:36+00:00",
           "regional": true
         },
         {
@@ -127,14 +135,6 @@
           "source": "The Korea Herald",
           "summary": "South Korea's exports are forecast to rise 18.6 percent to a record $1.4 trillion in 2027, nearly twice their 2025 level, as global spending on artificial intelligence infrastructure keeps demand and prices for memory…",
           "published": "2026-12-06T03:56:46+00:00",
-          "regional": true
-        },
-        {
-          "title": "Anthropic’s AI has poked new holes in global cyber security. How worried should we be?",
-          "link": "https://www.rappler.com/technology/features/anthropic-ai-post-quantum-cyber-security-how-worried-should-we-be/",
-          "source": "Rappler",
-          "summary": "Anthropic research raises concerns AI could expose weaknesses in quantum-resistant encryption standards, just as governments and tech firms roll them out",
-          "published": "2026-12-05T03:30:00+00:00",
           "regional": true
         },
         {
@@ -193,6 +193,14 @@
       "tagline": "New molecules, metals, and polymers for cleaner energy, water, and air.",
       "accent": "#E8A13A",
       "items": [
+        {
+          "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+          "source": "ScienceDaily",
+          "summary": "Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction.",
+          "published": "2026-12-06T22:57:23+00:00",
+          "regional": false
+        },
         {
           "title": "Can science re-create the Hanukkah story without divine intervention? We asked a combustion expert",
           "link": "https://www.scientificamerican.com/article/can-science-re-create-the-hanukkah-story-without-divine-intervention-we-asked-a-combustion-expert/",
@@ -330,6 +338,22 @@
           "regional": false
         },
         {
+          "title": "Won's gains fuel expectations of 1,200 to US dollar in 2027",
+          "link": "https://www.koreaherald.com/article/10961480",
+          "source": "The Korea Herald",
+          "summary": "The South Korean won is gaining ground against the dollar as a semiconductor export boom boosts dollar inflows, raising the prospect that the currency could strengthen into the 1,200-won-per-dollar range in 2027.",
+          "published": "2026-12-07T06:16:56+00:00",
+          "regional": true
+        },
+        {
+          "title": "Cyberattack disrupts LG Energy Solution's global production, puts LG Group on alert",
+          "link": "https://www.koreaherald.com/article/10961452",
+          "source": "The Korea Herald",
+          "summary": "LG Energy Solution, a major battery supplier to Tesla, General Motors and Hyundai Motor, was forced to halt production at all its factories worldwide following a cyberattack Sunday, prompting emergency security checks…",
+          "published": "2026-12-07T05:52:17+00:00",
+          "regional": true
+        },
+        {
           "title": "LG Energy Solution shuts down global IT systems after cyberattack",
           "link": "https://www.koreaherald.com/article/10960562",
           "source": "The Korea Herald",
@@ -370,27 +394,11 @@
           "regional": true
         },
         {
-          "title": "Korea must look beyond chips to shape AI era",
-          "link": "https://www.koreaherald.com/article/10958337",
-          "source": "The Korea Herald",
-          "summary": "South Korea must leverage its semiconductor manufacturing strengths to build an AI ecosystem and secure technological sovereignty, says digital revolution expert Don Tapscott.",
-          "published": "2026-12-03T06:29:45+00:00",
-          "regional": true
-        },
-        {
           "title": "DeepSeek open-sources code to run AI models on Huawei chips amid US Nvidia scrutiny",
           "link": "https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny",
           "source": "South China Morning Post",
           "summary": "Artificial intelligence start-up DeepSeek announced a milestone in running its models on Huawei Technologies’ chips, as China’s AI industry steps up efforts to use home-grown semiconductors to power large-scale AI…",
           "published": "2026-12-02T08:30:12+00:00",
-          "regional": true
-        },
-        {
-          "title": "Strongly acidic anion helps overcome a longstanding challenge in photocatalysis",
-          "link": "https://sj.jst.go.jp/news/202612/n1202-02k.html",
-          "source": "Science Japan",
-          "summary": "Photocatalysts, which absorb light and transfer energy to reacting molecules, are indispensable for chemical reactions that use light as an energy source.",
-          "published": "2026-12-02T05:00:09+00:00",
           "regional": true
         },
         {
@@ -506,6 +514,14 @@
           "regional": false
         },
         {
+          "title": "Cyberattack disrupts LG Energy Solution's global production, puts LG Group on alert",
+          "link": "https://www.koreaherald.com/article/10961452",
+          "source": "The Korea Herald",
+          "summary": "LG Energy Solution, a major battery supplier to Tesla, General Motors and Hyundai Motor, was forced to halt production at all its factories worldwide following a cyberattack Sunday, prompting emergency security checks…",
+          "published": "2026-12-07T05:52:17+00:00",
+          "regional": true
+        },
+        {
           "title": "LG Energy Solution shuts down global IT systems after cyberattack",
           "link": "https://www.koreaherald.com/article/10960562",
           "source": "The Korea Herald",
@@ -519,30 +535,6 @@
           "source": "Deutsche Welle",
           "summary": "To reach its renewable energy goals, Germany needs to transfer green electricity from the windy north to the industrial south. The country's first electricity highway aims to energize that energy transition.",
           "published": "2026-12-04T12:43:00+00:00",
-          "regional": true
-        },
-        {
-          "title": "Hyundai opens first new Korean plant in 30 years to power EV drive",
-          "link": "https://www.koreaherald.com/article/10958313",
-          "source": "The Korea Herald",
-          "summary": "ULSAN — Hyundai Motor Co. has opened a dedicated electric vehicle plant at its Ulsan complex — the world’s largest single automobile manufacturing site — marking the automaker’s first new assembly plant in South Korea…",
-          "published": "2026-12-03T06:02:26+00:00",
-          "regional": true
-        },
-        {
-          "title": "Gov't aims to expand local EV production to 2 million units a year by 2030: PM",
-          "link": "https://www.koreaherald.com/article/10958203",
-          "source": "The Korea Herald",
-          "summary": "The government aims to expand local electric vehicle (EV) production volume to 2 million units a year by 2030 from the current 400,000-unit level, while seeking to commercialize self-driving vehicles at a level…",
-          "published": "2026-12-03T05:11:38+00:00",
-          "regional": true
-        },
-        {
-          "title": "Imported car sales jump 12.5 pct in Nov. on strong EV demand",
-          "link": "https://www.koreaherald.com/article/10958150",
-          "source": "The Korea Herald",
-          "summary": "Sales of imported vehicles in South Korea rose 12.5 percent in November from a year earlier, driven by strong demand for electric vehicles (EVs), industry data showed Thursday.",
-          "published": "2026-12-03T04:39:53+00:00",
           "regional": true
         },
         {
@@ -578,6 +570,22 @@
           "regional": true
         },
         {
+          "title": "Can global leaders put their money where their mouth is on climate?",
+          "link": "https://www.dw.com/en/can-global-leaders-put-their-money-where-their-mouth-is-on-climate/a-79918744?maca=en-rss_en_environment-22607-xml-mrss",
+          "source": "Deutsche Welle",
+          "summary": "World leaders warn that geopolitical divisions are distracting from the climate crisis as negotiations focus on clean energy and financing, while Iran calls for compensation for war-related environmental damage.",
+          "published": "2026-11-11T14:21:00+00:00",
+          "regional": true
+        },
+        {
+          "title": "Germany slips in climate protection rankings as other countries make gains",
+          "link": "https://www.dw.com/en/germany-slips-in-climate-protection-rankings-as-other-countries-make-gains/a-79913635?maca=en-rss_en_environment-22607-xml-mrss",
+          "source": "Deutsche Welle",
+          "summary": "Record renewable energy growth is driving climate progress in some countries, but Germany and many major emitters are falling behind.",
+          "published": "2026-11-11T06:41:00+00:00",
+          "regional": true
+        },
+        {
           "title": "Green chemistry: Producing hydrogen peroxide more efficiently",
           "link": "https://www.mpg.de/27052948/making-the-sustainable-production-of-hydrogen-peroxide-more-efficient",
           "source": "Max Planck Society",
@@ -594,27 +602,67 @@
       "accent": "#F0894E",
       "items": [
         {
-          "title": "Artemis III Crew Inspects Orion",
-          "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-          "source": "NASA",
-          "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as…",
-          "published": "2026-12-04T17:19:39+00:00",
+          "title": "Nasa publishes first images of the Universe from new space telescope",
+          "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Science",
+          "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+          "published": "2026-12-07T21:42:06+00:00",
           "regional": false
         },
         {
-          "title": "NASA, Italy to Provide Update on Moon Base Plans",
-          "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-          "source": "NASA",
-          "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners.",
-          "published": "2026-12-04T15:22:27+00:00",
+          "title": "First images from NASA’s Roman Space Telescope kick off new astronomical era",
+          "link": "https://www.scientificamerican.com/article/first-images-from-nasas-roman-space-telescope-kick-off-new-astronomical-era/",
+          "source": "Scientific American",
+          "summary": "NASA’s newest observatory showcases unprecedented views of bright stars, stellar nurseries, the Milky Way’s heart and countless numbers of far-distant galaxies",
+          "published": "2026-12-07T20:45:00+00:00",
           "regional": false
         },
         {
-          "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-          "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+          "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
           "source": "NASA",
-          "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth.",
-          "published": "2026-12-04T15:01:22+00:00",
+          "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets…",
+          "published": "2026-12-07T20:37:09+00:00",
+          "regional": false
+        },
+        {
+          "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+          "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+          "source": "NASA",
+          "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy.",
+          "published": "2026-12-07T20:36:13+00:00",
+          "regional": false
+        },
+        {
+          "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+          "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+          "source": "NASA",
+          "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
+          "published": "2026-12-07T20:31:28+00:00",
+          "regional": false
+        },
+        {
+          "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+          "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+          "source": "NASA",
+          "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way.",
+          "published": "2026-12-07T20:31:11+00:00",
+          "regional": false
+        },
+        {
+          "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+          "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+          "source": "NASA",
+          "summary": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
+          "published": "2026-12-07T20:30:27+00:00",
+          "regional": false
+        },
+        {
+          "title": "A Chinese spacecraft just took a bite out of one of Earth’s ‘quasi-moons’",
+          "link": "https://www.scientificamerican.com/article/a-chinese-spacecraft-just-took-a-bite-out-of-one-of-earths-quasi-moons/",
+          "source": "Scientific American",
+          "summary": "Collecting a sample from the asteroid Kamoʻoalewa demonstrates China’s advancing space science abilities",
+          "published": "2026-12-07T16:52:00+00:00",
           "regional": false
         },
         {
@@ -631,14 +679,6 @@
           "source": "BBC Science",
           "summary": "A former Nasa contractor could face ten years in prison for attempting to sell the wheel online for $2,000.",
           "published": "2026-12-04T01:41:14+00:00",
-          "regional": false
-        },
-        {
-          "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-          "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-          "source": "NASA",
-          "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31.",
-          "published": "2026-12-03T21:14:28+00:00",
           "regional": false
         },
         {
@@ -690,14 +730,6 @@
           "regional": false
         },
         {
-          "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-          "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Science",
-          "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
-          "published": "2026-11-26T09:27:44+00:00",
-          "regional": false
-        },
-        {
           "title": "Moment Nasa spacecraft hit asteroid - and what happened next",
           "link": "https://www.bbc.co.uk/news/videos/cwe9kxpgz2kpo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Science",
@@ -719,22 +751,6 @@
           "source": "ESA",
           "summary": "Arriving at the site of humankind's first planetary defence experiment, the European Space Agency's Hera mission has found a miniature world of surprises.",
           "published": "2026-11-25T11:02:51+00:00",
-          "regional": false
-        },
-        {
-          "title": "A space telescope hunting for dark matter just discovered something unexpected",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261124055852.htm",
-          "source": "ScienceDaily",
-          "summary": "ESA’s Euclid space telescope has discovered its first previously unknown comet, despite being designed to study distant galaxies and the mysteries of the dark Universe.",
-          "published": "2026-11-25T10:35:04+00:00",
-          "regional": false
-        },
-        {
-          "title": "Mysterious Mercury gets a visitor - after spacecraft's eight-year epic voyage",
-          "link": "https://www.bbc.co.uk/news/articles/c39w9l4v1p9ro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Science",
-          "summary": "The mission is set to give us our best ever view of Mercury - the closest planet to the Sun.",
-          "published": "2026-11-22T10:44:12+00:00",
           "regional": false
         },
         {
@@ -778,12 +794,12 @@
           "regional": false
         },
         {
-          "title": "NASA is offering $1 million for bold ideas to help build a Moon base",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261115085542.htm",
-          "source": "ScienceDaily",
-          "summary": "NASA is offering $1 million in its new Moon Base Challenge, inviting U.S. students to develop innovative solutions for building humanity’s first permanent lunar outpost.",
-          "published": "2026-11-16T14:02:10+00:00",
-          "regional": false
+          "title": "Xiaomi sets December 10 launch for Xiaomi 18 compact flagship",
+          "link": "https://technode.com/2026/12/07/xiaomi-sets-december-10-launch-for-xiaomi-18-compact-flagship/",
+          "source": "TechNode",
+          "summary": "Xiaomi will unveil the standard Xiaomi 18 smartphone on December 10 at 7 p.m. Beijing time, following the September introduction of the Xiaomi 18 Pro and Pro Max.",
+          "published": "2026-12-07T08:04:17+00:00",
+          "regional": true
         },
         {
           "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
@@ -807,14 +823,6 @@
           "source": "TechNode",
           "summary": "ByteDance’s PICO has launched the Space Pro mixed-reality headset in China, with an introductory price of RMB 13,499, or about $2,000, for the 256GB version.",
           "published": "2026-12-04T07:14:02+00:00",
-          "regional": true
-        },
-        {
-          "title": "MiniMax launches M4 flagship model with million-token context and domestic chip support",
-          "link": "https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/",
-          "source": "TechNode",
-          "summary": "MiniMax has released M4, a multimodal flagship model with 2.74 trillion parameters, 66 billion activated per token and a one-million-token context window.",
-          "published": "2026-12-04T07:10:58+00:00",
           "regional": true
         },
         {
@@ -850,19 +858,19 @@
           "regional": true
         },
         {
+          "title": "What happens to Earth’s environment if SpaceX launches 1 million satellites?",
+          "link": "https://indianexpress.com/article/technology/science/what-happens-to-earths-environment-if-spacex-launches-1-million-satellites-10981912/",
+          "source": "Indian Express",
+          "summary": "",
+          "published": "2026-11-28T02:50:24+00:00",
+          "regional": true
+        },
+        {
           "title": "Prototype of Chandrayaan-5/LUPEX rover unveiled",
           "link": "https://www.thehindu.com/sci-tech/science/prototype-of-chandrayaan-5lupex-rover-unveiled/article71746762.ece",
           "source": "The Hindu",
           "summary": "The Chandrayaan-5/LuPEX mission is the fifth mission in the Chandrayaan series of lunar missions; JAXA, the Japanese space agency, unveiled the rover in Japan on November 25",
           "published": "2026-11-27T06:26:59+00:00",
-          "regional": true
-        },
-        {
-          "title": "New images reveal crater on asteroid hit by NASA’s DART planetary defence mission",
-          "link": "https://www.thehindu.com/sci-tech/science/new-images-reveal-crater-on-asteroid-struck-by-dart-spacecraft/article71745339.ece",
-          "source": "The Hindu",
-          "summary": "The DART, short for Double Asteroid Redirection ⁠Test, spacecraft collided with Dimorphos on September 26, 2022; asteroid tumbles in space, with boulders flying around",
-          "published": "2026-11-26T05:45:16+00:00",
           "regional": true
         }
       ]
@@ -873,6 +881,38 @@
       "tagline": "New telescopes, satellites, and discoveries across the cosmos.",
       "accent": "#B98CE0",
       "items": [
+        {
+          "title": "Nasa publishes first images of the Universe from new space telescope",
+          "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Science",
+          "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+          "published": "2026-12-07T21:42:06+00:00",
+          "regional": false
+        },
+        {
+          "title": "First images from NASA’s Roman Space Telescope kick off new astronomical era",
+          "link": "https://www.scientificamerican.com/article/first-images-from-nasas-roman-space-telescope-kick-off-new-astronomical-era/",
+          "source": "Scientific American",
+          "summary": "NASA’s newest observatory showcases unprecedented views of bright stars, stellar nurseries, the Milky Way’s heart and countless numbers of far-distant galaxies",
+          "published": "2026-12-07T20:45:00+00:00",
+          "regional": false
+        },
+        {
+          "title": "NASA’s Roman telescope reveals its first sweeping views",
+          "link": "https://www.science.org/content/article/nasa-s-roman-telescope-reveals-its-first-sweeping-views",
+          "source": "Science (AAAS)",
+          "summary": "The survey observatory will map vast stretches of the sky and hunt for tens of thousands of planets",
+          "published": "2026-12-07T04:00:00+00:00",
+          "regional": false
+        },
+        {
+          "title": "Astronomers are running out of time to study a bizarre giant planet",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
+          "source": "ScienceDaily",
+          "summary": "Astronomers have discovered an extreme planet that circles a scorching-hot star every two days in a bizarre orbit that hints at a violent cosmic past.",
+          "published": "2026-12-06T21:13:51+00:00",
+          "regional": false
+        },
         {
           "title": "The same physics that holds matter together could be driving the universe apart",
           "link": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
@@ -898,27 +938,11 @@
           "regional": false
         },
         {
-          "title": "Where to spot Geminid meteor shower in the West",
-          "link": "https://www.bbc.co.uk/news/articles/ckj051gz1pm7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Science",
-          "summary": "This year's Geminid meteor shower will be visible from from Friday and will peak on 14 December.",
-          "published": "2026-12-03T12:07:15+00:00",
-          "regional": false
-        },
-        {
           "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
           "link": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
           "source": "ScienceDaily",
           "summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist.",
           "published": "2026-12-03T09:34:08+00:00",
-          "regional": false
-        },
-        {
-          "title": "Galileo may have built a remarkable telescope that history forgot",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
-          "source": "ScienceDaily",
-          "summary": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the…",
-          "published": "2026-12-03T01:50:52+00:00",
           "regional": false
         },
         {
@@ -986,14 +1010,6 @@
           "regional": false
         },
         {
-          "title": "In 2022 NASA struck an asteroid. Now we are finally seeing the massive impact up close",
-          "link": "https://www.scientificamerican.com/article/in-2022-nasa-struck-an-asteroid-now-we-are-finally-seeing-the-massive-impact-up-close/",
-          "source": "Scientific American",
-          "summary": "Europe’s Hera mission launched in 2024 to study Dimorphos, an asteroid targeted by NASA in a planetary defense test",
-          "published": "2026-11-25T18:00:00+00:00",
-          "regional": false
-        },
-        {
           "title": "A space telescope hunting for dark matter just discovered something unexpected",
           "link": "https://www.sciencedaily.com/releases/2026/11/261124055852.htm",
           "source": "ScienceDaily",
@@ -1042,14 +1058,6 @@
           "regional": false
         },
         {
-          "title": "After 8 years in space, a groundbreaking X-ray telescope finally opens its eyes",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261120075547.htm",
-          "source": "ScienceDaily",
-          "summary": "After eight years and 10 billion kilometers in space, a groundbreaking X-ray telescope heading to Mercury has captured its first cosmic observations and is performing even better than scientists expected.",
-          "published": "2026-11-21T02:11:14+00:00",
-          "regional": false
-        },
-        {
           "title": "Two massive stars may be secretly feeding the Milky Way’s supermassive black hole",
           "link": "https://www.sciencedaily.com/releases/2026/11/261119194605.htm",
           "source": "ScienceDaily",
@@ -1066,6 +1074,14 @@
           "regional": false
         },
         {
+          "title": "China becomes third nation to collect dust from an asteroid",
+          "link": "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece",
+          "source": "The Hindu",
+          "summary": "The mission is the latest part of China's concerted effort to develop the technologies and infrastructure that will one day support human exploration of the solar system",
+          "published": "2026-12-07T09:32:39+00:00",
+          "regional": true
+        },
+        {
           "title": "Why is the universe creating fewer stars?",
           "link": "https://www.thehindu.com/sci-tech/science/science-newsletter-why-is-the-universe-creating-fewer-stars/article71764641.ece",
           "source": "The Hindu",
@@ -1079,6 +1095,14 @@
           "source": "The Hindu",
           "summary": "Set against the backdrop of the Matu Waterfall, Anini’s new observatory aims to put Arunachal Pradesh on India’s astro-tourism map while introducing visitors to the wonders of its dark skies",
           "published": "2026-12-02T06:51:45+00:00",
+          "regional": true
+        },
+        {
+          "title": "The woman behind the telescope: Nancy Grace Roman",
+          "link": "https://www.mpg.de/27121397/nancy-grace-roman-the-woman-behind-the-telescope",
+          "source": "Max Planck Society",
+          "summary": "She had to fight hard to earn her place in astronomy. Today, a modern space telescope bears her name",
+          "published": "2026-12-01T23:00:00+00:00",
           "regional": true
         },
         {
@@ -1098,11 +1122,19 @@
           "regional": true
         },
         {
-          "title": "New images reveal crater on asteroid hit by NASA’s DART planetary defence mission",
-          "link": "https://www.thehindu.com/sci-tech/science/new-images-reveal-crater-on-asteroid-struck-by-dart-spacecraft/article71745339.ece",
-          "source": "The Hindu",
-          "summary": "The DART, short for Double Asteroid Redirection ⁠Test, spacecraft collided with Dimorphos on September 26, 2022; asteroid tumbles in space, with boulders flying around",
-          "published": "2026-11-26T05:45:16+00:00",
+          "title": "Samsung Galaxy Tab S12 Ultra, S12+ review: Rethinking what a tablet can do",
+          "link": "https://indianexpress.com/article/technology/tech-reviews/samsung-galaxy-tab-s12-ultra-s12-plus-review-2026-10977964/",
+          "source": "Indian Express",
+          "summary": "",
+          "published": "2026-11-25T10:38:13+00:00",
+          "regional": true
+        },
+        {
+          "title": "2 white dwarfs and a red dwarf: Astronomers discover unusual star system near Earth",
+          "link": "https://indianexpress.com/article/technology/science/2-white-dwarfs-and-a-red-dwarf-astronomers-discover-unusual-star-system-near-earth-10976442/",
+          "source": "Indian Express",
+          "summary": "",
+          "published": "2026-11-24T10:04:39+00:00",
           "regional": true
         },
         {
