@@ -1,6 +1,6 @@
 ; ACP observing plan -- Nieves Observatory
-; Generated 2026-12-06 17:03 PST
-; Observing window starts 2026-12-06 18:12 PST  (LST 23:24:33)
+; Generated 2026-12-07 22:22 PST
+; Observing window starts 2026-12-07 18:12 PST  (LST 23:28:29)
 ; Targets sorted by RA from the western horizon eastward.
 
 #AUTOFOCUS
@@ -314,6 +314,14 @@ Jupiter
 #filter r',g',i',z'
 NGC 3115
 
+; Galaxy  mag 10.5  size 12.91'  Coddington's Nebula
+#posang 0
+#count 1,1,1,1
+#interval 600,600,600,600
+#binning 1,1,1,1
+#filter r',g',i',z'
+IC 2574
+
 ; Planet: Mars
 #posang 0
 #count 10
@@ -323,15 +331,7 @@ NGC 3115
 Mars
 #WAITINLIMITS 60
 
-; Galaxy  mag 10.5  size 12.91'  Coddington's Nebula
-#posang 0
-#count 1,1,1,1
-#interval 600,600,600,600
-#binning 1,1,1,1
-#filter r',g',i',z'
-IC 2574
-
-; Supernova 2026sqf in NGC 3310  Type Ia-CSM  mag 13.3  z=0.003310
+; Supernova 2026sqf in NGC 3310  Type Ia-CSM  mag 13.4  z=0.003310
 #posang 0
 #count 3,3
 #interval 300,300
