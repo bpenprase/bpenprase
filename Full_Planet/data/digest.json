@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T23:46:50.388659+00:00",
-  "generated_human": "09 December 2026, 23:46 UTC",
-  "total_items": 133,
+  "generated": "2026-12-11T02:10:07.840102+00:00",
+  "generated_human": "11 December 2026, 02:10 UTC",
+  "total_items": 134,
   "channels": [
     {
       "key": "ai",
@@ -9,6 +9,14 @@
       "tagline": "AI put to work in science and engineering — new materials, proteins, medicines, and discoveries.",
       "accent": "#5AA9E6",
       "items": [
+        {
+          "title": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
+          "link": "https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/",
+          "source": "Scientific American",
+          "summary": "The Poincaré conjecture has been disproved in the fourth dimension with the help of math linked to physics’ monopole particles",
+          "published": "2026-12-10T11:00:00+00:00",
+          "regional": false
+        },
         {
           "title": "This is the math problem that has the NSA and AI start-ups worried",
           "link": "https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/",
@@ -74,14 +82,6 @@
           "regional": false
         },
         {
-          "title": "Extraordinary missions in science",
-          "link": "https://www.scientificamerican.com/article/extraordinary-missions-in-science/",
-          "source": "Scientific American",
-          "summary": "These were the biggest science stories of 2026—from AI’s upending of math to the true cause of heart disease",
-          "published": "2026-12-01T11:00:00+00:00",
-          "regional": false
-        },
-        {
           "title": "Princeton scientists build a computer with living brain cells that could transform AI",
           "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
           "source": "ScienceDaily",
@@ -104,6 +104,22 @@
           "summary": "Scientists have developed an AI tool that can uncover hidden warning signs of bladder cancer up to five years before diagnosis, identifying 85% of cases in a major study involving nearly 70,000 patients.",
           "published": "2026-11-22T03:43:18+00:00",
           "regional": false
+        },
+        {
+          "title": "A day with Meta’s Muse: personal AI agent has promise, but at a privacy price",
+          "link": "https://www.scmp.com/tech/big-tech/article/3377622/day-metas-muse-personal-ai-agent-has-promise-privacy-price",
+          "source": "South China Morning Post",
+          "summary": "It took me only a few minutes of playing around with Muse, Meta Platforms’ personal artificial intelligence agent, which launched in Hong Kong on Thursday, to confront an uncomfortable question: how much of my digital…",
+          "published": "2026-12-10T12:30:54+00:00",
+          "regional": true
+        },
+        {
+          "title": "Lunit seeks FDA approval for AI-powered breast cancer risk prediction solution",
+          "link": "https://www.koreaherald.com/article/10965729",
+          "source": "The Korea Herald",
+          "summary": "Lunit, a Korean medical artificial intelligence company, is making another push for regulatory clearance of its breast cancer risk prediction solution in the United States.",
+          "published": "2026-12-10T06:04:10+00:00",
+          "regional": true
         },
         {
           "title": "Chinese open-weight AI model reaches ‘Mythos-level’ cyber capabilities, researchers find",
@@ -138,51 +154,35 @@
           "regional": true
         },
         {
-          "title": "Business lobby chief highlights Daegu's potential as AI hub",
-          "link": "https://www.koreaherald.com/article/10962955",
-          "source": "The Korea Herald",
-          "summary": "The head of South Korea's major business lobby group on Tuesday highlighted the potential for the southeastern city of Daegu to become an artificial intelligence hub through investment.",
-          "published": "2026-12-08T07:39:31+00:00",
-          "regional": true
-        },
-        {
-          "title": "Govt., Nvidia join hands to establish AI-RAN research and testing hub in S. Korea",
-          "link": "https://www.koreaherald.com/article/10962934",
-          "source": "The Korea Herald",
-          "summary": "South Korea will work with tech giant Nvidia Corp. to establish a research and development hub, as well as testing of key telecommunication infrastructure for physical artificial intelligence, the science ministry said…",
-          "published": "2026-12-08T07:26:46+00:00",
-          "regional": true
-        },
-        {
-          "title": "Seoul, Shanghai deepen ties with focus on AI, biotech",
-          "link": "https://www.koreaherald.com/article/10962917",
-          "source": "The Korea Herald",
-          "summary": "Seoul and Shanghai agreed Monday to deepen technology cooperation, seeking to create new business and investment opportunities in artificial intelligence, biotechnology and digital finance.",
-          "published": "2026-12-08T07:20:22+00:00",
-          "regional": true
-        },
-        {
-          "title": "Korea's AI-led growth faces mounting risks: economist",
-          "link": "https://www.koreaherald.com/article/10962845",
-          "source": "The Korea Herald",
-          "summary": "ERZURUM, Turkey — South Korea's artificial intelligence-driven economic expansion is likely to extend into 2027, but its growing reliance on semiconductors leaves it exposed to a slowdown in US technology investment and…",
-          "published": "2026-12-08T06:55:22+00:00",
-          "regional": true
-        },
-        {
-          "title": "[Exclusive] Korean Army's AI ambitions hit GPU bottleneck",
-          "link": "https://www.koreaherald.com/article/10962769",
-          "source": "The Korea Herald",
-          "summary": "South Korea's Army is turning to artificial intelligence to ease the administrative burden on a shrinking pool of officers and noncommissioned officers, freeing up more time for combat training.",
-          "published": "2026-12-08T06:11:46+00:00",
-          "regional": true
-        },
-        {
           "title": "DeepSeek open-sources code to run AI models on Huawei chips amid US Nvidia scrutiny",
           "link": "https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny",
           "source": "South China Morning Post",
           "summary": "Artificial intelligence start-up DeepSeek announced a milestone in running its models on Huawei Technologies’ chips, as China’s AI industry steps up efforts to use home-grown semiconductors to power large-scale AI…",
           "published": "2026-12-02T08:30:12+00:00",
+          "regional": true
+        },
+        {
+          "title": "Why monetisation remains the missing piece in AI growth story",
+          "link": "https://www.scmp.com/business/markets/article/3376310/why-monetisation-remains-missing-piece-ai-growth-story",
+          "source": "South China Morning Post",
+          "summary": "Amid the artificial intelligence race between the US and China, the monetisation of AI – rather than infrastructure buildout or adoption – will be the key focus for markets in 2027, according to asset manager Amundi.",
+          "published": "2026-11-30T10:30:19+00:00",
+          "regional": true
+        },
+        {
+          "title": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
+          "link": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap",
+          "source": "South China Morning Post",
+          "summary": "Fresh off a strong Hong Kong trading debut, mainland Chinese chip packaging specialist Xinde Semiconductor is betting that tightening US export controls and booming artificial intelligence hardware demand will help it…",
+          "published": "2026-11-29T13:00:11+00:00",
+          "regional": true
+        },
+        {
+          "title": "Huawei forms patent teams for chips and AI, eyeing ecosystem to rival Nvidia",
+          "link": "https://www.scmp.com/tech/big-tech/article/3375756/huawei-forms-patent-teams-chips-and-ai-eyeing-ecosystem-rival-nvidia",
+          "source": "South China Morning Post",
+          "summary": "Huawei Technologies has established dedicated patent teams for semiconductors and artificial intelligence as it seeks to establish an overseas foothold for a computing ecosystem to rival Nvidia’s.",
+          "published": "2026-11-25T10:30:07+00:00",
           "regional": true
         }
       ]
@@ -193,6 +193,14 @@
       "tagline": "New molecules, metals, and polymers for cleaner energy, water, and air.",
       "accent": "#E8A13A",
       "items": [
+        {
+          "title": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+          "source": "ScienceDaily",
+          "summary": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust.",
+          "published": "2026-12-10T13:30:51+00:00",
+          "regional": false
+        },
         {
           "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
           "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
@@ -298,6 +306,38 @@
           "regional": false
         },
         {
+          "title": "Exports up 83 pct in first 10 days of Dec.",
+          "link": "https://www.koreaherald.com/article/10966555",
+          "source": "The Korea Herald",
+          "summary": "South Korea's exports jumped 83.4 percent from a year earlier during the first 10 days of December, data showed Friday, on the back of solid shipments of semiconductor products.",
+          "published": "2026-12-11T01:42:30+00:00",
+          "regional": true
+        },
+        {
+          "title": "New oxybromide achieves ultrafast oxide-ion conduction",
+          "link": "https://sj.jst.go.jp/news/202612/n1210-02k.html",
+          "source": "Science Japan",
+          "summary": "A research group led by Professor Masatomo Yashima of the Department of Chemistry at the School of Science, Institute of Science Tokyo, together with Yusuke Kanenori (a graduate student at the time of the research),…",
+          "published": "2026-12-10T06:09:44+00:00",
+          "regional": true
+        },
+        {
+          "title": "Chip boom to drive Korea's 4% growth in 2027, but structural risks loom",
+          "link": "https://www.koreaherald.com/article/10965731",
+          "source": "The Korea Herald",
+          "summary": "South Korea's economy is expected to maintain growth of around 4 percent in 2027, driven by semiconductor exports and corporate investment, but widening economic disparities and reliance on the AI boom pose significant…",
+          "published": "2026-12-10T06:05:01+00:00",
+          "regional": true
+        },
+        {
+          "title": "AMRO raises Korea's 2026 growth forecast to 3.9%",
+          "link": "https://www.koreaherald.com/article/10965662",
+          "source": "The Korea Herald",
+          "summary": "The ASEAN+3 Macroeconomic Research Office raised its growth forecast for South Korea, citing surging semiconductor exports fueled by global investment in artificial intelligence, while saying a recent stock market…",
+          "published": "2026-12-10T05:31:00+00:00",
+          "regional": true
+        },
+        {
           "title": "Can Korea's new EV tax credit help local makers regain ground?",
           "link": "https://www.koreaherald.com/article/10964377",
           "source": "The Korea Herald",
@@ -306,43 +346,19 @@
           "regional": true
         },
         {
+          "title": "Korea's Q3 growth beats expectations, nominal GDP sees highest year-on-year jump since 1979",
+          "link": "https://www.koreaherald.com/article/10964302",
+          "source": "The Korea Herald",
+          "summary": "South Korea's economy grew more than expected in the July-September period, supported by strong semiconductor exports, putting the Bank of Korea's 3.9 percent growth forecast for the year within reach, central bank data…",
+          "published": "2026-12-09T05:51:24+00:00",
+          "regional": true
+        },
+        {
           "title": "Samsung SDI wins Presidential Award for prismatic EV battery technology",
           "link": "https://www.koreaherald.com/article/10964299",
           "source": "The Korea Herald",
           "summary": "Samsung SDI said Wednesday it won a top government technology prize for developing a high-energy-density prismatic battery for electric vehicles.",
           "published": "2026-12-09T05:50:52+00:00",
-          "regional": true
-        },
-        {
-          "title": "Samsung, SK hynix to showcase latest AI memory chips at CES 2027",
-          "link": "https://www.koreaherald.com/article/10964017",
-          "source": "The Korea Herald",
-          "summary": "Two South Korean semiconductor giants -- Samsung Electronics Co. and SK hynix Inc. -- will participate in next year's CES technology trade show to showcase next-generation memory chips aimed at strengthening their…",
-          "published": "2026-12-09T04:52:18+00:00",
-          "regional": true
-        },
-        {
-          "title": "LG Energy expects to restart all battery plants by Wed. afternoon",
-          "link": "https://www.koreaherald.com/article/10963769",
-          "source": "The Korea Herald",
-          "summary": "LG Energy Solution Ltd., South Korea's leading battery maker, said Wednesday it expects all 15 of its global plants to have resumed operations by Wednesday afternoon following a weekend cyberattack.",
-          "published": "2026-12-09T02:16:37+00:00",
-          "regional": true
-        },
-        {
-          "title": "Korea's Q3 growth revised up to 1.1% on chip exports",
-          "link": "https://www.koreaherald.com/article/10963619",
-          "source": "The Korea Herald",
-          "summary": "South Korea's economy grew faster than expected in the July-September period, supported by robust semiconductor exports, according to the central bank.",
-          "published": "2026-12-09T01:19:10+00:00",
-          "regional": true
-        },
-        {
-          "title": "Korea's AI-led growth faces mounting risks: economist",
-          "link": "https://www.koreaherald.com/article/10962845",
-          "source": "The Korea Herald",
-          "summary": "ERZURUM, Turkey — South Korea's artificial intelligence-driven economic expansion is likely to extend into 2027, but its growing reliance on semiconductors leaves it exposed to a slowdown in US technology investment and…",
-          "published": "2026-12-08T06:55:22+00:00",
           "regional": true
         },
         {
@@ -368,14 +384,6 @@
           "summary": "Experts underline the importance of cost reduction in future missions",
           "published": "2026-12-04T09:53:46+00:00",
           "regional": true
-        },
-        {
-          "title": "DeepSeek open-sources code to run AI models on Huawei chips amid US Nvidia scrutiny",
-          "link": "https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny",
-          "source": "South China Morning Post",
-          "summary": "Artificial intelligence start-up DeepSeek announced a milestone in running its models on Huawei Technologies’ chips, as China’s AI industry steps up efforts to use home-grown semiconductors to power large-scale AI…",
-          "published": "2026-12-02T08:30:12+00:00",
-          "regional": true
         }
       ]
     },
@@ -394,19 +402,19 @@
           "regional": false
         },
         {
+          "title": "Bengaluru start-up builds vast database linking DNA and protein data, open-sources key protein catalogues",
+          "link": "https://www.thehindu.com/news/cities/bangalore/bengaluru-start-up-builds-vast-database-linking-dna-and-protein-data-open-sources-key-protein-catalogues/article71799914.ece",
+          "source": "The Hindu",
+          "summary": "Database may support a range of molecular design applications, including designing better antibodies, gene-editing systems, drug delivery systems and enzymes for various applications, such as breaking down plastics",
+          "published": "2026-12-10T15:43:40+00:00",
+          "regional": true
+        },
+        {
           "title": "AIDS Day: from a cancer drug to CRISPR, science still hunts a true HIV cure",
           "link": "https://www.thehindu.com/sci-tech/science/aids-day-from-a-cancer-drug-to-crispr-science-still-hunts-a-true-hiv-cure/article71757337.ece",
           "source": "The Hindu",
           "summary": "Antiretroviral therapy remains our greatest, and to date only, success against HIV. It is not a cure in the true sense of the word but it is by no means a trivial achievement either.",
           "published": "2026-11-29T11:02:41+00:00",
-          "regional": true
-        },
-        {
-          "title": "DREADD: Chinese scientists have started testing daring brain therapy",
-          "link": "https://www.thehindu.com/sci-tech/science/dreadd-chinese-scientists-have-started-testing-daring-brain-therapy/article71757188.ece",
-          "source": "The Hindu",
-          "summary": "DREADD is a combination of gene therapy with a repurposed antipsychotic, which most researchers had long considered to be too risky to try in humans.",
-          "published": "2026-11-29T07:53:20+00:00",
           "regional": true
         }
       ]
@@ -417,6 +425,14 @@
       "tagline": "New ways to generate clean energy, capture carbon, and bring fresh water and power to people, cities, and transport.",
       "accent": "#33C6D6",
       "items": [
+        {
+          "title": "Wales drops green power target as part of new energy strategy",
+          "link": "https://www.bbc.co.uk/news/articles/c3ly7xk0x49no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Science",
+          "summary": "The Welsh government says that by 2040 it wants to have \"substantially expanded renewable energy generation\".",
+          "published": "2026-12-08T15:38:14+00:00",
+          "regional": false
+        },
         {
           "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
           "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
@@ -431,14 +447,6 @@
           "source": "ScienceDaily",
           "summary": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions.",
           "published": "2026-12-04T23:09:11+00:00",
-          "regional": false
-        },
-        {
-          "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
-          "link": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Science",
-          "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
-          "published": "2026-12-04T06:28:28+00:00",
           "regional": false
         },
         {
@@ -490,22 +498,6 @@
           "regional": true
         },
         {
-          "title": "Hyundai Nexo sets Guinness record for single hydrogen fill",
-          "link": "https://www.koreaherald.com/article/10963886",
-          "source": "The Korea Herald",
-          "summary": "Hyundai Motor’s Nexo set a Guinness World Record for the longest distance driven by a hydrogen fuel cell vehicle on a single fill, covering 1,468.95 kilometers on public roads in Japan without refueling.",
-          "published": "2026-12-09T02:37:53+00:00",
-          "regional": true
-        },
-        {
-          "title": "LG Energy expects to restart all battery plants by Wed. afternoon",
-          "link": "https://www.koreaherald.com/article/10963769",
-          "source": "The Korea Herald",
-          "summary": "LG Energy Solution Ltd., South Korea's leading battery maker, said Wednesday it expects all 15 of its global plants to have resumed operations by Wednesday afternoon following a weekend cyberattack.",
-          "published": "2026-12-09T02:16:37+00:00",
-          "regional": true
-        },
-        {
           "title": "Germany's energy transition boosted by first electricity highway",
           "link": "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss_en_environment-22607-xml-mrss",
           "source": "Deutsche Welle",
@@ -546,11 +538,27 @@
           "regional": true
         },
         {
+          "title": "Germany slips in climate protection rankings as other countries make gains",
+          "link": "https://www.dw.com/en/germany-slips-in-climate-protection-rankings-as-other-countries-make-gains/a-79913635?maca=en-rss_en_environment-22607-xml-mrss",
+          "source": "Deutsche Welle",
+          "summary": "Record renewable energy growth is driving climate progress in some countries, but Germany and many major emitters are falling behind.",
+          "published": "2026-11-11T06:41:00+00:00",
+          "regional": true
+        },
+        {
           "title": "Green chemistry: Producing hydrogen peroxide more efficiently",
           "link": "https://www.mpg.de/27052948/making-the-sustainable-production-of-hydrogen-peroxide-more-efficient",
           "source": "Max Planck Society",
           "summary": "The versatile substance can be produced sustainably and with high yield using a custom-designed photocatalyst.",
           "published": "2026-11-10T12:00:00+00:00",
+          "regional": true
+        },
+        {
+          "title": "Why electrification is the climate game changer we need",
+          "link": "https://www.dw.com/en/why-electrification-is-the-climate-game-changer-we-need/a-79615979?maca=en-rss_en_environment-22607-xml-mrss",
+          "source": "Deutsche Welle",
+          "summary": "From EVs and electric buses on the road, heat pumps warming homes and solar panels powering appliances, the shift to electrifying tech is already in full swing. But what exactly does \"electrification\" mean?",
+          "published": "2026-11-10T08:00:00+00:00",
           "regional": true
         }
       ]
@@ -561,6 +569,30 @@
       "tagline": "New missions, spacecraft, and technologies — NASA, ESA, ISRO, JAXA, SpaceX, CNES, and more.",
       "accent": "#F0894E",
       "items": [
+        {
+          "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+          "link": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+          "source": "NASA",
+          "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth.",
+          "published": "2026-12-10T16:30:00+00:00",
+          "regional": false
+        },
+        {
+          "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+          "source": "ScienceDaily",
+          "summary": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter.",
+          "published": "2026-12-10T12:01:33+00:00",
+          "regional": false
+        },
+        {
+          "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+          "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+          "source": "ESA",
+          "summary": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury.",
+          "published": "2026-12-10T09:40:00+00:00",
+          "regional": false
+        },
         {
           "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
           "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
@@ -586,27 +618,11 @@
           "regional": false
         },
         {
-          "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-          "link": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
-          "source": "NASA",
-          "summary": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday.",
-          "published": "2026-12-09T18:14:54+00:00",
-          "regional": false
-        },
-        {
-          "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-          "link": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
-          "source": "NASA",
-          "summary": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system.",
-          "published": "2026-12-09T17:33:54+00:00",
-          "regional": false
-        },
-        {
-          "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-          "link": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
-          "source": "NASA",
-          "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system.",
-          "published": "2026-12-09T17:30:08+00:00",
+          "title": "Deep space first: Hera asteroid mission learns to fly itself",
+          "link": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
+          "source": "ESA",
+          "summary": "In a first for any European deep space mission, ESA’s Hera spacecraft fired its thrusters to change its course with no supervision from ground control on Earth.",
+          "published": "2026-12-08T23:00:00+00:00",
           "regional": false
         },
         {
@@ -698,14 +714,6 @@
           "regional": false
         },
         {
-          "title": "NASA’s moon rover PROMISE marks a new era for lunar exploration",
-          "link": "https://www.scientificamerican.com/article/nasas-moon-rover-promise-marks-a-new-era-for-lunar-exploration/",
-          "source": "Scientific American",
-          "summary": "The space agency is going all in on “opportunistic science” with a moon rover originally designed for Mars",
-          "published": "2026-12-01T12:45:00+00:00",
-          "regional": false
-        },
-        {
           "title": "Moment Nasa spacecraft hit asteroid - and what happened next",
           "link": "https://www.bbc.co.uk/news/videos/cwe9kxpgz2kpo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Science",
@@ -754,11 +762,19 @@
           "regional": false
         },
         {
-          "title": "Samsung Card launches first union in 38 years, seeks pay reforms",
-          "link": "https://www.koreaherald.com/article/10964557",
-          "source": "The Korea Herald",
-          "summary": "Samsung Card has launched its first labor union in 38 years, following unionization efforts at Samsung Electronics.",
-          "published": "2026-12-09T08:41:35+00:00",
+          "title": "WeRide launches GENESIS 2.0 to train autonomous vehicles in controllable parallel worlds",
+          "link": "https://technode.com/2026/12/10/weride-launches-genesis-2-0-to-train-autonomous-vehicles-in-controllable-parallel-worlds/",
+          "source": "TechNode",
+          "summary": "WeRide has introduced GENESIS 2.0, a world model that generates driving scenarios and simulates different outcomes from the same starting conditions.",
+          "published": "2026-12-10T07:11:43+00:00",
+          "regional": true
+        },
+        {
+          "title": "Resistance mounts to SpaceX Starmind megaconstellation of 1M satellites",
+          "link": "https://www.thehindu.com/sci-tech/science/resistance-mounts-to-spacex-starmind-megaconstellation-of-1m-satellites/article71798431.ece",
+          "source": "The Hindu",
+          "summary": "The International Astronomical Union has warned that Starmind could undermine billions of dollars’ worth of public investments in astronomical facilities worldwide",
+          "published": "2026-12-10T05:24:25+00:00",
           "regional": true
         },
         {
@@ -824,14 +840,6 @@
           "summary": "The three astronauts exited the capsule and were in good physical condition, the report said, describing the mission as a \"complete success”",
           "published": "2026-11-29T23:58:12+00:00",
           "regional": true
-        },
-        {
-          "title": "What happens to Earth’s environment if SpaceX launches 1 million satellites?",
-          "link": "https://indianexpress.com/article/technology/science/what-happens-to-earths-environment-if-spacex-launches-1-million-satellites-10981912/",
-          "source": "Indian Express",
-          "summary": "",
-          "published": "2026-11-28T02:50:24+00:00",
-          "regional": true
         }
       ]
     },
@@ -842,11 +850,19 @@
       "accent": "#B98CE0",
       "items": [
         {
-          "title": "Exomoons at last? Astronomers spy three candidates around a single world",
-          "link": "https://www.scientificamerican.com/article/exomoons-at-last-astronomers-spy-three-candidates-around-a-single-world/",
-          "source": "Scientific American",
-          "summary": "STORM 58 may be the first known world outside our solar system to host moons. Whether its companions are truly moons, though, is up for debate",
-          "published": "2026-12-09T15:00:00+00:00",
+          "title": "Astronomers discover the first known “disappearing planet”",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+          "source": "ScienceDaily",
+          "summary": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor.",
+          "published": "2026-12-10T12:52:44+00:00",
+          "regional": false
+        },
+        {
+          "title": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+          "link": "https://www.eso.org/public/news/eso2615/",
+          "source": "ESO",
+          "summary": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going.",
+          "published": "2026-12-10T08:00:00+00:00",
           "regional": false
         },
         {
@@ -1018,14 +1034,6 @@
           "regional": false
         },
         {
-          "title": "After 8 years in space, a groundbreaking X-ray telescope finally opens its eyes",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261120075547.htm",
-          "source": "ScienceDaily",
-          "summary": "After eight years and 10 billion kilometers in space, a groundbreaking X-ray telescope heading to Mercury has captured its first cosmic observations and is performing even better than scientists expected.",
-          "published": "2026-11-21T02:11:14+00:00",
-          "regional": false
-        },
-        {
           "title": "Two massive stars may be secretly feeding the Milky Way’s supermassive black hole",
           "link": "https://www.sciencedaily.com/releases/2026/11/261119194605.htm",
           "source": "ScienceDaily",
@@ -1034,11 +1042,11 @@
           "regional": false
         },
         {
-          "title": "How a PhD student used Anthropic’s Claude AI to spot a hidden dwarf planet candidate",
-          "link": "https://indianexpress.com/article/technology/science/phd-student-anthropic-claude-ai-dwarf-planet-discovery-10998167/",
-          "source": "Indian Express",
-          "summary": "",
-          "published": "2026-12-09T08:00:22+00:00",
+          "title": "Shaped like a treble clef: What masterpiece is this galaxy cluster performing?",
+          "link": "https://sj.jst.go.jp/news/202612/n1211-01p.html",
+          "source": "Science Japan",
+          "summary": "A shape resembling a treble clef on a musical score floats in the pitch-black universe.",
+          "published": "2026-12-11T05:30:02+00:00",
           "regional": true
         },
         {
@@ -1047,14 +1055,6 @@
           "source": "Max Planck Society",
           "summary": "NASA has unveiled the first seven images from its Nancy Grace Roman Space Telescope. The observatory also carries technology developed by Max Planck researchers",
           "published": "2026-12-08T23:00:00+00:00",
-          "regional": true
-        },
-        {
-          "title": "NASA’s Roman Telescope shares first images of cosmos: ‘Hundreds of thousands of light-years in view’",
-          "link": "https://indianexpress.com/article/technology/science/nasas-roman-telescope-widest-ever-panoramic-views-cosmos-light-years-10996465/",
-          "source": "Indian Express",
-          "summary": "",
-          "published": "2026-12-08T07:42:43+00:00",
           "regional": true
         },
         {
@@ -1111,6 +1111,14 @@
           "source": "The Hindu",
           "summary": "",
           "published": "2026-11-29T08:09:44+00:00",
+          "regional": true
+        },
+        {
+          "title": "New quasar record tightens constraints on black hole formation scenarios",
+          "link": "https://www.mpg.de/27030818/new-quasar-record-tightens-constraints-on-black-hole-formation-scenarios",
+          "source": "Max Planck Society",
+          "summary": "Euclid observes a supermassive black hole only 630 million years after the big bang",
+          "published": "2026-11-24T08:00:00+00:00",
           "regional": true
         }
       ]
