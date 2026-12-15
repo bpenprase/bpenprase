@@ -1,26 +1,10 @@
 ; ACP observing plan -- Nieves Observatory
-; Generated 2026-12-14 00:31 PST
-; Observing window starts 2026-12-14 18:14 PST  (LST 23:58:06)
+; Generated 2026-12-15 06:35 PST
+; Observing window starts 2026-12-15 18:14 PST  (LST 00:02:02)
 ; Targets sorted by RA from the western horizon eastward.
 
 #AUTOFOCUS
 #TRACKON
-
-; HII Region  mag 4.0  size 120.00'  North America Nebula
-#posang 0
-#count 1,1,1,1
-#interval 600,600,600,600
-#binning 1,3,3,3
-#filter r',Ha,OIII,SII
-NGC 7000
-
-; Nebula  mag 7.2  size 10.00'  Iris Nebula
-#posang 0
-#count 1,1,1,1
-#interval 600,600,600,600
-#binning 1,3,3,3
-#filter r',Ha,OIII,SII
-NGC 7023
 
 ; Open Cluster  mag 4.6  size 19.50'
 #posang 0
@@ -474,6 +458,22 @@ NGC 6992
 #binning 1,3,3,3
 #filter r',Ha,OIII,SII
 NGC 6995
+
+; HII Region  mag 4.0  size 120.00'  North America Nebula
+#posang 0
+#count 1,1,1,1
+#interval 600,600,600,600
+#binning 1,3,3,3
+#filter r',Ha,OIII,SII
+NGC 7000
+
+; Nebula  mag 7.2  size 10.00'  Iris Nebula
+#posang 0
+#count 1,1,1,1
+#interval 600,600,600,600
+#binning 1,3,3,3
+#filter r',Ha,OIII,SII
+NGC 7023
 
 ; Asteroid Vesta (ACP resolves position; WAITINLIMITS guards)
 #posang 0
