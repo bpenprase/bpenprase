@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-16T19:14:01.342275+00:00",
-  "generated_human": "16 December 2026, 19:14 UTC",
-  "total_items": 131,
+  "generated": "2026-12-17T15:30:16.722174+00:00",
+  "generated_human": "17 December 2026, 15:30 UTC",
+  "total_items": 133,
   "channels": [
     {
       "key": "ai",
@@ -9,6 +9,22 @@
       "tagline": "AI put to work in science and engineering — new materials, proteins, medicines, and discoveries.",
       "accent": "#5AA9E6",
       "items": [
+        {
+          "title": "These 10 charts show what changed in AI in 2026",
+          "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+          "source": "MIT Technology Review",
+          "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
+          "published": "2026-12-17T09:40:09+00:00",
+          "regional": false
+        },
+        {
+          "title": "Cryptographers sound alarm as AI firms limit access to frontier models",
+          "link": "https://www.science.org/content/article/cryptographers-sound-alarm-ai-firms-limit-access-frontier-models",
+          "source": "Science (AAAS)",
+          "summary": "Open letter calls on companies to remove barriers to encryption research",
+          "published": "2026-12-16T02:25:00+00:00",
+          "regional": false
+        },
         {
           "title": "AI could help prevent rheumatoid arthritis before the pain begins",
           "link": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
@@ -90,20 +106,28 @@
           "regional": false
         },
         {
-          "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-          "link": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-          "source": "IEEE Spectrum",
-          "summary": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job.",
-          "published": "2026-11-27T14:00:01+00:00",
-          "regional": false
+          "title": "Kakao's AI agent developed under gov't program tops 1 mln users 2 days after launch",
+          "link": "https://www.koreaherald.com/article/10973059",
+          "source": "The Korea Herald",
+          "summary": "The number of users registering for Kakao Corp.'s artificial intelligence (AI) agent developed under a government initiative surpassed 1 million Thursday, two days after its launch, the company said.",
+          "published": "2026-12-17T07:39:53+00:00",
+          "regional": true
         },
         {
-          "title": "BBC Inside Science",
-          "link": "https://www.bbc.co.uk/sounds/play/w3ct978n?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Science",
-          "summary": "One of the greatest problems in the history of mathematics has been solved by AI.",
-          "published": "2026-11-26T21:00:00+00:00",
-          "regional": false
+          "title": "Yanolja rolls out AI pricing tech on global B2B travel unit YGG",
+          "link": "https://www.koreaherald.com/article/10972903",
+          "source": "The Korea Herald",
+          "summary": "Yanolja Group said Thursday it is introducing an artificial intelligence pricing tool at Yanolja Go Global, its wholesale travel distribution arm, to help travel suppliers and booking platforms set competitive prices…",
+          "published": "2026-12-17T06:26:33+00:00",
+          "regional": true
+        },
+        {
+          "title": "K bank rolls out AI governance framework to strengthen risk oversight",
+          "link": "https://www.koreaherald.com/article/10971513",
+          "source": "The Korea Herald",
+          "summary": "K bank said Wednesday it has launched a bankwide artificial intelligence governance framework to strengthen risk management as the internet-only lender expands its AI-powered financial services.",
+          "published": "2026-12-16T06:11:51+00:00",
+          "regional": true
         },
         {
           "title": "As the US-China AI race heats up, is Beijing happy playing second fiddle?",
@@ -160,30 +184,6 @@
           "summary": "Leading figures in China’s artificial intelligence industry have spoken out against proposed US restrictions that would require real-name “know your customer” (KYC) verification for users downloading and accessing…",
           "published": "2026-12-11T12:30:11+00:00",
           "regional": true
-        },
-        {
-          "title": "A day with Meta’s Muse: personal AI agent has promise, but at a privacy price",
-          "link": "https://www.scmp.com/tech/big-tech/article/3377622/day-metas-muse-personal-ai-agent-has-promise-privacy-price",
-          "source": "South China Morning Post",
-          "summary": "It took me only a few minutes of playing around with Muse, Meta Platforms’ personal artificial intelligence agent, which launched in Hong Kong on Thursday, to confront an uncomfortable question: how much of my digital…",
-          "published": "2026-12-10T12:30:54+00:00",
-          "regional": true
-        },
-        {
-          "title": "Chinese open-weight AI model reaches ‘Mythos-level’ cyber capabilities, researchers find",
-          "link": "https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find",
-          "source": "South China Morning Post",
-          "summary": "A major Chinese artificial intelligence start-up has closed the gap with top US firms on offensive cyber capabilities, raising fresh security concerns over the spread of freely downloadable hacking tools, according to…",
-          "published": "2026-12-09T13:30:08+00:00",
-          "regional": true
-        },
-        {
-          "title": "Alibaba overhauls operations in AI-driven restructuring, uniting enterprise teams",
-          "link": "https://www.scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams",
-          "source": "South China Morning Post",
-          "summary": "Alibaba Group Holding is bringing its workplace and developer software businesses into a single unit in a major artificial intelligence-driven restructuring.",
-          "published": "2026-12-09T08:30:10+00:00",
-          "regional": true
         }
       ]
     },
@@ -193,6 +193,22 @@
       "tagline": "New molecules, metals, and polymers for cleaner energy, water, and air.",
       "accent": "#E8A13A",
       "items": [
+        {
+          "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+          "source": "ScienceDaily",
+          "summary": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable.",
+          "published": "2026-12-17T05:50:58+00:00",
+          "regional": false
+        },
+        {
+          "title": "A clever physics trick could capture the sunlight that solar panels miss",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
+          "source": "ScienceDaily",
+          "summary": "Researchers have devised a promising way to turn graphene into a more effective light-harvesting material using magnetic fields and electrical voltages.",
+          "published": "2026-12-17T04:21:43+00:00",
+          "regional": false
+        },
         {
           "title": "The weird and wild history of chemistry",
           "link": "https://www.scientificamerican.com/podcast/episode/the-weird-and-wild-history-of-chemistry/",
@@ -314,19 +330,27 @@
           "regional": false
         },
         {
-          "title": "Samsung restricts smart glasses at chip facilities days after launching its own",
-          "link": "https://www.koreaherald.com/article/10970207",
+          "title": "Samsung triples Texas chip investment to $133b in 2nm race with TSMC",
+          "link": "https://www.koreaherald.com/article/10972847",
           "source": "The Korea Herald",
-          "summary": "Samsung Electronics has temporarily barred smart glasses from its semiconductor facilities, just four days after launching its own artificial intelligence-powered eyewear developed with Google and Korean eyewear brand…",
-          "published": "2026-12-15T06:35:04+00:00",
+          "summary": "Samsung Electronics plans to more than triple its semiconductor investment in Texas to as much as $133 billion, as rival Taiwan Semiconductor Manufacturing Co. prepares to build a 2-nanometer chip plant in the state.",
+          "published": "2026-12-17T05:59:48+00:00",
           "regional": true
         },
         {
-          "title": "Chip boom-driven inflationary pressures to intensify next year: BOK",
-          "link": "https://www.koreaherald.com/article/10970123",
+          "title": "Samsung Electronics plans nearly $96b in additional US chip investment in Texas",
+          "link": "https://www.koreaherald.com/article/10972249",
           "source": "The Korea Herald",
-          "summary": "Inflationary pressures are expected to continue next year as a semiconductor-driven economic recovery adds to lingering cost increases, Bank of Korea Gov. Shin Hyun-song said Tuesday.",
-          "published": "2026-12-15T05:57:36+00:00",
+          "summary": "Samsung Electronics Co. said Wednesday it plans to make nearly $96 billion in additional investment in its semiconductor operations in the US state of Texas, including the construction of three new chipmaking plants.",
+          "published": "2026-12-17T00:42:29+00:00",
+          "regional": true
+        },
+        {
+          "title": "Seoul stocks open sharply higher on revived hopes for AI trade",
+          "link": "https://www.koreaherald.com/article/10972223",
+          "source": "The Korea Herald",
+          "summary": "Seoul stocks opened sharply higher Thursday, as sentiment improved around artificial intelligence trade, notably semiconductors.",
+          "published": "2026-12-17T00:34:34+00:00",
           "regional": true
         },
         {
@@ -338,35 +362,11 @@
           "regional": true
         },
         {
-          "title": "SK hynix eyes Japan expansion as AI memory race intensifies",
-          "link": "https://www.koreaherald.com/article/10970081",
-          "source": "The Korea Herald",
-          "summary": "SK hynix is weighing a multibillion-dollar chip packaging investment in Japan, a move that could deepen ties between South Korean memory makers and Japanese semiconductor suppliers as advanced packaging becomes a…",
-          "published": "2026-12-15T05:28:49+00:00",
-          "regional": true
-        },
-        {
           "title": "NCL scientist’s chemistry could reduce India’s imports, clean manufacturing",
           "link": "https://www.thehindu.com/sci-tech/science/ncl-scientists-chemistry-offers-to-reduce-indias-imports-clean-manufacturing/article71812853.ece",
           "source": "The Hindu",
           "summary": "In an interview with The Hindu, Amol Kulkarni of the CSIR-National Chemical Laboratory discusses the science of solvent-free manufacturing, its potential to make India’s chemical industry more competitive, and what it…",
           "published": "2026-12-14T05:14:53+00:00",
-          "regional": true
-        },
-        {
-          "title": "Leibniz Prize for Beatriz Roldán Cuenya",
-          "link": "https://www.mpg.de/27143598/leibniz-prize-for-beatriz-roldan-cuenya",
-          "source": "Max Planck Society",
-          "summary": "The Fritz Haber Institute Director is honoured for her contributions to electrocatalysis and the use of CO2 as a raw material",
-          "published": "2026-12-09T23:00:00+00:00",
-          "regional": true
-        },
-        {
-          "title": "Algorithmic detection measures of child sexual abuse material concern privacy experts",
-          "link": "https://www.mpg.de/27128369/eu-trilogue-privacy-issues-related-to-csam-detection-algorithms",
-          "source": "Max Planck Society",
-          "summary": "Final negotiations of EU‘s legislative procedure: Experts in cybersecurity and privacy warn that algorithmic detection methods and chat control pose a threat to the privacy of innocent people",
-          "published": "2026-12-07T18:00:00+00:00",
           "regional": true
         },
         {
@@ -392,6 +392,14 @@
           "summary": "Artificial intelligence start-up DeepSeek announced a milestone in running its models on Huawei Technologies’ chips, as China’s AI industry steps up efforts to use home-grown semiconductors to power large-scale AI…",
           "published": "2026-12-02T08:30:12+00:00",
           "regional": true
+        },
+        {
+          "title": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
+          "link": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap",
+          "source": "South China Morning Post",
+          "summary": "Fresh off a strong Hong Kong trading debut, mainland Chinese chip packaging specialist Xinde Semiconductor is betting that tightening US export controls and booming artificial intelligence hardware demand will help it…",
+          "published": "2026-11-29T13:00:11+00:00",
+          "regional": true
         }
       ]
     },
@@ -402,11 +410,11 @@
       "accent": "#5FBF9B",
       "items": [
         {
-          "title": "Nature retracts Chinese gene-editing paper linked to girl’s death",
-          "link": "https://www.science.org/content/article/nature-retracts-chinese-gene-editing-paper-linked-girl-s-death",
-          "source": "Science (AAAS)",
-          "summary": "Journal cited data inconsistencies and concerns over the animal experiments that led to controversial clinical trial",
-          "published": "2026-12-15T06:10:00+00:00",
+          "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+          "source": "ScienceDaily",
+          "summary": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable.",
+          "published": "2026-12-17T05:50:58+00:00",
           "regional": false
         },
         {
@@ -433,6 +441,22 @@
       "tagline": "New ways to generate clean energy, capture carbon, and bring fresh water and power to people, cities, and transport.",
       "accent": "#33C6D6",
       "items": [
+        {
+          "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
+          "source": "ScienceDaily",
+          "summary": "Offshore wind farms are quietly reshaping the North Sea, redistributing up to 1.5 million tons of mud and its associated carbon every year.",
+          "published": "2026-12-17T11:24:06+00:00",
+          "regional": false
+        },
+        {
+          "title": "A clever physics trick could capture the sunlight that solar panels miss",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
+          "source": "ScienceDaily",
+          "summary": "Researchers have devised a promising way to turn graphene into a more effective light-harvesting material using magnetic fields and electrical voltages.",
+          "published": "2026-12-17T04:21:43+00:00",
+          "regional": false
+        },
         {
           "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
           "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
@@ -474,19 +498,19 @@
           "regional": false
         },
         {
+          "title": "Yeast And Light Offer A New Route To Hydrogen Storage",
+          "link": "https://www.asianscientist.com/2026/12/general/yeast-and-light-offer-a-new-route-to-hydrogen-storage/",
+          "source": "Asian Scientist",
+          "summary": "Japanese researchers have developed a recyclable hydrogen storage system that addresses the challenges of producing, compressing, and transporting hydrogen gas.",
+          "published": "2026-12-17T02:52:38+00:00",
+          "regional": true
+        },
+        {
           "title": "Quorum sensing: Scientists are snooping on bacteria to clean water, fight disease",
           "link": "https://www.thehindu.com/sci-tech/science/quorum-sensing-scientists-are-snooping-on-bacteria-to-clean-water-fight-disease/article71820765.ece",
           "source": "The Hindu",
           "summary": "Long before humans or even complex life emerged on the earth, bacteria had mastered social networking and collective action",
           "published": "2026-12-16T03:41:35+00:00",
-          "regional": true
-        },
-        {
-          "title": "HD Hyundai Electric to invest W591.9b amid surging global power demand",
-          "link": "https://www.koreaherald.com/article/10970423",
-          "source": "The Korea Herald",
-          "summary": "HD Hyundai Electric plans to invest 591.9 billion won ($441.7 million) to expand production in South Korea and the US, as the global rollout of artificial intelligence data centers and upgrades to aging power grids…",
-          "published": "2026-12-15T09:02:06+00:00",
           "regional": true
         },
         {
@@ -562,6 +586,38 @@
       "accent": "#F0894E",
       "items": [
         {
+          "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+          "source": "ScienceDaily",
+          "summary": "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper.",
+          "published": "2026-12-17T02:57:16+00:00",
+          "regional": false
+        },
+        {
+          "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+          "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+          "source": "NASA",
+          "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim.",
+          "published": "2026-12-16T23:03:19+00:00",
+          "regional": false
+        },
+        {
+          "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+          "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+          "source": "NASA",
+          "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail.",
+          "published": "2026-12-16T21:08:26+00:00",
+          "regional": false
+        },
+        {
+          "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+          "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+          "source": "NASA",
+          "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign.",
+          "published": "2026-12-16T18:53:01+00:00",
+          "regional": false
+        },
+        {
           "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
           "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
           "source": "NASA",
@@ -586,27 +642,11 @@
           "regional": false
         },
         {
-          "title": "Aqua Satellite Eyes Punjab Fires",
-          "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
-          "source": "NASA",
-          "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
-          "published": "2026-12-16T05:01:00+00:00",
-          "regional": false
-        },
-        {
           "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
           "link": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
           "source": "ScienceDaily",
           "summary": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph.",
           "published": "2026-12-16T00:19:24+00:00",
-          "regional": false
-        },
-        {
-          "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-          "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-          "source": "NASA",
-          "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station.",
-          "published": "2026-12-15T18:21:41+00:00",
           "regional": false
         },
         {
@@ -623,14 +663,6 @@
           "source": "ESA",
           "summary": "Meeting in Rome on 15 December, ESA Member States have taken important steps towards developing a European capability to transport astronauts into space, strengthening Europe’s presence on the Moon and preparing a…",
           "published": "2026-12-15T16:00:00+00:00",
-          "regional": false
-        },
-        {
-          "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-          "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-          "source": "NASA",
-          "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by…",
-          "published": "2026-12-15T14:49:30+00:00",
           "regional": false
         },
         {
@@ -746,19 +778,11 @@
           "regional": false
         },
         {
-          "title": "Moment Nasa spacecraft hit asteroid - and what happened next",
-          "link": "https://www.bbc.co.uk/news/videos/cwe9kxpgz2kpo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Science",
-          "summary": "The crash was \"like something out of a disaster movie\", the BBC's science editor Rebecca Morelle says.",
-          "published": "2026-11-25T20:11:46+00:00",
-          "regional": false
-        },
-        {
-          "title": "ByteDance launches Seedance 2.6 with improved video editing and extension",
-          "link": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/",
-          "source": "TechNode",
-          "summary": "ByteDance on Wednesday unveiled Seedance 2.6 at its Volcano Engine FORCE conference in Shanghai, introducing flagship and Flash versions of its video generation model.",
-          "published": "2026-12-16T08:42:54+00:00",
+          "title": "S. Korea targets offshore landing of reusable rocket booster by 2035",
+          "link": "https://www.koreaherald.com/article/10973058",
+          "source": "The Korea Herald",
+          "summary": "South Korea aims to land the first stage of its next-generation space rocket on an offshore platform by 2035 under a proposed road map for reusable rocket development, a state-run aerospace research institute said…",
+          "published": "2026-12-17T07:39:42+00:00",
           "regional": true
         },
         {
@@ -841,6 +865,22 @@
       "tagline": "New telescopes, satellites, and discoveries across the cosmos.",
       "accent": "#B98CE0",
       "items": [
+        {
+          "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+          "source": "ScienceDaily",
+          "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang.",
+          "published": "2026-12-17T08:16:48+00:00",
+          "regional": false
+        },
+        {
+          "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+          "source": "ScienceDaily",
+          "summary": "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper.",
+          "published": "2026-12-17T02:57:16+00:00",
+          "regional": false
+        },
         {
           "title": "Galaxy discovery casts light on how stars form",
           "link": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
@@ -1010,36 +1050,12 @@
           "regional": false
         },
         {
-          "title": "A star exploded nearly 850 years ago but somehow survived",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
-          "source": "ScienceDaily",
-          "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181.",
-          "published": "2026-12-01T13:26:31+00:00",
-          "regional": false
-        },
-        {
           "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
           "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
           "source": "ScienceDaily",
           "summary": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars.",
           "published": "2026-11-28T01:30:16+00:00",
           "regional": false
-        },
-        {
-          "title": "Astronomers may have discovered a black hole born before the first stars",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261122060346.htm",
-          "source": "ScienceDaily",
-          "summary": "A mysterious object named Phoebe, detected when it briefly magnified a distant star, could be a primordial black hole formed just after the Big Bang.",
-          "published": "2026-11-26T02:00:33+00:00",
-          "regional": false
-        },
-        {
-          "title": "Shaped like a treble clef: What masterpiece is this galaxy cluster performing?",
-          "link": "https://sj.jst.go.jp/news/202612/n1211-01p.html",
-          "source": "Science Japan",
-          "summary": "A shape resembling a treble clef on a musical score floats in the pitch-black universe.",
-          "published": "2026-12-11T05:30:02+00:00",
-          "regional": true
         },
         {
           "title": "Three ERC Consolidator Grants for Max Planck researchers",
