@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17T15:30:16.722174+00:00",
-  "generated_human": "17 December 2026, 15:30 UTC",
-  "total_items": 133,
+  "generated": "2026-12-18T15:30:20.801474+00:00",
+  "generated_human": "18 December 2026, 15:30 UTC",
+  "total_items": 135,
   "channels": [
     {
       "key": "ai",
@@ -10,11 +10,35 @@
       "accent": "#5AA9E6",
       "items": [
         {
+          "title": "AI could spot early signs of Alzheimer’s in under a minute",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+          "source": "ScienceDaily",
+          "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak.",
+          "published": "2026-12-18T12:53:19+00:00",
+          "regional": false
+        },
+        {
+          "title": "Your voice may reveal how fast your brain and body are aging",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+          "source": "ScienceDaily",
+          "summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia.",
+          "published": "2026-12-18T10:47:39+00:00",
+          "regional": false
+        },
+        {
           "title": "These 10 charts show what changed in AI in 2026",
           "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
           "source": "MIT Technology Review",
           "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
           "published": "2026-12-17T09:40:09+00:00",
+          "regional": false
+        },
+        {
+          "title": "Science ’s 2026 Breakthrough of the Year: AI transforms math",
+          "link": "https://www.science.org/content/article/breakthrough-2026",
+          "source": "Science (AAAS)",
+          "summary": "Large language models dispatched some of the field’s grandest problems, leaving mathematicians amazed—and concerned",
+          "published": "2026-12-17T02:00:00+00:00",
           "regional": false
         },
         {
@@ -66,14 +90,6 @@
           "regional": false
         },
         {
-          "title": "New Data Center Demos an Energy-Saving Mode",
-          "link": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-          "source": "IEEE Spectrum",
-          "summary": "As power- grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid.",
-          "published": "2026-12-09T14:00:01+00:00",
-          "regional": false
-        },
-        {
           "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
           "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
           "source": "ScienceDaily",
@@ -90,20 +106,20 @@
           "regional": false
         },
         {
-          "title": "A tiny electronic device that learns like the brain could transform AI",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
-          "source": "ScienceDaily",
-          "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity.",
-          "published": "2026-12-01T12:25:47+00:00",
-          "regional": false
+          "title": "LGE, SNU to set up physical AI research center",
+          "link": "https://www.koreaherald.com/article/10974164",
+          "source": "The Korea Herald",
+          "summary": "LG Electronics said Friday it will establish a joint research center with Seoul National University to develop core artificial intelligence technologies for robots, as the South Korean electronics giant seeks to expand…",
+          "published": "2026-12-18T06:27:42+00:00",
+          "regional": true
         },
         {
-          "title": "Princeton scientists build a computer with living brain cells that could transform AI",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-          "source": "ScienceDaily",
-          "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device.",
-          "published": "2026-12-01T00:06:49+00:00",
-          "regional": false
+          "title": "LG, Seoul Nat'l University to jointly establish physical AI research center",
+          "link": "https://www.koreaherald.com/article/10973801",
+          "source": "The Korea Herald",
+          "summary": "LG Electronics Inc. said Friday it has partnered with Seoul National University to strengthen its core technologies in physical artificial intelligence as the South Korean tech company seeks new growth drivers.",
+          "published": "2026-12-18T02:04:13+00:00",
+          "regional": true
         },
         {
           "title": "Kakao's AI agent developed under gov't program tops 1 mln users 2 days after launch",
@@ -119,14 +135,6 @@
           "source": "The Korea Herald",
           "summary": "Yanolja Group said Thursday it is introducing an artificial intelligence pricing tool at Yanolja Go Global, its wholesale travel distribution arm, to help travel suppliers and booking platforms set competitive prices…",
           "published": "2026-12-17T06:26:33+00:00",
-          "regional": true
-        },
-        {
-          "title": "K bank rolls out AI governance framework to strengthen risk oversight",
-          "link": "https://www.koreaherald.com/article/10971513",
-          "source": "The Korea Herald",
-          "summary": "K bank said Wednesday it has launched a bankwide artificial intelligence governance framework to strengthen risk management as the internet-only lender expands its AI-powered financial services.",
-          "published": "2026-12-16T06:11:51+00:00",
           "regional": true
         },
         {
@@ -175,14 +183,6 @@
           "source": "South China Morning Post",
           "summary": "Huawei Technologies expects shipments of its Ascend artificial intelligence chips to grow tenfold over the next five years after surpassing 1 million units in 2026, underscoring the critical role it plays in China’s…",
           "published": "2026-12-12T07:19:18+00:00",
-          "regional": true
-        },
-        {
-          "title": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
-          "link": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
-          "source": "South China Morning Post",
-          "summary": "Leading figures in China’s artificial intelligence industry have spoken out against proposed US restrictions that would require real-name “know your customer” (KYC) verification for users downloading and accessing…",
-          "published": "2026-12-11T12:30:11+00:00",
           "regional": true
         }
       ]
@@ -330,6 +330,30 @@
           "regional": false
         },
         {
+          "title": "Seoul shares end nearly flat after Micron warning",
+          "link": "https://www.koreaherald.com/article/10974232",
+          "source": "The Korea Herald",
+          "summary": "South Korean stocks pared their earlier gains to close nearly flat Friday as persistent foreign selling and profit-taking in semiconductor shares weighed on investor sentiment despite an overnight tech rally on Wall…",
+          "published": "2026-12-18T07:07:44+00:00",
+          "regional": true
+        },
+        {
+          "title": "Shanghai party chief urges breakthroughs in Hua Hong visit signalling tech push continuity",
+          "link": "https://www.scmp.com/economy/policy/article/3378585/shanghai-party-chief-urges-breakthroughs-hua-hong-visit-signalling-tech-push-continuity",
+          "source": "South China Morning Post",
+          "summary": "Shanghai’s new party chief has visited semiconductor foundry Hua Hong less than two weeks after taking office, signalling continuity in the city’s commitment to its technology sector despite a leadership reshuffle.",
+          "published": "2026-12-18T07:00:15+00:00",
+          "regional": true
+        },
+        {
+          "title": "Korea Zinc signs 10-year zinc concentrate deal with Peruvian miner",
+          "link": "https://www.koreaherald.com/article/10974161",
+          "source": "The Korea Herald",
+          "summary": "Korea Zinc signed a 10-year deal Thursday to buy zinc concentrate from Peruvian miner Simsa, securing a long-term source of raw material as smelters compete for supplies.",
+          "published": "2026-12-18T06:20:29+00:00",
+          "regional": true
+        },
+        {
           "title": "Samsung triples Texas chip investment to $133b in 2nm race with TSMC",
           "link": "https://www.koreaherald.com/article/10972847",
           "source": "The Korea Herald",
@@ -338,35 +362,27 @@
           "regional": true
         },
         {
-          "title": "Samsung Electronics plans nearly $96b in additional US chip investment in Texas",
-          "link": "https://www.koreaherald.com/article/10972249",
-          "source": "The Korea Herald",
-          "summary": "Samsung Electronics Co. said Wednesday it plans to make nearly $96 billion in additional investment in its semiconductor operations in the US state of Texas, including the construction of three new chipmaking plants.",
-          "published": "2026-12-17T00:42:29+00:00",
-          "regional": true
-        },
-        {
-          "title": "Seoul stocks open sharply higher on revived hopes for AI trade",
-          "link": "https://www.koreaherald.com/article/10972223",
-          "source": "The Korea Herald",
-          "summary": "Seoul stocks opened sharply higher Thursday, as sentiment improved around artificial intelligence trade, notably semiconductors.",
-          "published": "2026-12-17T00:34:34+00:00",
-          "regional": true
-        },
-        {
-          "title": "Kyushu University develops catalyst with carbon-supported palladium for hydrogenation reactions",
-          "link": "https://sj.jst.go.jp/news/202612/n1215-03k.html",
-          "source": "Science Japan",
-          "summary": "Pd/C is a catalyst in which palladium (Pd) is supported on a carbon support. It is widely used for catalytic hydrogenation in the manufacture of pharmaceuticals, agrochemicals, and other chemical products.",
-          "published": "2026-12-15T05:54:49+00:00",
-          "regional": true
-        },
-        {
           "title": "NCL scientist’s chemistry could reduce India’s imports, clean manufacturing",
           "link": "https://www.thehindu.com/sci-tech/science/ncl-scientists-chemistry-offers-to-reduce-indias-imports-clean-manufacturing/article71812853.ece",
           "source": "The Hindu",
           "summary": "In an interview with The Hindu, Amol Kulkarni of the CSIR-National Chemical Laboratory discusses the science of solvent-free manufacturing, its potential to make India’s chemical industry more competitive, and what it…",
           "published": "2026-12-14T05:14:53+00:00",
+          "regional": true
+        },
+        {
+          "title": "Leibniz Prize for Beatriz Roldán Cuenya",
+          "link": "https://www.mpg.de/27143598/leibniz-prize-for-beatriz-roldan-cuenya",
+          "source": "Max Planck Society",
+          "summary": "The Fritz Haber Institute Director is honoured for her contributions to electrocatalysis and the use of CO2 as a raw material",
+          "published": "2026-12-09T23:00:00+00:00",
+          "regional": true
+        },
+        {
+          "title": "Algorithmic detection measures of child sexual abuse material concern privacy experts",
+          "link": "https://www.mpg.de/27128369/eu-trilogue-privacy-issues-related-to-csam-detection-algorithms",
+          "source": "Max Planck Society",
+          "summary": "Final negotiations of EU‘s legislative procedure: Experts in cybersecurity and privacy warn that algorithmic detection methods and chat control pose a threat to the privacy of innocent people",
+          "published": "2026-12-07T18:00:00+00:00",
           "regional": true
         },
         {
@@ -392,14 +408,6 @@
           "summary": "Artificial intelligence start-up DeepSeek announced a milestone in running its models on Huawei Technologies’ chips, as China’s AI industry steps up efforts to use home-grown semiconductors to power large-scale AI…",
           "published": "2026-12-02T08:30:12+00:00",
           "regional": true
-        },
-        {
-          "title": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
-          "link": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap",
-          "source": "South China Morning Post",
-          "summary": "Fresh off a strong Hong Kong trading debut, mainland Chinese chip packaging specialist Xinde Semiconductor is betting that tightening US export controls and booming artificial intelligence hardware demand will help it…",
-          "published": "2026-11-29T13:00:11+00:00",
-          "regional": true
         }
       ]
     },
@@ -418,11 +426,11 @@
           "regional": false
         },
         {
-          "title": "How gene-editing tech could make ultrarare diseases treatable",
-          "link": "https://www.scientificamerican.com/article/how-gene-editing-tech-could-make-ultrarare-diseases-treatable/",
-          "source": "Scientific American",
-          "summary": "Once-rare “ N -of-1” trials are saving more lives every year",
-          "published": "2026-12-08T12:00:00+00:00",
+          "title": "U.S. company moves to fix sickle cell disease mutations directly in patients",
+          "link": "https://www.science.org/content/article/u-s-company-moves-fix-sickle-cell-disease-mutations-directly-patients",
+          "source": "Science (AAAS)",
+          "summary": "Tessera’s proposed clinical trial would test in vivo gene-editing method that could make cures for blood disorder cheaper and easier",
+          "published": "2026-12-17T01:25:00+00:00",
           "regional": false
         },
         {
@@ -498,6 +506,14 @@
           "regional": false
         },
         {
+          "title": "Hyundai signs deal for W10tr Saemangeum AI data center",
+          "link": "https://www.koreaherald.com/article/10973818",
+          "source": "The Korea Herald",
+          "summary": "Hyundai Motor Group signed investment agreements Friday for a 10 trillion won ($7.47 billion) AI data center and a solar power plant in Saemangeum, North Jeolla Province, moving up the opening of a computing hub for its…",
+          "published": "2026-12-18T02:11:30+00:00",
+          "regional": true
+        },
+        {
           "title": "Yeast And Light Offer A New Route To Hydrogen Storage",
           "link": "https://www.asianscientist.com/2026/12/general/yeast-and-light-offer-a-new-route-to-hydrogen-storage/",
           "source": "Asian Scientist",
@@ -568,14 +584,6 @@
           "summary": "Deciding who pays for operation and maintenance, and how costs are determined, must happen before irrigation schemes are put in place.",
           "published": "2026-11-30T13:29:33+00:00",
           "regional": true
-        },
-        {
-          "title": "Can global leaders put their money where their mouth is on climate?",
-          "link": "https://www.dw.com/en/can-global-leaders-put-their-money-where-their-mouth-is-on-climate/a-79918744?maca=en-rss_en_environment-22607-xml-mrss",
-          "source": "Deutsche Welle",
-          "summary": "World leaders warn that geopolitical divisions are distracting from the climate crisis as negotiations focus on clean energy and financing, while Iran calls for compensation for war-related environmental damage.",
-          "published": "2026-11-11T14:21:00+00:00",
-          "regional": true
         }
       ]
     },
@@ -586,51 +594,51 @@
       "accent": "#F0894E",
       "items": [
         {
+          "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+          "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+          "source": "NASA",
+          "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible…",
+          "published": "2026-12-18T15:23:15+00:00",
+          "regional": false
+        },
+        {
+          "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+          "link": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+          "source": "NASA",
+          "summary": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection…",
+          "published": "2026-12-18T15:22:12+00:00",
+          "regional": false
+        },
+        {
+          "title": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
+          "link": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
+          "source": "NASA",
+          "summary": "Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space.",
+          "published": "2026-12-18T15:20:37+00:00",
+          "regional": false
+        },
+        {
+          "title": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
+          "link": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/",
+          "source": "NASA",
+          "summary": "Robert Hinshaw NASA Ames Research Center MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial replacement therapy as a reactive countermeasure to space radiation…",
+          "published": "2026-12-18T15:19:55+00:00",
+          "regional": false
+        },
+        {
+          "title": "Key outcomes of the 353rd ESA Council meeting",
+          "link": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting",
+          "source": "ESA",
+          "summary": "ESA Member States reviewed the successful outcome of the Intermediate Ministerial Meeting (IMM26) on space exploration, adopted the agency’s €7.9 billion budgets for 2027 and advanced international cooperation through a…",
+          "published": "2026-12-17T13:15:00+00:00",
+          "regional": false
+        },
+        {
           "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
           "link": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
           "source": "ScienceDaily",
           "summary": "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper.",
           "published": "2026-12-17T02:57:16+00:00",
-          "regional": false
-        },
-        {
-          "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-          "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-          "source": "NASA",
-          "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim.",
-          "published": "2026-12-16T23:03:19+00:00",
-          "regional": false
-        },
-        {
-          "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-          "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-          "source": "NASA",
-          "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail.",
-          "published": "2026-12-16T21:08:26+00:00",
-          "regional": false
-        },
-        {
-          "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-          "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-          "source": "NASA",
-          "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign.",
-          "published": "2026-12-16T18:53:01+00:00",
-          "regional": false
-        },
-        {
-          "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-          "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-          "source": "NASA",
-          "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St.",
-          "published": "2026-12-16T13:16:11+00:00",
-          "regional": false
-        },
-        {
-          "title": "NASA’s Hubble Catches an Exploding Star",
-          "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-          "source": "NASA",
-          "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-          "published": "2026-12-16T13:06:22+00:00",
           "regional": false
         },
         {
@@ -698,6 +706,14 @@
           "regional": false
         },
         {
+          "title": "NASA reveals stunning first images from its revolutionary Roman Space Telescope",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261210215134.htm",
+          "source": "ScienceDaily",
+          "summary": "NASA’s Roman Space Telescope has unveiled its first spectacular cosmic images, capturing hundreds of millions of stars, sprawling stellar nurseries, and the ghostly remnants of ancient galaxy mergers in extraordinary…",
+          "published": "2026-12-11T02:51:34+00:00",
+          "regional": false
+        },
+        {
           "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
           "link": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
           "source": "ScienceDaily",
@@ -738,14 +754,6 @@
           "regional": false
         },
         {
-          "title": "First images from NASA’s Roman Space Telescope kick off new astronomical era",
-          "link": "https://www.scientificamerican.com/article/first-images-from-nasas-roman-space-telescope-kick-off-new-astronomical-era/",
-          "source": "Scientific American",
-          "summary": "NASA’s newest observatory showcases unprecedented views of bright stars, stellar nurseries, the Milky Way’s heart and countless numbers of far-distant galaxies",
-          "published": "2026-12-07T20:45:00+00:00",
-          "regional": false
-        },
-        {
           "title": "BepiColombo orbiters to separate on 9–10 December",
           "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
           "source": "ESA",
@@ -776,6 +784,14 @@
           "summary": "Space missions are the last word in ‘form follows function’. Why then did the European Space Agency’s Hera spacecraft – extending human presence far beyond the limits of astronaut survivability, to a binary asteroid…",
           "published": "2026-12-01T14:23:26+00:00",
           "regional": false
+        },
+        {
+          "title": "Google launches Gemini Live 1 and Gemini Live Duplex 1",
+          "link": "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-live-1-and-gemini-live-duplex-1/article71830141.ece",
+          "source": "The Hindu",
+          "summary": "Google said that Gemini Live 1 and Gemini Live Duplex 1 focused on natural, real-time audio and video conversation",
+          "published": "2026-12-18T06:54:18+00:00",
+          "regional": true
         },
         {
           "title": "S. Korea targets offshore landing of reusable rocket booster by 2035",
@@ -848,14 +864,6 @@
           "summary": "Christopher Garcia, a former Air Force reservist and Louisiana resident, pled guilty to theft of government property, the U.S. Attorney's Office for the Southern District of Texas said",
           "published": "2026-12-04T05:21:36+00:00",
           "regional": true
-        },
-        {
-          "title": "China tested new space weapon in orbit in October: report",
-          "link": "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece",
-          "source": "The Hindu",
-          "summary": "The ‌test did not create a debris field that would endanger other spacecraft, two people said; a Pentagon official confirmed the department was ‌aware of China’s space weapon test",
-          "published": "2026-12-02T08:05:49+00:00",
-          "regional": true
         }
       ]
     },
@@ -865,6 +873,14 @@
       "tagline": "New telescopes, satellites, and discoveries across the cosmos.",
       "accent": "#B98CE0",
       "items": [
+        {
+          "title": "Ancient star with unique chemistry gives clues about first stars in the Universe",
+          "link": "https://www.eso.org/public/news/eso2616/",
+          "source": "ESO",
+          "summary": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition.",
+          "published": "2026-12-18T11:00:00+00:00",
+          "regional": false
+        },
         {
           "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
           "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
@@ -978,6 +994,14 @@
           "regional": false
         },
         {
+          "title": "NASA reveals stunning first images from its revolutionary Roman Space Telescope",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261210215134.htm",
+          "source": "ScienceDaily",
+          "summary": "NASA’s Roman Space Telescope has unveiled its first spectacular cosmic images, capturing hundreds of millions of stars, sprawling stellar nurseries, and the ghostly remnants of ancient galaxy mergers in extraordinary…",
+          "published": "2026-12-11T02:51:34+00:00",
+          "regional": false
+        },
+        {
           "title": "Astronomers discover the first known “disappearing planet”",
           "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
           "source": "ScienceDaily",
@@ -1018,14 +1042,6 @@
           "regional": false
         },
         {
-          "title": "First images from NASA’s Roman Space Telescope kick off new astronomical era",
-          "link": "https://www.scientificamerican.com/article/first-images-from-nasas-roman-space-telescope-kick-off-new-astronomical-era/",
-          "source": "Scientific American",
-          "summary": "NASA’s newest observatory showcases unprecedented views of bright stars, stellar nurseries, the Milky Way’s heart and countless numbers of far-distant galaxies",
-          "published": "2026-12-07T20:45:00+00:00",
-          "regional": false
-        },
-        {
           "title": "Astronomers are running out of time to study a bizarre giant planet",
           "link": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
           "source": "ScienceDaily",
@@ -1042,20 +1058,28 @@
           "regional": false
         },
         {
-          "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
-          "source": "ScienceDaily",
-          "summary": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark…",
-          "published": "2026-12-02T12:58:22+00:00",
-          "regional": false
-        },
-        {
           "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
           "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
           "source": "ScienceDaily",
           "summary": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars.",
           "published": "2026-11-28T01:30:16+00:00",
           "regional": false
+        },
+        {
+          "title": "Earth’s ocean glint could help us find habitable exoplanets",
+          "link": "https://www.thehindu.com/sci-tech/science/earth-ocean-glint-osiris-apex-habitable-exoplanets/article71829668.ece",
+          "source": "The Hindu",
+          "summary": "At the heart of the finding is a simple principle: water reflects light more strongly from its surface when the light strikes it at shallow angles",
+          "published": "2026-12-18T02:14:25+00:00",
+          "regional": true
+        },
+        {
+          "title": "A new window to the first stars in the universe",
+          "link": "https://www.mpg.de/27143890/origin-of-the-first-stars",
+          "source": "Max Planck Society",
+          "summary": "Surprising discovery of a galaxy with a primordial chemical composition provides insights into the formation of the first stars",
+          "published": "2026-12-17T16:00:00+00:00",
+          "regional": true
         },
         {
           "title": "Three ERC Consolidator Grants for Max Planck researchers",
@@ -1103,14 +1127,6 @@
           "source": "The Hindu",
           "summary": "The Hindu’s weekly Science for All newsletter explains all things Science, without the jargon.",
           "published": "2026-12-03T06:21:19+00:00",
-          "regional": true
-        },
-        {
-          "title": "Northeast India gets its first astro tourism observatory in Arunachal Pradesh",
-          "link": "https://www.thehindu.com/news/national/arunachal-pradesh/anini-observatory-northeast-first-astro-tourism-arunachal-pradesh/article71759539.ece",
-          "source": "The Hindu",
-          "summary": "Set against the backdrop of the Matu Waterfall, Anini’s new observatory aims to put Arunachal Pradesh on India’s astro-tourism map while introducing visitors to the wonders of its dark skies",
-          "published": "2026-12-02T06:51:45+00:00",
           "regional": true
         }
       ]
