@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T15:30:20.801474+00:00",
-  "generated_human": "18 December 2026, 15:30 UTC",
+  "generated": "2026-12-19T14:49:17.567892+00:00",
+  "generated_human": "19 December 2026, 14:49 UTC",
   "total_items": 135,
   "channels": [
     {
@@ -42,14 +42,6 @@
           "regional": false
         },
         {
-          "title": "Cryptographers sound alarm as AI firms limit access to frontier models",
-          "link": "https://www.science.org/content/article/cryptographers-sound-alarm-ai-firms-limit-access-frontier-models",
-          "source": "Science (AAAS)",
-          "summary": "Open letter calls on companies to remove barriers to encryption research",
-          "published": "2026-12-16T02:25:00+00:00",
-          "regional": false
-        },
-        {
           "title": "AI could help prevent rheumatoid arthritis before the pain begins",
           "link": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
           "source": "ScienceDaily",
@@ -87,6 +79,14 @@
           "source": "MIT Technology Review",
           "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following…",
           "published": "2026-12-09T14:54:05+00:00",
+          "regional": false
+        },
+        {
+          "title": "New Data Center Demos an Energy-Saving Mode",
+          "link": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "source": "IEEE Spectrum",
+          "summary": "As power- grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid.",
+          "published": "2026-12-09T14:00:01+00:00",
           "regional": false
         },
         {
@@ -193,6 +193,14 @@
       "tagline": "New molecules, metals, and polymers for cleaner energy, water, and air.",
       "accent": "#E8A13A",
       "items": [
+        {
+          "title": "A common reaction may be damaging sperm in ways fertility tests may miss",
+          "link": "https://www.scientificamerican.com/article/a-common-reaction-may-be-damaging-sperm-in-ways-fertility-tests-may-miss/",
+          "source": "Scientific American",
+          "summary": "The chemistry of sugar could play an underappreciated role in sperm health",
+          "published": "2026-12-19T14:00:00+00:00",
+          "regional": false
+        },
         {
           "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
           "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
@@ -319,14 +327,6 @@
           "source": "ScienceDaily",
           "summary": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material.",
           "published": "2026-11-29T11:26:47+00:00",
-          "regional": false
-        },
-        {
-          "title": "Scientists create stunning, non-fading paint without a single pigment",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
-          "source": "ScienceDaily",
-          "summary": "Researchers have developed a pigment-free coating that delivers the rich, glossy appearance of automotive paint without the problem of fading.",
-          "published": "2026-11-28T13:34:17+00:00",
           "regional": false
         },
         {
@@ -594,35 +594,51 @@
       "accent": "#F0894E",
       "items": [
         {
-          "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-          "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+          "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
           "source": "NASA",
-          "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible…",
-          "published": "2026-12-18T15:23:15+00:00",
+          "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.",
+          "published": "2026-12-18T20:21:49+00:00",
           "regional": false
         },
         {
-          "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
-          "link": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+          "title": "NASA Takes Quantum Communications to Skies",
+          "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
           "source": "NASA",
-          "summary": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection…",
-          "published": "2026-12-18T15:22:12+00:00",
+          "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications.",
+          "published": "2026-12-18T19:22:10+00:00",
           "regional": false
         },
         {
-          "title": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
-          "link": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
+          "title": "Space Station Festivities",
+          "link": "https://www.nasa.gov/image-article/space-station-festivities/",
           "source": "NASA",
-          "summary": "Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space.",
-          "published": "2026-12-18T15:20:37+00:00",
+          "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity…",
+          "published": "2026-12-18T17:10:13+00:00",
           "regional": false
         },
         {
-          "title": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
-          "link": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/",
+          "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+          "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
           "source": "NASA",
-          "summary": "Robert Hinshaw NASA Ames Research Center MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial replacement therapy as a reactive countermeasure to space radiation…",
-          "published": "2026-12-18T15:19:55+00:00",
+          "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan.",
+          "published": "2026-12-18T16:56:28+00:00",
+          "regional": false
+        },
+        {
+          "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+          "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+          "source": "NASA",
+          "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts…",
+          "published": "2026-12-18T15:42:24+00:00",
+          "regional": false
+        },
+        {
+          "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+          "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+          "source": "ESA",
+          "summary": "The launch of MetOp-SG-B1, scheduled on 18 December aboard Ariane 6 from Europe’s Spaceport in French Guiana, has been postponed. The new launch date will be announced shortly.",
+          "published": "2026-12-18T01:00:00+00:00",
           "regional": false
         },
         {
@@ -682,14 +698,6 @@
           "regional": false
         },
         {
-          "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-          "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-          "source": "ESA",
-          "summary": "Watch the MetOp-SG-B1 launch live on 18 December, with coverage beginning at 01:10 CET.",
-          "published": "2026-12-14T09:45:00+00:00",
-          "regional": false
-        },
-        {
           "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
           "link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
           "source": "ScienceDaily",
@@ -738,14 +746,6 @@
           "regional": false
         },
         {
-          "title": "SpaceX’s Tennessee data center emits far more pollutants than reported, satellite readings show",
-          "link": "https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/",
-          "source": "Scientific American",
-          "summary": "Power-hungry data centers are popping up all around the U.S. Researchers are now using satellite measurements to estimate some of the gas emissions from such projects—with worrisome results",
-          "published": "2026-12-08T19:30:00+00:00",
-          "regional": false
-        },
-        {
           "title": "Nasa publishes first images of the Universe from new space telescope",
           "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Science",
@@ -786,11 +786,11 @@
           "regional": false
         },
         {
-          "title": "Google launches Gemini Live 1 and Gemini Live Duplex 1",
-          "link": "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-live-1-and-gemini-live-duplex-1/article71830141.ece",
+          "title": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
+          "link": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
           "source": "The Hindu",
-          "summary": "Google said that Gemini Live 1 and Gemini Live Duplex 1 focused on natural, real-time audio and video conversation",
-          "published": "2026-12-18T06:54:18+00:00",
+          "summary": "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the…",
+          "published": "2026-12-19T01:13:55+00:00",
           "regional": true
         },
         {
@@ -1026,14 +1026,6 @@
           "regional": false
         },
         {
-          "title": "Astronomer discovers new dwarf planet with Anthropic’s Claude",
-          "link": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/",
-          "source": "Scientific American",
-          "summary": "Called TESS TNO-2, the world had already been claimed by another team—but a single, simple Claude prompt allowed its independent discovery",
-          "published": "2026-12-08T19:00:00+00:00",
-          "regional": false
-        },
-        {
           "title": "Nasa publishes first images of the Universe from new space telescope",
           "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Science",
@@ -1058,11 +1050,19 @@
           "regional": false
         },
         {
-          "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+          "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
           "source": "ScienceDaily",
-          "summary": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars.",
-          "published": "2026-11-28T01:30:16+00:00",
+          "summary": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark…",
+          "published": "2026-12-02T12:58:22+00:00",
+          "regional": false
+        },
+        {
+          "title": "A star exploded nearly 850 years ago but somehow survived",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+          "source": "ScienceDaily",
+          "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181.",
+          "published": "2026-12-01T13:26:31+00:00",
           "regional": false
         },
         {
