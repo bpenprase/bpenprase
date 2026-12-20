@@ -1,11 +1,11 @@
 {
  "observatory": "Nieves Observatory",
- "generated": "2026-12-19 13:57 PST",
- "night_of": "2026-12-19",
+ "generated": "2026-12-20 11:09 PST",
+ "night_of": "2026-12-20",
  "window": {
   "start": "18:16",
-  "end": "05:22",
-  "lst_start": "00:19:49"
+  "end": "05:24",
+  "lst_start": "00:23:45"
  },
  "hours": [
   "19:00",
@@ -28,8 +28,8 @@
    "type": "Open Cluster",
    "mag": "4.6",
    "size": "19.50",
-   "time_str": "18:16 (56\u00b0)",
-   "best_alt": 56,
+   "time_str": "18:16 (55\u00b0)",
+   "best_alt": 55,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC7092",
    "source": "OpenNGC",
    "notes": "",
@@ -48,11 +48,11 @@
     },
     {
      "t": "21:00",
-     "alt": 29
+     "alt": 28
     },
     {
      "t": "22:00",
-     "alt": 20
+     "alt": 19
     },
     {
      "t": "23:00",
@@ -102,15 +102,15 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 52
+     "alt": 51
     },
     {
      "t": "20:00",
-     "alt": 42
+     "alt": 41
     },
     {
      "t": "21:00",
-     "alt": 32
+     "alt": 31
     },
     {
      "t": "22:00",
@@ -122,7 +122,7 @@
     },
     {
      "t": "00:00",
-     "alt": 6
+     "alt": 5
     },
     {
      "t": "01:00",
@@ -134,7 +134,7 @@
     },
     {
      "t": "03:00",
-     "alt": -8
+     "alt": -9
     },
     {
      "t": "04:00",
@@ -142,7 +142,7 @@
     },
     {
      "t": "05:00",
-     "alt": -8
+     "alt": -7
     }
    ]
   },
@@ -157,8 +157,8 @@
    "link": "https://theskylive.com/neptune-info",
    "source": "computed",
    "notes": "",
-   "ra": "00:08:10",
-   "dec": "-00:37:33",
+   "ra": "00:08:11",
+   "dec": "-00:37:24",
    "ra_h": 0.136,
    "alts": [
     {
@@ -175,11 +175,11 @@
     },
     {
      "t": "22:00",
-     "alt": 25
+     "alt": 24
     },
     {
      "t": "23:00",
-     "alt": 13
+     "alt": 12
     },
     {
      "t": "00:00",
@@ -187,19 +187,19 @@
     },
     {
      "t": "01:00",
-     "alt": -12
+     "alt": -13
     },
     {
      "t": "02:00",
-     "alt": -24
+     "alt": -25
     },
     {
      "t": "03:00",
-     "alt": -36
+     "alt": -37
     },
     {
      "t": "04:00",
-     "alt": -46
+     "alt": -47
     },
     {
      "t": "05:00",
@@ -218,9 +218,9 @@
    "link": "https://theskylive.com/saturn-info",
    "source": "computed",
    "notes": "",
-   "ra": "00:32:58",
-   "dec": "+00:49:50",
-   "ra_h": 0.55,
+   "ra": "00:33:02",
+   "dec": "+00:50:30",
+   "ra_h": 0.551,
    "alts": [
     {
      "t": "19:00",
@@ -228,19 +228,19 @@
     },
     {
      "t": "20:00",
-     "alt": 51
+     "alt": 50
     },
     {
      "t": "21:00",
-     "alt": 42
+     "alt": 41
     },
     {
      "t": "22:00",
-     "alt": 31
+     "alt": 30
     },
     {
      "t": "23:00",
-     "alt": 19
+     "alt": 18
     },
     {
      "t": "00:00",
@@ -248,7 +248,7 @@
     },
     {
      "t": "01:00",
-     "alt": -6
+     "alt": -7
     },
     {
      "t": "02:00",
@@ -256,11 +256,11 @@
     },
     {
      "t": "03:00",
-     "alt": -30
+     "alt": -31
     },
     {
      "t": "04:00",
-     "alt": -41
+     "alt": -42
     },
     {
      "t": "05:00",
@@ -290,27 +290,27 @@
     },
     {
      "t": "20:00",
-     "alt": 72
+     "alt": 71
     },
     {
      "t": "21:00",
-     "alt": 61
+     "alt": 60
     },
     {
      "t": "22:00",
-     "alt": 50
+     "alt": 49
     },
     {
      "t": "23:00",
-     "alt": 39
+     "alt": 38
     },
     {
      "t": "00:00",
-     "alt": 28
+     "alt": 27
     },
     {
      "t": "01:00",
-     "alt": 18
+     "alt": 17
     },
     {
      "t": "02:00",
@@ -318,7 +318,7 @@
     },
     {
      "t": "03:00",
-     "alt": 0
+     "alt": -1
     },
     {
      "t": "04:00",
@@ -356,11 +356,11 @@
     },
     {
      "t": "21:00",
-     "alt": 23
+     "alt": 22
     },
     {
      "t": "22:00",
-     "alt": 15
+     "alt": 14
     },
     {
      "t": "23:00",
@@ -372,23 +372,23 @@
     },
     {
      "t": "01:00",
-     "alt": -17
+     "alt": -18
     },
     {
      "t": "02:00",
-     "alt": -29
+     "alt": -30
     },
     {
      "t": "03:00",
-     "alt": -41
+     "alt": -42
     },
     {
      "t": "04:00",
-     "alt": -54
+     "alt": -55
     },
     {
      "t": "05:00",
-     "alt": -66
+     "alt": -67
     }
    ]
   },
@@ -418,7 +418,7 @@
     },
     {
      "t": "21:00",
-     "alt": 60
+     "alt": 59
     },
     {
      "t": "22:00",
@@ -426,19 +426,19 @@
     },
     {
      "t": "23:00",
-     "alt": 46
+     "alt": 45
     },
     {
      "t": "00:00",
-     "alt": 38
+     "alt": 37
     },
     {
      "t": "01:00",
-     "alt": 30
+     "alt": 29
     },
     {
      "t": "02:00",
-     "alt": 23
+     "alt": 22
     },
     {
      "t": "03:00",
@@ -472,35 +472,35 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 83
+     "alt": 84
     },
     {
      "t": "20:00",
-     "alt": 83
+     "alt": 82
     },
     {
      "t": "21:00",
-     "alt": 71
+     "alt": 70
     },
     {
      "t": "22:00",
-     "alt": 58
+     "alt": 57
     },
     {
      "t": "23:00",
-     "alt": 46
+     "alt": 45
     },
     {
      "t": "00:00",
-     "alt": 34
+     "alt": 33
     },
     {
      "t": "01:00",
-     "alt": 22
+     "alt": 21
     },
     {
      "t": "02:00",
-     "alt": 11
+     "alt": 10
     },
     {
      "t": "03:00",
@@ -508,7 +508,7 @@
     },
     {
      "t": "04:00",
-     "alt": -9
+     "alt": -10
     },
     {
      "t": "05:00",
@@ -534,7 +534,7 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 63
+     "alt": 64
     },
     {
      "t": "20:00",
@@ -554,7 +554,7 @@
     },
     {
      "t": "00:00",
-     "alt": 46
+     "alt": 45
     },
     {
      "t": "01:00",
@@ -566,7 +566,7 @@
     },
     {
      "t": "03:00",
-     "alt": 22
+     "alt": 21
     },
     {
      "t": "04:00",
@@ -608,11 +608,11 @@
     },
     {
      "t": "22:00",
-     "alt": 61
+     "alt": 60
     },
     {
      "t": "23:00",
-     "alt": 54
+     "alt": 53
     },
     {
      "t": "00:00",
@@ -620,11 +620,11 @@
     },
     {
      "t": "01:00",
-     "alt": 38
+     "alt": 37
     },
     {
      "t": "02:00",
-     "alt": 30
+     "alt": 29
     },
     {
      "t": "03:00",
@@ -632,11 +632,11 @@
     },
     {
      "t": "04:00",
-     "alt": 16
+     "alt": 15
     },
     {
      "t": "05:00",
-     "alt": 10
+     "alt": 9
     }
    ]
   },
@@ -646,7 +646,7 @@
    "type": "Open Cluster",
    "mag": "5.2",
    "size": "22.50",
-   "time_str": "20:34 (81\u00b0)",
+   "time_str": "20:35 (81\u00b0)",
    "best_alt": 81,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC1039",
    "source": "OpenNGC",
@@ -662,11 +662,11 @@
     },
     {
      "t": "20:00",
-     "alt": 78
+     "alt": 79
     },
     {
      "t": "21:00",
-     "alt": 80
+     "alt": 79
     },
     {
      "t": "22:00",
@@ -674,15 +674,15 @@
     },
     {
      "t": "23:00",
-     "alt": 61
+     "alt": 60
     },
     {
      "t": "00:00",
-     "alt": 50
+     "alt": 49
     },
     {
      "t": "01:00",
-     "alt": 39
+     "alt": 38
     },
     {
      "t": "02:00",
@@ -694,11 +694,11 @@
     },
     {
      "t": "04:00",
-     "alt": 9
+     "alt": 8
     },
     {
      "t": "05:00",
-     "alt": 1
+     "alt": 0
     }
    ]
   },
@@ -713,17 +713,17 @@
    "link": "https://theskylive.com/uranus-info",
    "source": "computed",
    "notes": "",
-   "ra": "04:02:42",
-   "dec": "+20:33:25",
-   "ra_h": 4.045,
+   "ra": "04:02:32",
+   "dec": "+20:33:00",
+   "ra_h": 4.042,
    "alts": [
     {
      "t": "19:00",
-     "alt": 48
+     "alt": 49
     },
     {
      "t": "20:00",
-     "alt": 61
+     "alt": 62
     },
     {
      "t": "21:00",
@@ -735,31 +735,31 @@
     },
     {
      "t": "23:00",
-     "alt": 71
+     "alt": 70
     },
     {
      "t": "00:00",
-     "alt": 60
+     "alt": 59
     },
     {
      "t": "01:00",
-     "alt": 48
+     "alt": 47
     },
     {
      "t": "02:00",
-     "alt": 35
+     "alt": 34
     },
     {
      "t": "03:00",
-     "alt": 23
+     "alt": 22
     },
     {
      "t": "04:00",
-     "alt": 11
+     "alt": 10
     },
     {
      "t": "05:00",
-     "alt": -1
+     "alt": -2
     }
    ]
   },
@@ -781,7 +781,7 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 53
+     "alt": 54
     },
     {
      "t": "20:00",
@@ -797,27 +797,27 @@
     },
     {
      "t": "23:00",
-     "alt": 77
+     "alt": 76
     },
     {
      "t": "00:00",
-     "alt": 65
+     "alt": 64
     },
     {
      "t": "01:00",
-     "alt": 53
+     "alt": 52
     },
     {
      "t": "02:00",
-     "alt": 41
+     "alt": 40
     },
     {
      "t": "03:00",
-     "alt": 30
+     "alt": 29
     },
     {
      "t": "04:00",
-     "alt": 19
+     "alt": 18
     },
     {
      "t": "05:00",
@@ -831,7 +831,7 @@
    "type": "Cluster + Nebula",
    "mag": "4.2",
    "size": "9.00",
-   "time_str": "23:21 (52\u00b0)",
+   "time_str": "23:22 (52\u00b0)",
    "best_alt": 52,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC1981",
    "source": "OpenNGC",
@@ -843,23 +843,23 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 16
+     "alt": 17
     },
     {
      "t": "20:00",
-     "alt": 27
+     "alt": 28
     },
     {
      "t": "21:00",
-     "alt": 38
+     "alt": 39
     },
     {
      "t": "22:00",
-     "alt": 46
+     "alt": 47
     },
     {
      "t": "23:00",
-     "alt": 51
+     "alt": 52
     },
     {
      "t": "00:00",
@@ -871,19 +871,19 @@
     },
     {
      "t": "02:00",
-     "alt": 38
+     "alt": 37
     },
     {
      "t": "03:00",
-     "alt": 28
+     "alt": 27
     },
     {
      "t": "04:00",
-     "alt": 16
+     "alt": 15
     },
     {
      "t": "05:00",
-     "alt": 4
+     "alt": 3
     }
    ]
   },
@@ -893,7 +893,7 @@
    "type": "Cluster + Nebula",
    "mag": "4.0",
    "size": "90.00",
-   "time_str": "23:21 (51\u00b0)",
+   "time_str": "23:22 (51\u00b0)",
    "best_alt": 51,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC1976",
    "source": "OpenNGC",
@@ -905,7 +905,7 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 15
+     "alt": 16
     },
     {
      "t": "20:00",
@@ -913,7 +913,7 @@
     },
     {
      "t": "21:00",
-     "alt": 37
+     "alt": 38
     },
     {
      "t": "22:00",
@@ -921,7 +921,7 @@
     },
     {
      "t": "23:00",
-     "alt": 50
+     "alt": 51
     },
     {
      "t": "00:00",
@@ -929,7 +929,7 @@
     },
     {
      "t": "01:00",
-     "alt": 46
+     "alt": 45
     },
     {
      "t": "02:00",
@@ -937,7 +937,7 @@
     },
     {
      "t": "03:00",
-     "alt": 27
+     "alt": 26
     },
     {
      "t": "04:00",
@@ -945,7 +945,7 @@
     },
     {
      "t": "05:00",
-     "alt": 3
+     "alt": 2
     }
    ]
   },
@@ -955,8 +955,8 @@
    "type": "Cluster + Nebula",
    "mag": "2.5",
    "size": "9.30",
-   "time_str": "23:21 (50\u00b0)",
-   "best_alt": 50,
+   "time_str": "23:22 (51\u00b0)",
+   "best_alt": 51,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC1980",
    "source": "OpenNGC",
    "notes": "Lower Sword",
@@ -967,11 +967,11 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 15
+     "alt": 16
     },
     {
      "t": "20:00",
-     "alt": 26
+     "alt": 27
     },
     {
      "t": "21:00",
@@ -995,19 +995,19 @@
     },
     {
      "t": "02:00",
-     "alt": 37
+     "alt": 36
     },
     {
      "t": "03:00",
-     "alt": 27
+     "alt": 26
     },
     {
      "t": "04:00",
-     "alt": 15
+     "alt": 14
     },
     {
      "t": "05:00",
-     "alt": 3
+     "alt": 2
     }
    ]
   },
@@ -1017,8 +1017,8 @@
    "type": "Open Cluster",
    "mag": "5.1",
    "size": "24.00",
-   "time_str": "00:16 (80\u00b0)",
-   "best_alt": 80,
+   "time_str": "23:50 (81\u00b0)",
+   "best_alt": 81,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC2168",
    "source": "OpenNGC",
    "notes": "",
@@ -1029,23 +1029,23 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 24
+     "alt": 25
     },
     {
      "t": "20:00",
-     "alt": 36
+     "alt": 37
     },
     {
      "t": "21:00",
-     "alt": 49
+     "alt": 50
     },
     {
      "t": "22:00",
-     "alt": 61
+     "alt": 62
     },
     {
      "t": "23:00",
-     "alt": 73
+     "alt": 74
     },
     {
      "t": "00:00",
@@ -1053,23 +1053,23 @@
     },
     {
      "t": "01:00",
-     "alt": 75
+     "alt": 74
     },
     {
      "t": "02:00",
-     "alt": 63
+     "alt": 62
     },
     {
      "t": "03:00",
-     "alt": 51
+     "alt": 50
     },
     {
      "t": "04:00",
-     "alt": 38
+     "alt": 37
     },
     {
      "t": "05:00",
-     "alt": 26
+     "alt": 25
     }
    ]
   },
@@ -1079,7 +1079,7 @@
    "type": "Open Cluster",
    "mag": "3.9",
    "size": "9.90",
-   "time_str": "00:16 (52\u00b0)",
+   "time_str": "00:17 (52\u00b0)",
    "best_alt": 52,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC2232",
    "source": "OpenNGC",
@@ -1091,15 +1091,15 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 5
+     "alt": 6
     },
     {
      "t": "20:00",
-     "alt": 17
+     "alt": 18
     },
     {
      "t": "21:00",
-     "alt": 28
+     "alt": 29
     },
     {
      "t": "22:00",
@@ -1115,7 +1115,7 @@
     },
     {
      "t": "01:00",
-     "alt": 51
+     "alt": 50
     },
     {
      "t": "02:00",
@@ -1123,15 +1123,15 @@
     },
     {
      "t": "03:00",
-     "alt": 37
+     "alt": 36
     },
     {
      "t": "04:00",
-     "alt": 26
+     "alt": 25
     },
     {
      "t": "05:00",
-     "alt": 14
+     "alt": 13
     }
    ]
   },
@@ -1141,7 +1141,7 @@
    "type": "HII Region",
    "mag": "6.0",
    "size": "80.00",
-   "time_str": "00:16 (61\u00b0)",
+   "time_str": "00:17 (61\u00b0)",
    "best_alt": 61,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC2238",
    "source": "OpenNGC",
@@ -1153,15 +1153,15 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 10
+     "alt": 11
     },
     {
      "t": "20:00",
-     "alt": 22
+     "alt": 23
     },
     {
      "t": "21:00",
-     "alt": 34
+     "alt": 35
     },
     {
      "t": "22:00",
@@ -1169,7 +1169,7 @@
     },
     {
      "t": "23:00",
-     "alt": 55
+     "alt": 56
     },
     {
      "t": "00:00",
@@ -1181,15 +1181,15 @@
     },
     {
      "t": "02:00",
-     "alt": 54
+     "alt": 53
     },
     {
      "t": "03:00",
-     "alt": 44
+     "alt": 43
     },
     {
      "t": "04:00",
-     "alt": 33
+     "alt": 32
     },
     {
      "t": "05:00",
@@ -1203,7 +1203,7 @@
    "type": "Cluster + Nebula",
    "mag": "3.9",
    "size": "11.40",
-   "time_str": "00:44 (66\u00b0)",
+   "time_str": "00:45 (66\u00b0)",
    "best_alt": 66,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC2264",
    "source": "OpenNGC",
@@ -1215,19 +1215,19 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 10
+     "alt": 11
     },
     {
      "t": "20:00",
-     "alt": 23
+     "alt": 24
     },
     {
      "t": "21:00",
-     "alt": 35
+     "alt": 36
     },
     {
      "t": "22:00",
-     "alt": 47
+     "alt": 48
     },
     {
      "t": "23:00",
@@ -1239,7 +1239,7 @@
     },
     {
      "t": "01:00",
-     "alt": 66
+     "alt": 65
     },
     {
      "t": "02:00",
@@ -1251,11 +1251,11 @@
     },
     {
      "t": "04:00",
-     "alt": 38
+     "alt": 37
     },
     {
      "t": "05:00",
-     "alt": 25
+     "alt": 24
     }
    ]
   },
@@ -1265,7 +1265,7 @@
    "type": "Open Cluster",
    "mag": "4.5",
    "size": "12.00",
-   "time_str": "00:44 (36\u00b0)",
+   "time_str": "00:45 (36\u00b0)",
    "best_alt": 36,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC2287",
    "source": "OpenNGC",
@@ -1277,7 +1277,7 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": -8
+     "alt": -7
     },
     {
      "t": "20:00",
@@ -1285,11 +1285,11 @@
     },
     {
      "t": "21:00",
-     "alt": 14
+     "alt": 15
     },
     {
      "t": "22:00",
-     "alt": 23
+     "alt": 24
     },
     {
      "t": "23:00",
@@ -1301,11 +1301,11 @@
     },
     {
      "t": "01:00",
-     "alt": 36
+     "alt": 35
     },
     {
      "t": "02:00",
-     "alt": 33
+     "alt": 32
     },
     {
      "t": "03:00",
@@ -1313,11 +1313,11 @@
     },
     {
      "t": "04:00",
-     "alt": 18
+     "alt": 17
     },
     {
      "t": "05:00",
-     "alt": 8
+     "alt": 7
     }
    ]
   },
@@ -1327,7 +1327,7 @@
    "type": "Open Cluster",
    "mag": "6.0",
    "size": "10.20",
-   "time_str": "00:44 (57\u00b0)",
+   "time_str": "00:45 (57\u00b0)",
    "best_alt": 57,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC2301",
    "source": "OpenNGC",
@@ -1339,15 +1339,15 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 3
+     "alt": 4
     },
     {
      "t": "20:00",
-     "alt": 15
+     "alt": 16
     },
     {
      "t": "21:00",
-     "alt": 27
+     "alt": 28
     },
     {
      "t": "22:00",
@@ -1355,7 +1355,7 @@
     },
     {
      "t": "23:00",
-     "alt": 48
+     "alt": 49
     },
     {
      "t": "00:00",
@@ -1367,7 +1367,7 @@
     },
     {
      "t": "02:00",
-     "alt": 53
+     "alt": 52
     },
     {
      "t": "03:00",
@@ -1375,11 +1375,11 @@
     },
     {
      "t": "04:00",
-     "alt": 34
+     "alt": 33
     },
     {
      "t": "05:00",
-     "alt": 22
+     "alt": 21
     }
    ]
   },
@@ -1389,7 +1389,7 @@
    "type": "Open Cluster",
    "mag": "7.2",
    "size": "9.00",
-   "time_str": "01:12 (41\u00b0)",
+   "time_str": "01:13 (41\u00b0)",
    "best_alt": 41,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC2360",
    "source": "OpenNGC",
@@ -1409,7 +1409,7 @@
     },
     {
      "t": "21:00",
-     "alt": 12
+     "alt": 13
     },
     {
      "t": "22:00",
@@ -1417,7 +1417,7 @@
     },
     {
      "t": "23:00",
-     "alt": 31
+     "alt": 32
     },
     {
      "t": "00:00",
@@ -1429,19 +1429,19 @@
     },
     {
      "t": "02:00",
-     "alt": 40
+     "alt": 39
     },
     {
      "t": "03:00",
-     "alt": 35
+     "alt": 34
     },
     {
      "t": "04:00",
-     "alt": 27
+     "alt": 26
     },
     {
      "t": "05:00",
-     "alt": 17
+     "alt": 16
     }
    ]
   },
@@ -1451,7 +1451,7 @@
    "type": "Open Cluster",
    "mag": "4.1",
    "size": "7.20",
-   "time_str": "01:12 (31\u00b0)",
+   "time_str": "01:13 (31\u00b0)",
    "best_alt": 31,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC2362",
    "source": "OpenNGC",
@@ -1467,19 +1467,19 @@
     },
     {
      "t": "20:00",
-     "alt": -5
+     "alt": -4
     },
     {
      "t": "21:00",
-     "alt": 6
+     "alt": 7
     },
     {
      "t": "22:00",
-     "alt": 15
+     "alt": 16
     },
     {
      "t": "23:00",
-     "alt": 23
+     "alt": 24
     },
     {
      "t": "00:00",
@@ -1513,7 +1513,7 @@
    "type": "Open Cluster",
    "mag": "4.4",
    "size": "19.80",
-   "time_str": "01:40 (42\u00b0)",
+   "time_str": "01:41 (42\u00b0)",
    "best_alt": 42,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC2422",
    "source": "OpenNGC",
@@ -1525,7 +1525,7 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": -15
+     "alt": -14
     },
     {
      "t": "20:00",
@@ -1533,11 +1533,11 @@
     },
     {
      "t": "21:00",
-     "alt": 9
+     "alt": 10
     },
     {
      "t": "22:00",
-     "alt": 20
+     "alt": 21
     },
     {
      "t": "23:00",
@@ -1545,11 +1545,11 @@
     },
     {
      "t": "00:00",
-     "alt": 37
+     "alt": 38
     },
     {
      "t": "01:00",
-     "alt": 41
+     "alt": 42
     },
     {
      "t": "02:00",
@@ -1557,7 +1557,7 @@
     },
     {
      "t": "03:00",
-     "alt": 38
+     "alt": 37
     },
     {
      "t": "04:00",
@@ -1565,7 +1565,7 @@
     },
     {
      "t": "05:00",
-     "alt": 21
+     "alt": 20
     }
    ]
   },
@@ -1575,7 +1575,7 @@
    "type": "Open Cluster",
    "mag": "3.1",
    "size": "108.60",
-   "time_str": "02:35 (76\u00b0)",
+   "time_str": "02:37 (76\u00b0)",
    "best_alt": 76,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC2632",
    "source": "OpenNGC",
@@ -1587,7 +1587,7 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": -8
+     "alt": -7
     },
     {
      "t": "20:00",
@@ -1599,15 +1599,15 @@
     },
     {
      "t": "22:00",
-     "alt": 28
+     "alt": 29
     },
     {
      "t": "23:00",
-     "alt": 40
+     "alt": 41
     },
     {
      "t": "00:00",
-     "alt": 53
+     "alt": 54
     },
     {
      "t": "01:00",
@@ -1623,11 +1623,11 @@
     },
     {
      "t": "04:00",
-     "alt": 67
+     "alt": 66
     },
     {
      "t": "05:00",
-     "alt": 55
+     "alt": 54
     }
    ]
   },
@@ -1637,7 +1637,7 @@
    "type": "Galaxy",
    "mag": "11.3",
    "size": "4.33",
-   "time_str": "03:03 (65\u00b0)",
+   "time_str": "02:37 (65\u00b0)",
    "best_alt": 65,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC2685",
    "source": "OpenNGC",
@@ -1653,11 +1653,11 @@
     },
     {
      "t": "20:00",
-     "alt": 22
+     "alt": 23
     },
     {
      "t": "21:00",
-     "alt": 29
+     "alt": 30
     },
     {
      "t": "22:00",
@@ -1669,7 +1669,7 @@
     },
     {
      "t": "00:00",
-     "alt": 52
+     "alt": 53
     },
     {
      "t": "01:00",
@@ -1677,7 +1677,7 @@
     },
     {
      "t": "02:00",
-     "alt": 63
+     "alt": 64
     },
     {
      "t": "03:00",
@@ -1689,7 +1689,7 @@
     },
     {
      "t": "05:00",
-     "alt": 57
+     "alt": 56
     }
    ]
   },
@@ -1699,7 +1699,7 @@
    "type": "Galaxy",
    "mag": "6.9",
    "size": "21.63",
-   "time_str": "03:58 (54\u00b0)",
+   "time_str": "03:32 (54\u00b0)",
    "best_alt": 54,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC3031",
    "source": "OpenNGC",
@@ -1711,7 +1711,7 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 18
+     "alt": 19
     },
     {
      "t": "20:00",
@@ -1727,15 +1727,15 @@
     },
     {
      "t": "23:00",
-     "alt": 37
+     "alt": 38
     },
     {
      "t": "00:00",
-     "alt": 42
+     "alt": 43
     },
     {
      "t": "01:00",
-     "alt": 47
+     "alt": 48
     },
     {
      "t": "02:00",
@@ -1761,7 +1761,7 @@
    "type": "Galaxy",
    "mag": "8.3",
    "size": "10.99",
-   "time_str": "03:58 (54\u00b0)",
+   "time_str": "03:32 (54\u00b0)",
    "best_alt": 54,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC3034",
    "source": "OpenNGC",
@@ -1793,7 +1793,7 @@
     },
     {
      "t": "00:00",
-     "alt": 42
+     "alt": 43
     },
     {
      "t": "01:00",
@@ -1813,7 +1813,7 @@
     },
     {
      "t": "05:00",
-     "alt": 53
+     "alt": 52
     }
    ]
   },
@@ -1823,14 +1823,14 @@
    "type": "Planet",
    "mag": "",
    "size": "",
-   "time_str": "03:58 (70\u00b0)",
+   "time_str": "04:00 (70\u00b0)",
    "best_alt": 70,
    "link": "https://theskylive.com/jupiter-info",
    "source": "computed",
    "notes": "",
-   "ra": "09:57:56",
-   "dec": "+13:21:10",
-   "ra_h": 9.966,
+   "ra": "09:57:51",
+   "dec": "+13:21:56",
+   "ra_h": 9.964,
    "alts": [
     {
      "t": "19:00",
@@ -1838,7 +1838,7 @@
     },
     {
      "t": "20:00",
-     "alt": -15
+     "alt": -14
     },
     {
      "t": "21:00",
@@ -1850,7 +1850,7 @@
     },
     {
      "t": "23:00",
-     "alt": 21
+     "alt": 22
     },
     {
      "t": "00:00",
@@ -1858,11 +1858,11 @@
     },
     {
      "t": "01:00",
-     "alt": 46
+     "alt": 47
     },
     {
      "t": "02:00",
-     "alt": 57
+     "alt": 58
     },
     {
      "t": "03:00",
@@ -1874,7 +1874,7 @@
     },
     {
      "t": "05:00",
-     "alt": 65
+     "alt": 64
     }
    ]
   },
@@ -1884,7 +1884,7 @@
    "type": "Galaxy",
    "mag": "9.1",
    "size": "7.10",
-   "time_str": "03:58 (49\u00b0)",
+   "time_str": "04:00 (49\u00b0)",
    "best_alt": 49,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC3115",
    "source": "OpenNGC",
@@ -1904,7 +1904,7 @@
     },
     {
      "t": "21:00",
-     "alt": -17
+     "alt": -16
     },
     {
      "t": "22:00",
@@ -1912,7 +1912,7 @@
     },
     {
      "t": "23:00",
-     "alt": 8
+     "alt": 9
     },
     {
      "t": "00:00",
@@ -1928,7 +1928,7 @@
     },
     {
      "t": "03:00",
-     "alt": 46
+     "alt": 47
     },
     {
      "t": "04:00",
@@ -1946,7 +1946,7 @@
    "type": "Galaxy",
    "mag": "10.5",
    "size": "12.91",
-   "time_str": "04:26 (55\u00b0)",
+   "time_str": "04:28 (55\u00b0)",
    "best_alt": 55,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=IC2574",
    "source": "OpenNGC",
@@ -1962,7 +1962,7 @@
     },
     {
      "t": "20:00",
-     "alt": 19
+     "alt": 20
     },
     {
      "t": "21:00",
@@ -1974,7 +1974,7 @@
     },
     {
      "t": "23:00",
-     "alt": 34
+     "alt": 35
     },
     {
      "t": "00:00",
@@ -2003,81 +2003,19 @@
    ]
   },
   {
-   "name": "2026sqf",
-   "class": "supernova",
-   "type": "Supernova Ia-CSM",
-   "mag": 13.4,
-   "size": "",
-   "time_str": "04:26 (70\u00b0)",
-   "best_alt": 70,
-   "link": "https://www.rochesterastronomy.org/supernova.html#2026sqf",
-   "source": "Rochester",
-   "notes": "in NGC 3310  (z = 0.003310)",
-   "ra": "10:38:48",
-   "dec": "+53:30:34",
-   "ra_h": 10.647,
-   "thumb": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=320&height=320&fov=0.45&projection=TAN&coordsys=icrs&ra=159.69983749999997&dec=53.50947222222222&format=png",
-   "alts": [
-    {
-     "t": "19:00",
-     "alt": 3
-    },
-    {
-     "t": "20:00",
-     "alt": 8
-    },
-    {
-     "t": "21:00",
-     "alt": 14
-    },
-    {
-     "t": "22:00",
-     "alt": 22
-    },
-    {
-     "t": "23:00",
-     "alt": 30
-    },
-    {
-     "t": "00:00",
-     "alt": 39
-    },
-    {
-     "t": "01:00",
-     "alt": 48
-    },
-    {
-     "t": "02:00",
-     "alt": 56
-    },
-    {
-     "t": "03:00",
-     "alt": 64
-    },
-    {
-     "t": "04:00",
-     "alt": 69
-    },
-    {
-     "t": "05:00",
-     "alt": 69
-    }
-   ]
-  },
-  {
    "name": "Mars",
    "class": "planet",
    "type": "Planet",
    "mag": "",
    "size": "",
-   "time_str": "04:26 (68\u00b0)",
+   "time_str": "04:28 (68\u00b0)",
    "best_alt": 68,
    "link": "https://theskylive.com/mars-info",
    "source": "computed",
    "notes": "",
-   "ra": "10:42:24",
-   "dec": "+11:18:17",
-   "ra_h": 10.707,
+   "ra": "10:43:18",
+   "dec": "+11:15:00",
+   "ra_h": 10.722,
    "alts": [
     {
      "t": "19:00",
@@ -2093,7 +2031,7 @@
     },
     {
      "t": "22:00",
-     "alt": -2
+     "alt": -1
     },
     {
      "t": "23:00",
@@ -2101,7 +2039,7 @@
     },
     {
      "t": "00:00",
-     "alt": 23
+     "alt": 24
     },
     {
      "t": "01:00",
@@ -2131,7 +2069,7 @@
    "type": "Galaxy",
    "mag": "10.2",
    "size": "5.42",
-   "time_str": "05:22 (37\u00b0)",
+   "time_str": "05:24 (37\u00b0)",
    "best_alt": 37,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4038",
    "source": "OpenNGC",
@@ -2143,15 +2081,15 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": -70
+     "alt": -69
     },
     {
      "t": "20:00",
-     "alt": -59
+     "alt": -58
     },
     {
      "t": "21:00",
-     "alt": -47
+     "alt": -46
     },
     {
      "t": "22:00",
@@ -2159,19 +2097,19 @@
     },
     {
      "t": "23:00",
-     "alt": -22
+     "alt": -21
     },
     {
      "t": "00:00",
-     "alt": -10
+     "alt": -9
     },
     {
      "t": "01:00",
-     "alt": 2
+     "alt": 3
     },
     {
      "t": "02:00",
-     "alt": 13
+     "alt": 14
     },
     {
      "t": "03:00",
@@ -2193,7 +2131,7 @@
    "type": "Galaxy",
    "mag": "11.0",
    "size": "5.36",
-   "time_str": "05:22 (37\u00b0)",
+   "time_str": "05:24 (37\u00b0)",
    "best_alt": 37,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4039",
    "source": "OpenNGC",
@@ -2205,15 +2143,15 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": -70
+     "alt": -69
     },
     {
      "t": "20:00",
-     "alt": -59
+     "alt": -58
     },
     {
      "t": "21:00",
-     "alt": -47
+     "alt": -46
     },
     {
      "t": "22:00",
@@ -2221,19 +2159,19 @@
     },
     {
      "t": "23:00",
-     "alt": -22
+     "alt": -21
     },
     {
      "t": "00:00",
-     "alt": -10
+     "alt": -9
     },
     {
      "t": "01:00",
-     "alt": 2
+     "alt": 3
     },
     {
      "t": "02:00",
-     "alt": 13
+     "alt": 14
     },
     {
      "t": "03:00",
@@ -2255,7 +2193,7 @@
    "type": "Galaxy",
    "mag": "9.8",
    "size": "5.04",
-   "time_str": "05:22 (68\u00b0)",
+   "time_str": "05:24 (68\u00b0)",
    "best_alt": 68,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4254",
    "source": "OpenNGC",
@@ -2271,39 +2209,39 @@
     },
     {
      "t": "20:00",
-     "alt": -36
+     "alt": -35
     },
     {
      "t": "21:00",
-     "alt": -28
+     "alt": -27
     },
     {
      "t": "22:00",
-     "alt": -18
+     "alt": -17
     },
     {
      "t": "23:00",
-     "alt": -7
+     "alt": -6
     },
     {
      "t": "00:00",
-     "alt": 5
+     "alt": 6
     },
     {
      "t": "01:00",
-     "alt": 17
+     "alt": 18
     },
     {
      "t": "02:00",
-     "alt": 30
+     "alt": 31
     },
     {
      "t": "03:00",
-     "alt": 42
+     "alt": 43
     },
     {
      "t": "04:00",
-     "alt": 54
+     "alt": 55
     },
     {
      "t": "05:00",
@@ -2317,8 +2255,8 @@
    "type": "Galaxy",
    "mag": "11.0",
    "size": "3.03",
-   "time_str": "05:22 (65\u00b0)",
-   "best_alt": 65,
+   "time_str": "05:24 (66\u00b0)",
+   "best_alt": 66,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4435",
    "source": "OpenNGC",
    "notes": "Eyes",
@@ -2329,7 +2267,7 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": -43
+     "alt": -42
     },
     {
      "t": "20:00",
@@ -2353,23 +2291,23 @@
     },
     {
      "t": "01:00",
-     "alt": 15
+     "alt": 16
     },
     {
      "t": "02:00",
-     "alt": 27
+     "alt": 28
     },
     {
      "t": "03:00",
-     "alt": 40
+     "alt": 41
     },
     {
      "t": "04:00",
-     "alt": 52
+     "alt": 53
     },
     {
      "t": "05:00",
-     "alt": 62
+     "alt": 63
     }
    ]
   },
@@ -2379,8 +2317,8 @@
    "type": "Galaxy",
    "mag": "10.9",
    "size": "9.16",
-   "time_str": "05:22 (65\u00b0)",
-   "best_alt": 65,
+   "time_str": "05:24 (66\u00b0)",
+   "best_alt": 66,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4438",
    "source": "OpenNGC",
    "notes": "Eyes",
@@ -2391,7 +2329,7 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": -43
+     "alt": -42
     },
     {
      "t": "20:00",
@@ -2403,7 +2341,7 @@
     },
     {
      "t": "22:00",
-     "alt": -21
+     "alt": -20
     },
     {
      "t": "23:00",
@@ -2411,19 +2349,19 @@
     },
     {
      "t": "00:00",
-     "alt": 2
+     "alt": 3
     },
     {
      "t": "01:00",
-     "alt": 15
+     "alt": 16
     },
     {
      "t": "02:00",
-     "alt": 27
+     "alt": 28
     },
     {
      "t": "03:00",
-     "alt": 40
+     "alt": 41
     },
     {
      "t": "04:00",
@@ -2431,7 +2369,7 @@
     },
     {
      "t": "05:00",
-     "alt": 62
+     "alt": 63
     }
    ]
   },
@@ -2441,8 +2379,8 @@
    "type": "Galaxy",
    "mag": "9.0",
    "size": "7.11",
-   "time_str": "05:22 (64\u00b0)",
-   "best_alt": 64,
+   "time_str": "05:24 (65\u00b0)",
+   "best_alt": 65,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4486",
    "source": "OpenNGC",
    "notes": "Virgo Galaxy",
@@ -2465,11 +2403,445 @@
     },
     {
      "t": "22:00",
-     "alt": -22
+     "alt": -21
     },
     {
      "t": "23:00",
      "alt": -10
+    },
+    {
+     "t": "00:00",
+     "alt": 2
+    },
+    {
+     "t": "01:00",
+     "alt": 15
+    },
+    {
+     "t": "02:00",
+     "alt": 27
+    },
+    {
+     "t": "03:00",
+     "alt": 40
+    },
+    {
+     "t": "04:00",
+     "alt": 51
+    },
+    {
+     "t": "05:00",
+     "alt": 62
+    }
+   ]
+  },
+  {
+   "name": "NGC 4565",
+   "class": "galaxy",
+   "type": "Galaxy",
+   "mag": "10.9",
+   "size": "16.75",
+   "time_str": "05:24 (74\u00b0)",
+   "best_alt": 74,
+   "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4565",
+   "source": "OpenNGC",
+   "notes": "Needle Galaxy",
+   "ra": "12:36:20",
+   "dec": "+25:59:15",
+   "ra_h": 12.606,
+   "thumb": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=320&height=320&fov=0.45&projection=TAN&coordsys=icrs&ra=189.08333333333334&dec=25.9875&format=png",
+   "alts": [
+    {
+     "t": "19:00",
+     "alt": -30
+    },
+    {
+     "t": "20:00",
+     "alt": -27
+    },
+    {
+     "t": "21:00",
+     "alt": -20
+    },
+    {
+     "t": "22:00",
+     "alt": -12
+    },
+    {
+     "t": "23:00",
+     "alt": -2
+    },
+    {
+     "t": "00:00",
+     "alt": 9
+    },
+    {
+     "t": "01:00",
+     "alt": 20
+    },
+    {
+     "t": "02:00",
+     "alt": 32
+    },
+    {
+     "t": "03:00",
+     "alt": 45
+    },
+    {
+     "t": "04:00",
+     "alt": 57
+    },
+    {
+     "t": "05:00",
+     "alt": 70
+    }
+   ]
+  },
+  {
+   "name": "NGC 4567",
+   "class": "galaxy",
+   "type": "Galaxy",
+   "mag": "11.3",
+   "size": "2.74",
+   "time_str": "05:24 (63\u00b0)",
+   "best_alt": 63,
+   "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4567",
+   "source": "OpenNGC",
+   "notes": "Butterfly Galaxies,Siamese Twins",
+   "ra": "12:36:32",
+   "dec": "+11:15:28",
+   "ra_h": 12.609,
+   "thumb": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=320&height=320&fov=0.45&projection=TAN&coordsys=icrs&ra=189.13333333333333&dec=11.257777777777777&format=png",
+   "alts": [
+    {
+     "t": "19:00",
+     "alt": -45
+    },
+    {
+     "t": "20:00",
+     "alt": -40
+    },
+    {
+     "t": "21:00",
+     "alt": -32
+    },
+    {
+     "t": "22:00",
+     "alt": -23
+    },
+    {
+     "t": "23:00",
+     "alt": -11
+    },
+    {
+     "t": "00:00",
+     "alt": 1
+    },
+    {
+     "t": "01:00",
+     "alt": 13
+    },
+    {
+     "t": "02:00",
+     "alt": 25
+    },
+    {
+     "t": "03:00",
+     "alt": 38
+    },
+    {
+     "t": "04:00",
+     "alt": 50
+    },
+    {
+     "t": "05:00",
+     "alt": 60
+    }
+   ]
+  },
+  {
+   "name": "NGC 4568",
+   "class": "galaxy",
+   "type": "Galaxy",
+   "mag": "10.8",
+   "size": "4.31",
+   "time_str": "05:24 (63\u00b0)",
+   "best_alt": 63,
+   "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4568",
+   "source": "OpenNGC",
+   "notes": "Butterfly Galaxies,Siamese Twins",
+   "ra": "12:36:34",
+   "dec": "+11:14:20",
+   "ra_h": 12.609,
+   "thumb": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=320&height=320&fov=0.45&projection=TAN&coordsys=icrs&ra=189.14166666666665&dec=11.238888888888889&format=png",
+   "alts": [
+    {
+     "t": "19:00",
+     "alt": -45
+    },
+    {
+     "t": "20:00",
+     "alt": -40
+    },
+    {
+     "t": "21:00",
+     "alt": -32
+    },
+    {
+     "t": "22:00",
+     "alt": -23
+    },
+    {
+     "t": "23:00",
+     "alt": -11
+    },
+    {
+     "t": "00:00",
+     "alt": 0
+    },
+    {
+     "t": "01:00",
+     "alt": 13
+    },
+    {
+     "t": "02:00",
+     "alt": 25
+    },
+    {
+     "t": "03:00",
+     "alt": 38
+    },
+    {
+     "t": "04:00",
+     "alt": 50
+    },
+    {
+     "t": "05:00",
+     "alt": 60
+    }
+   ]
+  },
+  {
+   "name": "M 104",
+   "class": "galaxy",
+   "type": "Galaxy",
+   "mag": "8.6",
+   "size": "8.45",
+   "time_str": "05:24 (42\u00b0)",
+   "best_alt": 42,
+   "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4594",
+   "source": "OpenNGC",
+   "notes": "Sombrero Galaxy",
+   "ra": "12:39:59",
+   "dec": "-11:37:23",
+   "ra_h": 12.666,
+   "thumb": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=320&height=320&fov=0.45&projection=TAN&coordsys=icrs&ra=189.99583333333334&dec=-11.623055555555556&format=png",
+   "alts": [
+    {
+     "t": "19:00",
+     "alt": -67
+    },
+    {
+     "t": "20:00",
+     "alt": -60
+    },
+    {
+     "t": "21:00",
+     "alt": -50
+    },
+    {
+     "t": "22:00",
+     "alt": -38
+    },
+    {
+     "t": "23:00",
+     "alt": -25
+    },
+    {
+     "t": "00:00",
+     "alt": -13
+    },
+    {
+     "t": "01:00",
+     "alt": -1
+    },
+    {
+     "t": "02:00",
+     "alt": 11
+    },
+    {
+     "t": "03:00",
+     "alt": 23
+    },
+    {
+     "t": "04:00",
+     "alt": 32
+    },
+    {
+     "t": "05:00",
+     "alt": 40
+    }
+   ]
+  },
+  {
+   "name": "NGC 4631",
+   "class": "galaxy",
+   "type": "Galaxy",
+   "mag": "9.2",
+   "size": "14.45",
+   "time_str": "05:24 (76\u00b0)",
+   "best_alt": 76,
+   "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4631",
+   "source": "OpenNGC",
+   "notes": "Whale Galaxy",
+   "ra": "12:42:08",
+   "dec": "+32:32:29",
+   "ra_h": 12.702,
+   "thumb": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=320&height=320&fov=0.45&projection=TAN&coordsys=icrs&ra=190.53333333333333&dec=32.54138888888889&format=png",
+   "alts": [
+    {
+     "t": "19:00",
+     "alt": -24
+    },
+    {
+     "t": "20:00",
+     "alt": -21
+    },
+    {
+     "t": "21:00",
+     "alt": -16
+    },
+    {
+     "t": "22:00",
+     "alt": -8
+    },
+    {
+     "t": "23:00",
+     "alt": 1
+    },
+    {
+     "t": "00:00",
+     "alt": 11
+    },
+    {
+     "t": "01:00",
+     "alt": 22
+    },
+    {
+     "t": "02:00",
+     "alt": 34
+    },
+    {
+     "t": "03:00",
+     "alt": 46
+    },
+    {
+     "t": "04:00",
+     "alt": 58
+    },
+    {
+     "t": "05:00",
+     "alt": 71
+    }
+   ]
+  },
+  {
+   "name": "NGC 4651",
+   "class": "galaxy",
+   "type": "Galaxy",
+   "mag": "10.8",
+   "size": "3.87",
+   "time_str": "05:24 (67\u00b0)",
+   "best_alt": 67,
+   "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4651",
+   "source": "OpenNGC",
+   "notes": "Umbrella Galaxy",
+   "ra": "12:43:42",
+   "dec": "+16:23:36",
+   "ra_h": 12.728,
+   "thumb": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=320&height=320&fov=0.45&projection=TAN&coordsys=icrs&ra=190.925&dec=16.393333333333334&format=png",
+   "alts": [
+    {
+     "t": "19:00",
+     "alt": -40
+    },
+    {
+     "t": "20:00",
+     "alt": -36
+    },
+    {
+     "t": "21:00",
+     "alt": -29
+    },
+    {
+     "t": "22:00",
+     "alt": -20
+    },
+    {
+     "t": "23:00",
+     "alt": -10
+    },
+    {
+     "t": "00:00",
+     "alt": 2
+    },
+    {
+     "t": "01:00",
+     "alt": 14
+    },
+    {
+     "t": "02:00",
+     "alt": 27
+    },
+    {
+     "t": "03:00",
+     "alt": 39
+    },
+    {
+     "t": "04:00",
+     "alt": 51
+    },
+    {
+     "t": "05:00",
+     "alt": 63
+    }
+   ]
+  },
+  {
+   "name": "M 64",
+   "class": "galaxy",
+   "type": "Galaxy",
+   "mag": "8.5",
+   "size": "10.52",
+   "time_str": "05:24 (68\u00b0)",
+   "best_alt": 68,
+   "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4826",
+   "source": "OpenNGC",
+   "notes": "Black Eye Galaxy,Evil Eye Galaxy",
+   "ra": "12:56:43",
+   "dec": "+21:40:58",
+   "ra_h": 12.945,
+   "thumb": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=320&height=320&fov=0.45&projection=TAN&coordsys=icrs&ra=194.17916666666665&dec=21.68277777777778&format=png",
+   "alts": [
+    {
+     "t": "19:00",
+     "alt": -35
+    },
+    {
+     "t": "20:00",
+     "alt": -32
+    },
+    {
+     "t": "21:00",
+     "alt": -26
+    },
+    {
+     "t": "22:00",
+     "alt": -18
+    },
+    {
+     "t": "23:00",
+     "alt": -9
     },
     {
      "t": "00:00",
@@ -2493,441 +2865,7 @@
     },
     {
      "t": "05:00",
-     "alt": 61
-    }
-   ]
-  },
-  {
-   "name": "NGC 4565",
-   "class": "galaxy",
-   "type": "Galaxy",
-   "mag": "10.9",
-   "size": "16.75",
-   "time_str": "05:22 (73\u00b0)",
-   "best_alt": 73,
-   "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4565",
-   "source": "OpenNGC",
-   "notes": "Needle Galaxy",
-   "ra": "12:36:20",
-   "dec": "+25:59:15",
-   "ra_h": 12.606,
-   "thumb": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=320&height=320&fov=0.45&projection=TAN&coordsys=icrs&ra=189.08333333333334&dec=25.9875&format=png",
-   "alts": [
-    {
-     "t": "19:00",
-     "alt": -30
-    },
-    {
-     "t": "20:00",
-     "alt": -27
-    },
-    {
-     "t": "21:00",
-     "alt": -21
-    },
-    {
-     "t": "22:00",
-     "alt": -13
-    },
-    {
-     "t": "23:00",
-     "alt": -3
-    },
-    {
-     "t": "00:00",
-     "alt": 8
-    },
-    {
-     "t": "01:00",
-     "alt": 20
-    },
-    {
-     "t": "02:00",
-     "alt": 32
-    },
-    {
-     "t": "03:00",
-     "alt": 44
-    },
-    {
-     "t": "04:00",
-     "alt": 57
-    },
-    {
-     "t": "05:00",
-     "alt": 69
-    }
-   ]
-  },
-  {
-   "name": "NGC 4567",
-   "class": "galaxy",
-   "type": "Galaxy",
-   "mag": "11.3",
-   "size": "2.74",
-   "time_str": "05:22 (63\u00b0)",
-   "best_alt": 63,
-   "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4567",
-   "source": "OpenNGC",
-   "notes": "Butterfly Galaxies,Siamese Twins",
-   "ra": "12:36:32",
-   "dec": "+11:15:28",
-   "ra_h": 12.609,
-   "thumb": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=320&height=320&fov=0.45&projection=TAN&coordsys=icrs&ra=189.13333333333333&dec=11.257777777777777&format=png",
-   "alts": [
-    {
-     "t": "19:00",
-     "alt": -45
-    },
-    {
-     "t": "20:00",
-     "alt": -41
-    },
-    {
-     "t": "21:00",
-     "alt": -33
-    },
-    {
-     "t": "22:00",
-     "alt": -23
-    },
-    {
-     "t": "23:00",
-     "alt": -12
-    },
-    {
-     "t": "00:00",
-     "alt": 0
-    },
-    {
-     "t": "01:00",
-     "alt": 12
-    },
-    {
-     "t": "02:00",
-     "alt": 25
-    },
-    {
-     "t": "03:00",
-     "alt": 37
-    },
-    {
-     "t": "04:00",
-     "alt": 49
-    },
-    {
-     "t": "05:00",
-     "alt": 60
-    }
-   ]
-  },
-  {
-   "name": "NGC 4568",
-   "class": "galaxy",
-   "type": "Galaxy",
-   "mag": "10.8",
-   "size": "4.31",
-   "time_str": "05:22 (63\u00b0)",
-   "best_alt": 63,
-   "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4568",
-   "source": "OpenNGC",
-   "notes": "Butterfly Galaxies,Siamese Twins",
-   "ra": "12:36:34",
-   "dec": "+11:14:20",
-   "ra_h": 12.609,
-   "thumb": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=320&height=320&fov=0.45&projection=TAN&coordsys=icrs&ra=189.14166666666665&dec=11.238888888888889&format=png",
-   "alts": [
-    {
-     "t": "19:00",
-     "alt": -45
-    },
-    {
-     "t": "20:00",
-     "alt": -41
-    },
-    {
-     "t": "21:00",
-     "alt": -33
-    },
-    {
-     "t": "22:00",
-     "alt": -23
-    },
-    {
-     "t": "23:00",
-     "alt": -12
-    },
-    {
-     "t": "00:00",
-     "alt": 0
-    },
-    {
-     "t": "01:00",
-     "alt": 12
-    },
-    {
-     "t": "02:00",
-     "alt": 25
-    },
-    {
-     "t": "03:00",
-     "alt": 37
-    },
-    {
-     "t": "04:00",
-     "alt": 49
-    },
-    {
-     "t": "05:00",
-     "alt": 59
-    }
-   ]
-  },
-  {
-   "name": "M 104",
-   "class": "galaxy",
-   "type": "Galaxy",
-   "mag": "8.6",
-   "size": "8.45",
-   "time_str": "05:22 (42\u00b0)",
-   "best_alt": 42,
-   "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4594",
-   "source": "OpenNGC",
-   "notes": "Sombrero Galaxy",
-   "ra": "12:39:59",
-   "dec": "-11:37:23",
-   "ra_h": 12.666,
-   "thumb": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=320&height=320&fov=0.45&projection=TAN&coordsys=icrs&ra=189.99583333333334&dec=-11.623055555555556&format=png",
-   "alts": [
-    {
-     "t": "19:00",
-     "alt": -67
-    },
-    {
-     "t": "20:00",
-     "alt": -61
-    },
-    {
-     "t": "21:00",
-     "alt": -50
-    },
-    {
-     "t": "22:00",
-     "alt": -39
-    },
-    {
-     "t": "23:00",
-     "alt": -26
-    },
-    {
-     "t": "00:00",
-     "alt": -14
-    },
-    {
-     "t": "01:00",
-     "alt": -1
-    },
-    {
-     "t": "02:00",
-     "alt": 11
-    },
-    {
-     "t": "03:00",
-     "alt": 22
-    },
-    {
-     "t": "04:00",
-     "alt": 32
-    },
-    {
-     "t": "05:00",
-     "alt": 40
-    }
-   ]
-  },
-  {
-   "name": "NGC 4631",
-   "class": "galaxy",
-   "type": "Galaxy",
-   "mag": "9.2",
-   "size": "14.45",
-   "time_str": "05:22 (74\u00b0)",
-   "best_alt": 74,
-   "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4631",
-   "source": "OpenNGC",
-   "notes": "Whale Galaxy",
-   "ra": "12:42:08",
-   "dec": "+32:32:29",
-   "ra_h": 12.702,
-   "thumb": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=320&height=320&fov=0.45&projection=TAN&coordsys=icrs&ra=190.53333333333333&dec=32.54138888888889&format=png",
-   "alts": [
-    {
-     "t": "19:00",
-     "alt": -24
-    },
-    {
-     "t": "20:00",
-     "alt": -21
-    },
-    {
-     "t": "21:00",
-     "alt": -16
-    },
-    {
-     "t": "22:00",
-     "alt": -9
-    },
-    {
-     "t": "23:00",
-     "alt": 0
-    },
-    {
-     "t": "00:00",
-     "alt": 11
-    },
-    {
-     "t": "01:00",
-     "alt": 22
-    },
-    {
-     "t": "02:00",
-     "alt": 33
-    },
-    {
-     "t": "03:00",
-     "alt": 45
-    },
-    {
-     "t": "04:00",
-     "alt": 57
-    },
-    {
-     "t": "05:00",
-     "alt": 70
-    }
-   ]
-  },
-  {
-   "name": "NGC 4651",
-   "class": "galaxy",
-   "type": "Galaxy",
-   "mag": "10.8",
-   "size": "3.87",
-   "time_str": "05:22 (66\u00b0)",
-   "best_alt": 66,
-   "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4651",
-   "source": "OpenNGC",
-   "notes": "Umbrella Galaxy",
-   "ra": "12:43:42",
-   "dec": "+16:23:36",
-   "ra_h": 12.728,
-   "thumb": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=320&height=320&fov=0.45&projection=TAN&coordsys=icrs&ra=190.925&dec=16.393333333333334&format=png",
-   "alts": [
-    {
-     "t": "19:00",
-     "alt": -40
-    },
-    {
-     "t": "20:00",
-     "alt": -36
-    },
-    {
-     "t": "21:00",
-     "alt": -30
-    },
-    {
-     "t": "22:00",
-     "alt": -21
-    },
-    {
-     "t": "23:00",
-     "alt": -10
-    },
-    {
-     "t": "00:00",
-     "alt": 1
-    },
-    {
-     "t": "01:00",
-     "alt": 13
-    },
-    {
-     "t": "02:00",
-     "alt": 26
-    },
-    {
-     "t": "03:00",
-     "alt": 38
-    },
-    {
-     "t": "04:00",
-     "alt": 51
-    },
-    {
-     "t": "05:00",
-     "alt": 62
-    }
-   ]
-  },
-  {
-   "name": "M 64",
-   "class": "galaxy",
-   "type": "Galaxy",
-   "mag": "8.5",
-   "size": "10.52",
-   "time_str": "05:22 (67\u00b0)",
-   "best_alt": 67,
-   "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC4826",
-   "source": "OpenNGC",
-   "notes": "Black Eye Galaxy,Evil Eye Galaxy",
-   "ra": "12:56:43",
-   "dec": "+21:40:58",
-   "ra_h": 12.945,
-   "thumb": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=320&height=320&fov=0.45&projection=TAN&coordsys=icrs&ra=194.17916666666665&dec=21.68277777777778&format=png",
-   "alts": [
-    {
-     "t": "19:00",
-     "alt": -35
-    },
-    {
-     "t": "20:00",
-     "alt": -32
-    },
-    {
-     "t": "21:00",
-     "alt": -27
-    },
-    {
-     "t": "22:00",
-     "alt": -19
-    },
-    {
-     "t": "23:00",
-     "alt": -9
-    },
-    {
-     "t": "00:00",
-     "alt": 2
-    },
-    {
-     "t": "01:00",
-     "alt": 13
-    },
-    {
-     "t": "02:00",
-     "alt": 26
-    },
-    {
-     "t": "03:00",
-     "alt": 38
-    },
-    {
-     "t": "04:00",
-     "alt": 51
-    },
-    {
-     "t": "05:00",
-     "alt": 63
+     "alt": 64
     }
    ]
   },
@@ -2937,8 +2875,8 @@
    "type": "Galaxy",
    "mag": "8.6",
    "size": "11.83",
-   "time_str": "05:22 (67\u00b0)",
-   "best_alt": 67,
+   "time_str": "05:24 (68\u00b0)",
+   "best_alt": 68,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC5055",
    "source": "OpenNGC",
    "notes": "Sunflower Galaxy",
@@ -2953,7 +2891,7 @@
     },
     {
      "t": "20:00",
-     "alt": -14
+     "alt": -13
     },
     {
      "t": "21:00",
@@ -2965,31 +2903,31 @@
     },
     {
      "t": "23:00",
-     "alt": 2
+     "alt": 3
     },
     {
      "t": "00:00",
-     "alt": 10
+     "alt": 11
     },
     {
      "t": "01:00",
-     "alt": 20
+     "alt": 21
     },
     {
      "t": "02:00",
-     "alt": 30
+     "alt": 31
     },
     {
      "t": "03:00",
-     "alt": 41
+     "alt": 42
     },
     {
      "t": "04:00",
-     "alt": 52
+     "alt": 53
     },
     {
      "t": "05:00",
-     "alt": 63
+     "alt": 64
     }
    ]
   },
@@ -2999,8 +2937,8 @@
    "type": "Galaxy",
    "mag": "8.4",
    "size": "13.71",
-   "time_str": "05:22 (63\u00b0)",
-   "best_alt": 63,
+   "time_str": "05:24 (64\u00b0)",
+   "best_alt": 64,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC5194",
    "source": "OpenNGC",
    "notes": "Whirlpool Galaxy",
@@ -3019,7 +2957,7 @@
     },
     {
      "t": "21:00",
-     "alt": -7
+     "alt": -6
     },
     {
      "t": "22:00",
@@ -3035,15 +2973,15 @@
     },
     {
      "t": "01:00",
-     "alt": 20
+     "alt": 21
     },
     {
      "t": "02:00",
-     "alt": 29
+     "alt": 30
     },
     {
      "t": "03:00",
-     "alt": 39
+     "alt": 40
     },
     {
      "t": "04:00",
@@ -3077,11 +3015,11 @@
     },
     {
      "t": "20:00",
-     "alt": 17
+     "alt": 16
     },
     {
      "t": "21:00",
-     "alt": 8
+     "alt": 7
     },
     {
      "t": "22:00",
@@ -3123,8 +3061,8 @@
    "type": "Planetary Nebula",
    "mag": "7.4",
    "size": "6.70",
-   "time_str": "18:16 (33\u00b0)",
-   "best_alt": 33,
+   "time_str": "18:16 (32\u00b0)",
+   "best_alt": 32,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC6853",
    "source": "OpenNGC",
    "notes": "Dumbbell Nebula",
@@ -3143,7 +3081,7 @@
     },
     {
      "t": "21:00",
-     "alt": 0
+     "alt": -1
     },
     {
      "t": "22:00",
@@ -3151,11 +3089,11 @@
     },
     {
      "t": "23:00",
-     "alt": -20
+     "alt": -21
     },
     {
      "t": "00:00",
-     "alt": -27
+     "alt": -28
     },
     {
      "t": "01:00",
@@ -3167,7 +3105,7 @@
     },
     {
      "t": "03:00",
-     "alt": -32
+     "alt": -31
     },
     {
      "t": "04:00",
@@ -3185,8 +3123,8 @@
    "type": "HII Region",
    "mag": "7.4",
    "size": "20.00",
-   "time_str": "18:16 (41\u00b0)",
-   "best_alt": 41,
+   "time_str": "18:16 (40\u00b0)",
+   "best_alt": 40,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC6888",
    "source": "OpenNGC",
    "notes": "Crescent Nebula",
@@ -3209,7 +3147,7 @@
     },
     {
      "t": "22:00",
-     "alt": 2
+     "alt": 1
     },
     {
      "t": "23:00",
@@ -3217,11 +3155,11 @@
     },
     {
      "t": "00:00",
-     "alt": -12
+     "alt": -13
     },
     {
      "t": "01:00",
-     "alt": -16
+     "alt": -17
     },
     {
      "t": "02:00",
@@ -3237,7 +3175,7 @@
     },
     {
      "t": "05:00",
-     "alt": -8
+     "alt": -7
     }
    ]
   },
@@ -3259,7 +3197,7 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 40
+     "alt": 39
     },
     {
      "t": "20:00",
@@ -3271,7 +3209,7 @@
     },
     {
      "t": "22:00",
-     "alt": 19
+     "alt": 18
     },
     {
      "t": "23:00",
@@ -3279,11 +3217,11 @@
     },
     {
      "t": "00:00",
-     "alt": 9
+     "alt": 8
     },
     {
      "t": "01:00",
-     "alt": 6
+     "alt": 5
     },
     {
      "t": "02:00",
@@ -3309,8 +3247,8 @@
    "type": "Supernova Remnant",
    "mag": "7.0",
    "size": "210.00",
-   "time_str": "18:16 (45\u00b0)",
-   "best_alt": 45,
+   "time_str": "18:16 (44\u00b0)",
+   "best_alt": 44,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC6960",
    "source": "OpenNGC",
    "notes": "Veil Nebula,Filamentary Nebula,Western Veil",
@@ -3321,7 +3259,7 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 36
+     "alt": 35
     },
     {
      "t": "20:00",
@@ -3329,7 +3267,7 @@
     },
     {
      "t": "21:00",
-     "alt": 13
+     "alt": 12
     },
     {
      "t": "22:00",
@@ -3337,11 +3275,11 @@
     },
     {
      "t": "23:00",
-     "alt": -7
+     "alt": -8
     },
     {
      "t": "00:00",
-     "alt": -15
+     "alt": -16
     },
     {
      "t": "01:00",
@@ -3361,7 +3299,7 @@
     },
     {
      "t": "05:00",
-     "alt": -18
+     "alt": -17
     }
    ]
   },
@@ -3371,8 +3309,8 @@
    "type": "Supernova Remnant",
    "mag": "7.0",
    "size": "60.00",
-   "time_str": "18:16 (48\u00b0)",
-   "best_alt": 48,
+   "time_str": "18:16 (47\u00b0)",
+   "best_alt": 47,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC6992",
    "source": "OpenNGC",
    "notes": "Eastern Veil,Network Nebula",
@@ -3383,11 +3321,11 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 39
+     "alt": 38
     },
     {
      "t": "20:00",
-     "alt": 27
+     "alt": 26
     },
     {
      "t": "21:00",
@@ -3395,7 +3333,7 @@
     },
     {
      "t": "22:00",
-     "alt": 5
+     "alt": 4
     },
     {
      "t": "23:00",
@@ -3403,7 +3341,7 @@
     },
     {
      "t": "00:00",
-     "alt": -13
+     "alt": -14
     },
     {
      "t": "01:00",
@@ -3419,7 +3357,7 @@
     },
     {
      "t": "04:00",
-     "alt": -23
+     "alt": -22
     },
     {
      "t": "05:00",
@@ -3433,8 +3371,8 @@
    "type": "Supernova Remnant",
    "mag": "7.0",
    "size": "12.00",
-   "time_str": "18:16 (48\u00b0)",
-   "best_alt": 48,
+   "time_str": "18:16 (47\u00b0)",
+   "best_alt": 47,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC6995",
    "source": "OpenNGC",
    "notes": "Eastern Veil,Network Nebula",
@@ -3445,11 +3383,11 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 39
+     "alt": 38
     },
     {
      "t": "20:00",
-     "alt": 27
+     "alt": 26
     },
     {
      "t": "21:00",
@@ -3457,11 +3395,11 @@
     },
     {
      "t": "22:00",
-     "alt": 5
+     "alt": 4
     },
     {
      "t": "23:00",
-     "alt": -5
+     "alt": -6
     },
     {
      "t": "00:00",
@@ -3511,23 +3449,23 @@
     },
     {
      "t": "20:00",
-     "alt": 32
+     "alt": 31
     },
     {
      "t": "21:00",
-     "alt": 22
+     "alt": 21
     },
     {
      "t": "22:00",
-     "alt": 13
+     "alt": 12
     },
     {
      "t": "23:00",
-     "alt": 5
+     "alt": 4
     },
     {
      "t": "00:00",
-     "alt": -2
+     "alt": -3
     },
     {
      "t": "01:00",
@@ -3547,7 +3485,7 @@
     },
     {
      "t": "05:00",
-     "alt": -7
+     "alt": -6
     }
    ]
   },
@@ -3557,8 +3495,8 @@
    "type": "Nebula",
    "mag": "7.2",
    "size": "10.00",
-   "time_str": "18:16 (46\u00b0)",
-   "best_alt": 46,
+   "time_str": "18:16 (45\u00b0)",
+   "best_alt": 45,
    "link": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC7023",
    "source": "OpenNGC",
    "notes": "Iris Nebula",
@@ -3569,7 +3507,7 @@
    "alts": [
     {
      "t": "19:00",
-     "alt": 42
+     "alt": 41
     },
     {
      "t": "20:00",
@@ -3577,7 +3515,7 @@
     },
     {
      "t": "21:00",
-     "alt": 31
+     "alt": 30
     },
     {
      "t": "22:00",
@@ -3585,7 +3523,7 @@
     },
     {
      "t": "23:00",
-     "alt": 21
+     "alt": 20
     },
     {
      "t": "00:00",
@@ -3605,7 +3543,7 @@
     },
     {
      "t": "04:00",
-     "alt": 12
+     "alt": 13
     },
     {
      "t": "05:00",

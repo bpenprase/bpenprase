@@ -1,6 +1,6 @@
 ; ACP observing plan -- Nieves Observatory
-; Generated 2026-12-19 13:57 PST
-; Observing window starts 2026-12-19 18:16 PST  (LST 00:19:49)
+; Generated 2026-12-20 11:09 PST
+; Observing window starts 2026-12-20 18:16 PST  (LST 00:23:45)
 ; Targets sorted by RA from the western horizon eastward.
 
 #AUTOFOCUS
@@ -265,14 +265,6 @@ NGC 3115
 #binning 1,1,1,1
 #filter r',g',i',z'
 IC 2574
-
-; Supernova 2026sqf in NGC 3310  Type Ia-CSM  mag 13.4  z=0.003310
-#posang 0
-#count 3,3
-#interval 300,300
-#binning 1,1
-#filter r',g'
-2026sqf	10:38:47.961	+53:30:34.10
 
 ; Planet: Mars
 #posang 0
