@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-19T14:49:17.567892+00:00",
-  "generated_human": "19 December 2026, 14:49 UTC",
-  "total_items": 135,
+  "generated": "2026-12-20T14:58:29.747088+00:00",
+  "generated_human": "20 December 2026, 14:58 UTC",
+  "total_items": 133,
   "channels": [
     {
       "key": "ai",
@@ -322,12 +322,20 @@
           "regional": false
         },
         {
-          "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
-          "source": "ScienceDaily",
-          "summary": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material.",
-          "published": "2026-11-29T11:26:47+00:00",
-          "regional": false
+          "title": "Retail investors ditch leveraged US chip ETFs for Nvidia",
+          "link": "https://www.koreaherald.com/article/10975175",
+          "source": "The Korea Herald",
+          "summary": "South Korean retail investors are shifting their investment preferences from leveraged semiconductor exchange-traded funds to individual US technology stocks, with Nvidia emerging as the most sought-after stock in…",
+          "published": "2026-12-20T08:01:37+00:00",
+          "regional": true
+        },
+        {
+          "title": "SK chief wants the state to share the risk of a $1 trillion AI bet",
+          "link": "https://www.koreaherald.com/article/10975030",
+          "source": "The Korea Herald",
+          "summary": "For SK Group Chairman Chey Tae-won, the challenge facing South Korea is how to turn today's semiconductor windfall into its next growth engine — and mobilize the capital needed.",
+          "published": "2026-12-20T02:44:20+00:00",
+          "regional": true
         },
         {
           "title": "Seoul shares end nearly flat after Micron warning",
@@ -370,14 +378,6 @@
           "regional": true
         },
         {
-          "title": "Leibniz Prize for Beatriz Roldán Cuenya",
-          "link": "https://www.mpg.de/27143598/leibniz-prize-for-beatriz-roldan-cuenya",
-          "source": "Max Planck Society",
-          "summary": "The Fritz Haber Institute Director is honoured for her contributions to electrocatalysis and the use of CO2 as a raw material",
-          "published": "2026-12-09T23:00:00+00:00",
-          "regional": true
-        },
-        {
           "title": "Algorithmic detection measures of child sexual abuse material concern privacy experts",
           "link": "https://www.mpg.de/27128369/eu-trilogue-privacy-issues-related-to-csam-detection-algorithms",
           "source": "Max Planck Society",
@@ -399,14 +399,6 @@
           "source": "The Hindu",
           "summary": "Experts underline the importance of cost reduction in future missions",
           "published": "2026-12-04T09:53:46+00:00",
-          "regional": true
-        },
-        {
-          "title": "DeepSeek open-sources code to run AI models on Huawei chips amid US Nvidia scrutiny",
-          "link": "https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny",
-          "source": "South China Morning Post",
-          "summary": "Artificial intelligence start-up DeepSeek announced a milestone in running its models on Huawei Technologies’ chips, as China’s AI industry steps up efforts to use home-grown semiconductors to power large-scale AI…",
-          "published": "2026-12-02T08:30:12+00:00",
           "regional": true
         }
       ]
@@ -506,6 +498,22 @@
           "regional": false
         },
         {
+          "title": "For 7 in 10 Koreans, EVs mean Tesla",
+          "link": "https://www.koreaherald.com/article/10975085",
+          "source": "The Korea Herald",
+          "summary": "Tesla has become synonymous with electric vehicles for more than 7 in 10 Korean consumers, while Hyundai Motor’s Ioniq struggles to establish an identity of its own, a recent survey showed.",
+          "published": "2026-12-20T05:00:51+00:00",
+          "regional": true
+        },
+        {
+          "title": "Tightened power grid rules stall foreign, local AI data center builds",
+          "link": "https://www.koreaherald.com/article/10974138",
+          "source": "The Korea Herald",
+          "summary": "South Korea's AI hub ambitions are colliding with tightened electricity rules, delaying domestic and foreign data centers and steering global tech firms toward leasing local capacity. Local media reported Dec.",
+          "published": "2026-12-18T06:01:49+00:00",
+          "regional": true
+        },
+        {
           "title": "Hyundai signs deal for W10tr Saemangeum AI data center",
           "link": "https://www.koreaherald.com/article/10973818",
           "source": "The Korea Herald",
@@ -546,22 +554,6 @@
           "regional": true
         },
         {
-          "title": "After 14 years, Palawan’s P866-million dam is completed — with defects",
-          "link": "https://www.rappler.com/philippines/luzon/aborlan-palawan-dam-years-construction-delays/",
-          "source": "Rappler",
-          "summary": "The Ibato-Iraan Small Reservoir Irrigation Project promised agricultural abundance, but delivered stalled construction, reported structural failures, and farmers still waiting to benefit from the system",
-          "published": "2026-12-12T02:00:00+00:00",
-          "regional": true
-        },
-        {
-          "title": "Germany's energy transition boosted by first electricity highway",
-          "link": "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss_en_environment-22607-xml-mrss",
-          "source": "Deutsche Welle",
-          "summary": "To reach its renewable energy goals, Germany needs to transfer green electricity from the windy north to the industrial south. The country's first electricity highway aims to energize that energy transition.",
-          "published": "2026-12-04T12:43:00+00:00",
-          "regional": true
-        },
-        {
           "title": "Biogas from farm waste can offer clean energy and organic fertiliser – building a value chain in rural South Africa",
           "link": "https://theconversation.com/biogas-from-farm-waste-can-offer-clean-energy-and-organic-fertiliser-building-a-value-chain-in-rural-south-africa-293905",
           "source": "The Conversation",
@@ -593,6 +585,14 @@
       "tagline": "New missions, spacecraft, and technologies — NASA, ESA, ISRO, JAXA, SpaceX, CNES, and more.",
       "accent": "#F0894E",
       "items": [
+        {
+          "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+          "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+          "source": "ESA",
+          "summary": "Due to unfavourable weather conditions, today's launch is rescheduled. The launch is now planned on Tuesday 22 December at 01:36 CET (21 December at 21:36 local time).",
+          "published": "2026-12-19T23:15:00+00:00",
+          "regional": false
+        },
         {
           "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
           "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
@@ -631,14 +631,6 @@
           "source": "NASA",
           "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts…",
           "published": "2026-12-18T15:42:24+00:00",
-          "regional": false
-        },
-        {
-          "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-          "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-          "source": "ESA",
-          "summary": "The launch of MetOp-SG-B1, scheduled on 18 December aboard Ariane 6 from Europe’s Spaceport in French Guiana, has been postponed. The new launch date will be announced shortly.",
-          "published": "2026-12-18T01:00:00+00:00",
           "regional": false
         },
         {
@@ -786,6 +778,14 @@
           "regional": false
         },
         {
+          "title": "SpaceX aims again for double catch on Starship rocket launch",
+          "link": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
+          "source": "The Hindu",
+          "summary": "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas",
+          "published": "2026-12-20T12:07:13+00:00",
+          "regional": true
+        },
+        {
           "title": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
           "link": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
           "source": "The Hindu",
@@ -815,14 +815,6 @@
           "source": "Deutsche Welle",
           "summary": "As ever more satellites and debris clutter outer space, calls for stricter rules and regulations are growing. So what are companies and governments permitted to do in space? And what is forbidden?",
           "published": "2026-12-14T05:38:00+00:00",
-          "regional": true
-        },
-        {
-          "title": "Daily Quiz: On Apollo 17 mission",
-          "link": "https://www.thehindu.com/sci-tech/science/daily-quiz-on-apollo-17-mission/article71802884.ece",
-          "source": "The Hindu",
-          "summary": "On December 11, 1972, Apollo 17 landed in the Taurus-Littrow valley, marking the final crewed lunar landing of the Apollo programme.",
-          "published": "2026-12-11T05:49:45+00:00",
           "regional": true
         },
         {
@@ -1119,14 +1111,6 @@
           "source": "The Hindu",
           "summary": "The mission is the latest part of China's concerted effort to develop the technologies and infrastructure that will one day support human exploration of the solar system",
           "published": "2026-12-07T09:32:39+00:00",
-          "regional": true
-        },
-        {
-          "title": "Why is the universe creating fewer stars?",
-          "link": "https://www.thehindu.com/sci-tech/science/science-newsletter-why-is-the-universe-creating-fewer-stars/article71764641.ece",
-          "source": "The Hindu",
-          "summary": "The Hindu’s weekly Science for All newsletter explains all things Science, without the jargon.",
-          "published": "2026-12-03T06:21:19+00:00",
           "regional": true
         }
       ]
