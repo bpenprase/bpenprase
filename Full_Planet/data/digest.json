@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21T09:07:52.883507+00:00",
-  "generated_human": "21 December 2026, 09:07 UTC",
-  "total_items": 129,
+  "generated": "2026-12-22T09:04:03.033668+00:00",
+  "generated_human": "22 December 2026, 09:04 UTC",
+  "total_items": 132,
   "channels": [
     {
       "key": "ai",
@@ -34,43 +34,11 @@
           "regional": false
         },
         {
-          "title": "Science ’s 2026 Breakthrough of the Year: AI transforms math",
-          "link": "https://www.science.org/content/article/breakthrough-2026",
-          "source": "Science (AAAS)",
-          "summary": "Large language models dispatched some of the field’s grandest problems, leaving mathematicians amazed—and concerned",
-          "published": "2026-12-17T02:00:00+00:00",
-          "regional": false
-        },
-        {
           "title": "AI could help prevent rheumatoid arthritis before the pain begins",
           "link": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
           "source": "ScienceDaily",
           "summary": "Rheumatoid arthritis begins developing years before painful joint symptoms emerge, leaving behind hidden biological clues that scientists are learning to recognize.",
           "published": "2026-12-15T13:24:02+00:00",
-          "regional": false
-        },
-        {
-          "title": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
-          "link": "https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/",
-          "source": "Scientific American",
-          "summary": "The Poincaré conjecture has been disproved in the fourth dimension with the help of math linked to physics’ monopole particles",
-          "published": "2026-12-10T11:00:00+00:00",
-          "regional": false
-        },
-        {
-          "title": "This is the math problem that has the NSA and AI start-ups worried",
-          "link": "https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/",
-          "source": "Scientific American",
-          "summary": "The NSA is urging developers to adopt quantum-resistant encryption. But the more immediate threat is AI",
-          "published": "2026-12-09T21:30:00+00:00",
-          "regional": false
-        },
-        {
-          "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-          "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-          "source": "Quanta Magazine",
-          "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.",
-          "published": "2026-12-09T17:05:25+00:00",
           "regional": false
         },
         {
@@ -106,6 +74,30 @@
           "regional": false
         },
         {
+          "title": "A tiny electronic device that learns like the brain could transform AI",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+          "source": "ScienceDaily",
+          "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity.",
+          "published": "2026-12-01T12:25:47+00:00",
+          "regional": false
+        },
+        {
+          "title": "DeepSeek’s new open-weight AI model beats rivals, is able to hack systems for 23 US cents",
+          "link": "https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents",
+          "source": "South China Morning Post",
+          "summary": "DeepSeek’s latest open-weight artificial intelligence model has ranked as the most powerful model in the world for its cyber hacking capabilities such as compromising multiple IT systems for as little as 23 US cents,…",
+          "published": "2026-12-22T08:00:18+00:00",
+          "regional": true
+        },
+        {
+          "title": "Fields Medalist Akshay Venkatesh on the history and future of mathematics and AI",
+          "link": "https://www.thehindu.com/videos/fields-medalist-akshay-venkatesh-on-the-history-and-future-of-mathematics-and-ai/article71843783.ece",
+          "source": "The Hindu",
+          "summary": "Fields Medallist Akshay Venkatesh joins an in-depth conversation on what artificial intelligence means for the practice of mathematics, exploring how natural-language AI is changing proofs, what mathematicians should…",
+          "published": "2026-12-22T03:49:29+00:00",
+          "regional": true
+        },
+        {
           "title": "Woori to factor AI use into executive performance reviews",
           "link": "https://www.koreaherald.com/article/10976375",
           "source": "The Korea Herald",
@@ -114,19 +106,11 @@
           "regional": true
         },
         {
-          "title": "LGE, SNU to set up physical AI research center",
-          "link": "https://www.koreaherald.com/article/10974164",
-          "source": "The Korea Herald",
-          "summary": "LG Electronics said Friday it will establish a joint research center with Seoul National University to develop core artificial intelligence technologies for robots, as the South Korean electronics giant seeks to expand…",
-          "published": "2026-12-18T06:27:42+00:00",
-          "regional": true
-        },
-        {
-          "title": "LG, Seoul Nat'l University to jointly establish physical AI research center",
-          "link": "https://www.koreaherald.com/article/10973801",
-          "source": "The Korea Herald",
-          "summary": "LG Electronics Inc. said Friday it has partnered with Seoul National University to strengthen its core technologies in physical artificial intelligence as the South Korean tech company seeks new growth drivers.",
-          "published": "2026-12-18T02:04:13+00:00",
+          "title": "Is AI changing how you’re thinking about research? Scientists answer",
+          "link": "https://www.thehindu.com/sci-tech/science/ai-changing-india-scientists-thinking-chemistry-ecology-mathematics/article71840176.ece",
+          "source": "The Hindu",
+          "summary": "While researchers said the impact of artificial intelligence in the natural sciences is still not comparable to that on mathematics, it is certainly on the horizon, spurring people at the top of their fields to think…",
+          "published": "2026-12-21T06:35:21+00:00",
           "regional": true
         },
         {
@@ -176,14 +160,6 @@
           "summary": "Huawei Technologies expects shipments of its Ascend artificial intelligence chips to grow tenfold over the next five years after surpassing 1 million units in 2026, underscoring the critical role it plays in China’s…",
           "published": "2026-12-12T07:19:18+00:00",
           "regional": true
-        },
-        {
-          "title": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
-          "link": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
-          "source": "South China Morning Post",
-          "summary": "Leading figures in China’s artificial intelligence industry have spoken out against proposed US restrictions that would require real-name “know your customer” (KYC) verification for users downloading and accessing…",
-          "published": "2026-12-11T12:30:11+00:00",
-          "regional": true
         }
       ]
     },
@@ -194,11 +170,35 @@
       "accent": "#E8A13A",
       "items": [
         {
+          "title": "Scientists discover a better way to make materials glow in the dark",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+          "source": "ScienceDaily",
+          "summary": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements.",
+          "published": "2026-12-21T04:01:18+00:00",
+          "regional": false
+        },
+        {
+          "title": "Scientists discover a hidden weakness in “forever chemicals”",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+          "source": "ScienceDaily",
+          "summary": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat.",
+          "published": "2026-12-20T12:30:54+00:00",
+          "regional": false
+        },
+        {
           "title": "A common reaction may be damaging sperm in ways fertility tests may miss",
           "link": "https://www.scientificamerican.com/article/a-common-reaction-may-be-damaging-sperm-in-ways-fertility-tests-may-miss/",
           "source": "Scientific American",
           "summary": "The chemistry of sugar could play an underappreciated role in sperm health",
           "published": "2026-12-19T14:00:00+00:00",
+          "regional": false
+        },
+        {
+          "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+          "source": "ScienceDaily",
+          "summary": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery.",
+          "published": "2026-12-17T05:57:12+00:00",
           "regional": false
         },
         {
@@ -314,12 +314,44 @@
           "regional": false
         },
         {
-          "title": "This bullet-stopping metal foam could make cars dramatically safer",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
-          "source": "ScienceDaily",
-          "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs.",
-          "published": "2026-11-30T12:45:40+00:00",
-          "regional": false
+          "title": "Samsung chip division employees to receive 100 pct bonus in H2",
+          "link": "https://www.koreaherald.com/article/10977445",
+          "source": "The Korea Herald",
+          "summary": "Employees of Samsung Electronics Co.'s semiconductor business will receive performance bonuses of up to 100 percent of their base salary for the second half of this year, the company said Tuesday.",
+          "published": "2026-12-22T06:26:13+00:00",
+          "regional": true
+        },
+        {
+          "title": "Next big client for Korea’s apparel giants: Dressed robots",
+          "link": "https://www.koreaherald.com/article/10977363",
+          "source": "The Korea Herald",
+          "summary": "Korea’s textile industry, which once helped power the country’s economic rise, is gearing up for a second act by dressing robots — pivoting decades of know-how in functional materials and ergonomic design into robot…",
+          "published": "2026-12-22T05:46:05+00:00",
+          "regional": true
+        },
+        {
+          "title": "Gov't to prioritize improving livelihoods in 2027 economic policy: finance minister",
+          "link": "https://www.koreaherald.com/article/10977329",
+          "source": "The Korea Herald",
+          "summary": "South Korea will pursue a livelihood-oriented economic policy in 2027 to ensure the benefits of this year's semiconductor boom gradually spread across the economy while narrowing economic disparities, the finance…",
+          "published": "2026-12-22T05:34:15+00:00",
+          "regional": true
+        },
+        {
+          "title": "Korea projects 3.9% growth, puts jobs and households first",
+          "link": "https://www.koreaherald.com/article/10977222",
+          "source": "The Korea Herald",
+          "summary": "South Korea is counting on another year of semiconductor-led growth in 2027 to deliver more jobs and stronger household finances, while building an economy less dependent on its chipmakers.",
+          "published": "2026-12-22T04:32:36+00:00",
+          "regional": true
+        },
+        {
+          "title": "Could environmental DNA — in air, in dust — help identify those who were at crime scenes?",
+          "link": "https://www.thehindu.com/sci-tech/science/could-environmental-dna-in-air-in-dust-help-identify-those-who-were-at-crime-scenes/article71840780.ece",
+          "source": "The Hindu",
+          "summary": "We shed genetic material all the time, in sloughed-off skin cells and as we breathe or cough. A group of scientists are testing whether detecting those tiny traces could become a forensic tool in carjacking, robberies…",
+          "published": "2026-12-21T11:02:14+00:00",
+          "regional": true
         },
         {
           "title": "Seoul shares end nearly 3% higher on eased AI woes",
@@ -338,59 +370,19 @@
           "regional": true
         },
         {
-          "title": "LS Cable & System to build rare-earth magnet plant in Virginia",
-          "link": "https://www.koreaherald.com/article/10976059",
-          "source": "The Korea Herald",
-          "summary": "LS Cable & System has secured a manufacturing site in Virginia for rare-earth permanent magnets and copper materials, advancing its plans to establish a supply chain independent of China.",
-          "published": "2026-12-21T05:19:20+00:00",
-          "regional": true
-        },
-        {
-          "title": "Seoul shares open sharply higher on tech gains",
-          "link": "https://www.koreaherald.com/article/10975551",
-          "source": "The Korea Herald",
-          "summary": "South Korean stocks started sharply higher Monday, driven by strong gains in semiconductor shares. Starting 1.21 percent higher, the benchmark Korea Composite Stock Price Index narrowed gains, rising 33.58 points, or…",
-          "published": "2026-12-21T00:34:07+00:00",
-          "regional": true
-        },
-        {
-          "title": "Retail investors ditch leveraged US chip ETFs for Nvidia",
-          "link": "https://www.koreaherald.com/article/10975175",
-          "source": "The Korea Herald",
-          "summary": "South Korean retail investors are shifting their investment preferences from leveraged semiconductor exchange-traded funds to individual US technology stocks, with Nvidia emerging as the most sought-after stock in…",
-          "published": "2026-12-20T08:01:37+00:00",
-          "regional": true
-        },
-        {
-          "title": "SK chief wants the state to share the risk of a $1 trillion AI bet",
-          "link": "https://www.koreaherald.com/article/10975030",
-          "source": "The Korea Herald",
-          "summary": "For SK Group Chairman Chey Tae-won, the challenge facing South Korea is how to turn today's semiconductor windfall into its next growth engine — and mobilize the capital needed.",
-          "published": "2026-12-20T02:44:20+00:00",
-          "regional": true
-        },
-        {
-          "title": "Seoul shares end nearly flat after Micron warning",
-          "link": "https://www.koreaherald.com/article/10974232",
-          "source": "The Korea Herald",
-          "summary": "South Korean stocks pared their earlier gains to close nearly flat Friday as persistent foreign selling and profit-taking in semiconductor shares weighed on investor sentiment despite an overnight tech rally on Wall…",
-          "published": "2026-12-18T07:07:44+00:00",
-          "regional": true
-        },
-        {
-          "title": "Shanghai party chief urges breakthroughs in Hua Hong visit signalling tech push continuity",
-          "link": "https://www.scmp.com/economy/policy/article/3378585/shanghai-party-chief-urges-breakthroughs-hua-hong-visit-signalling-tech-push-continuity",
-          "source": "South China Morning Post",
-          "summary": "Shanghai’s new party chief has visited semiconductor foundry Hua Hong less than two weeks after taking office, signalling continuity in the city’s commitment to its technology sector despite a leadership reshuffle.",
-          "published": "2026-12-18T07:00:15+00:00",
-          "regional": true
-        },
-        {
           "title": "NCL scientist’s chemistry could reduce India’s imports, clean manufacturing",
           "link": "https://www.thehindu.com/sci-tech/science/ncl-scientists-chemistry-offers-to-reduce-indias-imports-clean-manufacturing/article71812853.ece",
           "source": "The Hindu",
           "summary": "In an interview with The Hindu, Amol Kulkarni of the CSIR-National Chemical Laboratory discusses the science of solvent-free manufacturing, its potential to make India’s chemical industry more competitive, and what it…",
           "published": "2026-12-14T05:14:53+00:00",
+          "regional": true
+        },
+        {
+          "title": "Algorithmic detection measures of child sexual abuse material concern privacy experts",
+          "link": "https://www.mpg.de/27128369/eu-trilogue-privacy-issues-related-to-csam-detection-algorithms",
+          "source": "Max Planck Society",
+          "summary": "Final negotiations of EU‘s legislative procedure: Experts in cybersecurity and privacy warn that algorithmic detection methods and chat control pose a threat to the privacy of innocent people",
+          "published": "2026-12-07T18:00:00+00:00",
           "regional": true
         },
         {
@@ -418,14 +410,6 @@
           "regional": false
         },
         {
-          "title": "U.S. company moves to fix sickle cell disease mutations directly in patients",
-          "link": "https://www.science.org/content/article/u-s-company-moves-fix-sickle-cell-disease-mutations-directly-patients",
-          "source": "Science (AAAS)",
-          "summary": "Tessera’s proposed clinical trial would test in vivo gene-editing method that could make cures for blood disorder cheaper and easier",
-          "published": "2026-12-17T01:25:00+00:00",
-          "regional": false
-        },
-        {
           "title": "Bengaluru start-up builds vast database linking DNA and protein data, open-sources key protein catalogues",
           "link": "https://www.thehindu.com/news/cities/bangalore/bengaluru-start-up-builds-vast-database-linking-dna-and-protein-data-open-sources-key-protein-catalogues/article71799914.ece",
           "source": "The Hindu",
@@ -441,6 +425,14 @@
       "tagline": "New ways to generate clean energy, capture carbon, and bring fresh water and power to people, cities, and transport.",
       "accent": "#33C6D6",
       "items": [
+        {
+          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+          "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Science",
+          "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+          "published": "2026-12-21T23:06:49+00:00",
+          "regional": false
+        },
         {
           "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
           "link": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
@@ -498,27 +490,19 @@
           "regional": false
         },
         {
-          "title": "For 7 in 10 Koreans, EVs mean Tesla",
-          "link": "https://www.koreaherald.com/article/10975085",
+          "title": "EU trade talks leave Korean automakers in limbo",
+          "link": "https://www.koreaherald.com/article/10977300",
           "source": "The Korea Herald",
-          "summary": "Tesla has become synonymous with electric vehicles for more than 7 in 10 Korean consumers, while Hyundai Motor’s Ioniq struggles to establish an identity of its own, a recent survey showed.",
-          "published": "2026-12-20T05:00:51+00:00",
+          "summary": "Uncertainty remains for Korean automakers and parts suppliers over access to electric vehicle incentives in Europe, as they wait for the European Union to decide whether Korean-made auto parts can count toward…",
+          "published": "2026-12-22T05:25:24+00:00",
           "regional": true
         },
         {
-          "title": "Tightened power grid rules stall foreign, local AI data center builds",
-          "link": "https://www.koreaherald.com/article/10974138",
-          "source": "The Korea Herald",
-          "summary": "South Korea's AI hub ambitions are colliding with tightened electricity rules, delaying domestic and foreign data centers and steering global tech firms toward leasing local capacity. Local media reported Dec.",
-          "published": "2026-12-18T06:01:49+00:00",
-          "regional": true
-        },
-        {
-          "title": "Hyundai signs deal for W10tr Saemangeum AI data center",
-          "link": "https://www.koreaherald.com/article/10973818",
-          "source": "The Korea Herald",
-          "summary": "Hyundai Motor Group signed investment agreements Friday for a 10 trillion won ($7.47 billion) AI data center and a solar power plant in Saemangeum, North Jeolla Province, moving up the opening of a computing hub for its…",
-          "published": "2026-12-18T02:11:30+00:00",
+          "title": "Yeast And Light Offer A New Route To Hydrogen Storage",
+          "link": "https://www.asianscientist.com/2026/12/general/yeast-and-light-offer-a-new-route-to-hydrogen-storage/",
+          "source": "Asian Scientist",
+          "summary": "Japanese researchers have developed a recyclable hydrogen storage system that addresses the challenges of producing, compressing, and transporting hydrogen gas.",
+          "published": "2026-12-17T02:52:38+00:00",
           "regional": true
         },
         {
@@ -535,6 +519,22 @@
           "source": "South China Morning Post",
           "summary": "This summer, a China-led research team announced it had cleared the last major hurdle to commercialising the most promising alternative to conventional solar panels, which are inefficient converters of the sun’s energy.",
           "published": "2026-12-14T06:29:43+00:00",
+          "regional": true
+        },
+        {
+          "title": "Palawan dam delays leave Aborlan farmers struggling to recover",
+          "link": "https://www.rappler.com/philippines/luzon/palawan-dam-delays-leave-aborlan-farmers-struggling-recover/",
+          "source": "Rappler",
+          "summary": "Delays and defects in Palawan’s Ibato-Iraan dam disrupted planting, leaving some farmers lacking the capital to resume farming even after irrigation reached their fields",
+          "published": "2026-12-13T02:00:00+00:00",
+          "regional": true
+        },
+        {
+          "title": "After 14 years, Palawan’s P866-million dam is completed — with defects",
+          "link": "https://www.rappler.com/philippines/luzon/aborlan-palawan-dam-years-construction-delays/",
+          "source": "Rappler",
+          "summary": "The Ibato-Iraan Small Reservoir Irrigation Project promised agricultural abundance, but delivered stalled construction, reported structural failures, and farmers still waiting to benefit from the system",
+          "published": "2026-12-12T02:00:00+00:00",
           "regional": true
         },
         {
@@ -560,22 +560,6 @@
           "summary": "Despite the Trump administration's efforts to wind back solar and wind energy, an oil crisis and rush to cash in on tax credits have helped renewables outpace fossil fuels — for now.",
           "published": "2026-12-01T10:41:00+00:00",
           "regional": true
-        },
-        {
-          "title": "Can global leaders put their money where their mouth is on climate?",
-          "link": "https://www.dw.com/en/can-global-leaders-put-their-money-where-their-mouth-is-on-climate/a-79918744?maca=en-rss_en_environment-22607-xml-mrss",
-          "source": "Deutsche Welle",
-          "summary": "World leaders warn that geopolitical divisions are distracting from the climate crisis as negotiations focus on clean energy and financing, while Iran calls for compensation for war-related environmental damage.",
-          "published": "2026-11-11T14:21:00+00:00",
-          "regional": true
-        },
-        {
-          "title": "Germany slips in climate protection rankings as other countries make gains",
-          "link": "https://www.dw.com/en/germany-slips-in-climate-protection-rankings-as-other-countries-make-gains/a-79913635?maca=en-rss_en_environment-22607-xml-mrss",
-          "source": "Deutsche Welle",
-          "summary": "Record renewable energy growth is driving climate progress in some countries, but Germany and many major emitters are falling behind.",
-          "published": "2026-11-11T06:41:00+00:00",
-          "regional": true
         }
       ]
     },
@@ -586,51 +570,91 @@
       "accent": "#F0894E",
       "items": [
         {
+          "title": "SpaceX successfully catches booster after Starship rocket launch",
+          "link": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Science",
+          "summary": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth.",
+          "published": "2026-12-22T08:53:39+00:00",
+          "regional": false
+        },
+        {
+          "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+          "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Science",
+          "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+          "published": "2026-12-22T03:30:59+00:00",
+          "regional": false
+        },
+        {
+          "title": "SpaceX successfully catches booster after Starship rocket launch",
+          "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Science",
+          "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+          "published": "2026-12-21T22:13:31+00:00",
+          "regional": false
+        },
+        {
+          "title": "NASA Awards Contracts to Expand Moon Base Development",
+          "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+          "source": "NASA",
+          "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base…",
+          "published": "2026-12-21T22:06:50+00:00",
+          "regional": false
+        },
+        {
+          "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+          "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+          "source": "NASA",
+          "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and…",
+          "published": "2026-12-21T21:27:20+00:00",
+          "regional": false
+        },
+        {
+          "title": "NASA Looks Ahead to Moon Base Mission Control",
+          "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+          "source": "NASA",
+          "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+          "published": "2026-12-21T21:05:16+00:00",
+          "regional": false
+        },
+        {
+          "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+          "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+          "source": "NASA",
+          "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+          "published": "2026-12-21T20:28:21+00:00",
+          "regional": false
+        },
+        {
+          "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+          "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+          "source": "NASA",
+          "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida.",
+          "published": "2026-12-21T19:56:24+00:00",
+          "regional": false
+        },
+        {
           "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
           "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
           "source": "ESA",
-          "summary": "Due to unfavourable weather conditions, today's launch is rescheduled. The launch is now planned on Tuesday 22 December at 01:36 CET (21 December at 21:36 local time).",
-          "published": "2026-12-19T23:15:00+00:00",
+          "summary": "Due to unfavourable weather conditions, the launch is rescheduled to 23 December at 01:36 CET (22 December at 21:36 local time).",
+          "published": "2026-12-21T19:45:00+00:00",
           "regional": false
         },
         {
-          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-          "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+          "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+          "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
           "source": "NASA",
-          "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.",
-          "published": "2026-12-18T20:21:49+00:00",
+          "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites.",
+          "published": "2026-12-21T16:36:57+00:00",
           "regional": false
         },
         {
-          "title": "NASA Takes Quantum Communications to Skies",
-          "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-          "source": "NASA",
-          "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications.",
-          "published": "2026-12-18T19:22:10+00:00",
-          "regional": false
-        },
-        {
-          "title": "Space Station Festivities",
-          "link": "https://www.nasa.gov/image-article/space-station-festivities/",
-          "source": "NASA",
-          "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity…",
-          "published": "2026-12-18T17:10:13+00:00",
-          "regional": false
-        },
-        {
-          "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-          "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-          "source": "NASA",
-          "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan.",
-          "published": "2026-12-18T16:56:28+00:00",
-          "regional": false
-        },
-        {
-          "title": "Key outcomes of the 353rd ESA Council meeting",
-          "link": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting",
+          "title": "Hera asteroid mission versus boulders: what next?",
+          "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next",
           "source": "ESA",
-          "summary": "ESA Member States reviewed the successful outcome of the Intermediate Ministerial Meeting (IMM26) on space exploration, adopted the agency’s €7.9 billion budgets for 2027 and advanced international cooperation through a…",
-          "published": "2026-12-17T13:15:00+00:00",
+          "summary": "As the European Space Agency’s Hera mission for planetary defence drew near to its target binary asteroid system this autumn, its instruments were detecting more than just a pair of asteroids.",
+          "published": "2026-12-21T13:58:23+00:00",
           "regional": false
         },
         {
@@ -682,14 +706,6 @@
           "regional": false
         },
         {
-          "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
-          "link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Science",
-          "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
-          "published": "2026-12-14T01:09:17+00:00",
-          "regional": false
-        },
-        {
           "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
           "link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
           "source": "ScienceDaily",
@@ -738,30 +754,6 @@
           "regional": false
         },
         {
-          "title": "Nasa publishes first images of the Universe from new space telescope",
-          "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Science",
-          "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
-          "published": "2026-12-07T21:42:06+00:00",
-          "regional": false
-        },
-        {
-          "title": "BepiColombo orbiters to separate on 9–10 December",
-          "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-          "source": "ESA",
-          "summary": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two.",
-          "published": "2026-12-04T08:05:56+00:00",
-          "regional": false
-        },
-        {
-          "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
-          "source": "ScienceDaily",
-          "summary": "NASA’s Europa Clipper is preparing for a high-speed flyby of Earth that will slingshot it toward Jupiter and one of the solar system’s most promising potentially habitable moons.",
-          "published": "2026-12-02T12:40:02+00:00",
-          "regional": false
-        },
-        {
           "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
           "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
           "source": "ScienceDaily",
@@ -770,27 +762,27 @@
           "regional": false
         },
         {
-          "title": "Hera Assemble! 10 ways we made ESA's asteroid mission",
-          "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission",
-          "source": "ESA",
-          "summary": "Space missions are the last word in ‘form follows function’. Why then did the European Space Agency’s Hera spacecraft – extending human presence far beyond the limits of astronaut survivability, to a binary asteroid…",
-          "published": "2026-12-01T14:23:26+00:00",
-          "regional": false
-        },
-        {
-          "title": "BYD’s Denza Z electric supercar to launch in China this month after setting Nürburgring record",
-          "link": "https://technode.com/2026/12/21/byds-denza-z-electric-supercar-to-launch-in-china-this-month-after-setting-nurburgring-record/",
+          "title": "Xiaohongshu to launch crowdfunding platform for hardware startups and indie games in January",
+          "link": "https://technode.com/2026/12/22/xiaohongshu-to-launch-crowdfunding-platform-for-hardware-startups-and-indie-games-in-january/",
           "source": "TechNode",
-          "summary": "BYD’s premium brand Denza will launch its Z electric supercar in China by the end of December, following a record-breaking lap at Germany’s Nürburgring Nordschleife.",
-          "published": "2026-12-21T07:51:33+00:00",
+          "summary": "Chinese lifestyle platform Xiaohongshu, also known as RedNote, plans to launch a crowdfunding service in January 2027, initially targeting consumer technology hardware, independent games, entertainment merchandise, and…",
+          "published": "2026-12-22T06:49:57+00:00",
           "regional": true
         },
         {
-          "title": "Lava launches Shark 3 5G smartphone with Unisoc processor",
-          "link": "https://www.thehindu.com/sci-tech/technology/gadgets/lava-launches-shark-3-5g-smartphone-with-unisoc-processor/article71840400.ece",
+          "title": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad",
+          "link": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
           "source": "The Hindu",
-          "summary": "The smartphone features Lava’s new Neo UI, and runs on on Android 16, will get 1 OS upgrade and 2 years of security updates",
-          "published": "2026-12-21T07:48:23+00:00",
+          "summary": "SpaceX scrapped Sunday’s (December 20, 2026) launch attempt when fuel started leaking from ground equipment",
+          "published": "2026-12-21T21:36:41+00:00",
+          "regional": true
+        },
+        {
+          "title": "Gaganyaan mission: ISRO completes important milestone ensuring safety of Crew Module after its splashdown in sea waters",
+          "link": "https://www.thehindu.com/news/cities/bangalore/gaganyaan-mission-isro-completes-important-milestone-ensuring-safety-of-crew-module-after-its-splashdown-in-seawaters/article71840065.ece",
+          "source": "The Hindu",
+          "summary": "The ISRO has developed the Crew Module Uprighting System to ensure the upright position of the Crew Module after its splashdown in sea waters, which is one of the important crew safety requirements for the Gaganyaan…",
+          "published": "2026-12-21T13:26:58+00:00",
           "regional": true
         },
         {
@@ -848,14 +840,6 @@
           "summary": "The space agency released the Roman Space Telescope’s first pictures on Monday, December 7. Launched in August, the $4.3 billion observatory is still being fine-tuned before science operations officially begin next…",
           "published": "2026-12-07T22:17:40+00:00",
           "regional": true
-        },
-        {
-          "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
-          "link": "https://www.thehindu.com/sci-tech/science/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
-          "source": "The Hindu",
-          "summary": "The operationalisation of the NVS-03 will restore functioning of the NavIC constellation, which has been weakened due to repeated failures of atomic clocks and ISRO’s inability to place NVS-02 in its intended orbit",
-          "published": "2026-12-04T19:20:10+00:00",
-          "regional": true
         }
       ]
     },
@@ -865,6 +849,22 @@
       "tagline": "New telescopes, satellites, and discoveries across the cosmos.",
       "accent": "#B98CE0",
       "items": [
+        {
+          "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+          "source": "ScienceDaily",
+          "summary": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars.",
+          "published": "2026-12-21T11:10:21+00:00",
+          "regional": false
+        },
+        {
+          "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
+          "source": "ScienceDaily",
+          "summary": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe.",
+          "published": "2026-12-19T14:39:40+00:00",
+          "regional": false
+        },
         {
           "title": "Ancient star with unique chemistry gives clues about first stars in the Universe",
           "link": "https://www.eso.org/public/news/eso2616/",
@@ -1018,14 +1018,6 @@
           "regional": false
         },
         {
-          "title": "Nasa publishes first images of the Universe from new space telescope",
-          "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Science",
-          "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
-          "published": "2026-12-07T21:42:06+00:00",
-          "regional": false
-        },
-        {
           "title": "Astronomers are running out of time to study a bizarre giant planet",
           "link": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
           "source": "ScienceDaily",
@@ -1050,12 +1042,12 @@
           "regional": false
         },
         {
-          "title": "A star exploded nearly 850 years ago but somehow survived",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
-          "source": "ScienceDaily",
-          "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181.",
-          "published": "2026-12-01T13:26:31+00:00",
-          "regional": false
+          "title": "Kyoto University, Columbia University, and collaborators reveal the full course of a stellar merger in the Andromeda Galaxy",
+          "link": "https://sj.jst.go.jp/news/202612/n1222-01k.html",
+          "source": "Science Japan",
+          "summary": "An international research group including Professor Keiichi Maeda of the Graduate School of Science at Kyoto University and researchers at Columbia University in the United States has observed a stellar merger in a…",
+          "published": "2026-12-22T05:50:13+00:00",
+          "regional": true
         },
         {
           "title": "Earth’s ocean glint could help us find habitable exoplanets",
@@ -1063,6 +1055,38 @@
           "source": "The Hindu",
           "summary": "At the heart of the finding is a simple principle: water reflects light more strongly from its surface when the light strikes it at shallow angles",
           "published": "2026-12-18T02:14:25+00:00",
+          "regional": true
+        },
+        {
+          "title": "A new window to the first stars in the universe",
+          "link": "https://www.mpg.de/27143890/origin-of-the-first-stars",
+          "source": "Max Planck Society",
+          "summary": "Surprising discovery of a galaxy with a primordial chemical composition provides insights into the formation of the first stars",
+          "published": "2026-12-17T16:00:00+00:00",
+          "regional": true
+        },
+        {
+          "title": "Three ERC Consolidator Grants for Max Planck researchers",
+          "link": "https://www.mpg.de/27145997/three-erc-consolidator-grants-for-max-planck-researchers",
+          "source": "Max Planck Society",
+          "summary": "Behavioural biologist Liang Li, biophysicist Pierre Haas and astronomer Silvia Spezzano have received European Research Council (ERC) Consolidator Grants in 2026",
+          "published": "2026-12-10T23:00:00+00:00",
+          "regional": true
+        },
+        {
+          "title": "First images from the Nancy Grace Roman Space Telescope",
+          "link": "https://www.mpg.de/27130570/first-images-from-the-nancy-grace-roman-space-telescope",
+          "source": "Max Planck Society",
+          "summary": "NASA has unveiled the first seven images from its Nancy Grace Roman Space Telescope. The observatory also carries technology developed by Max Planck researchers",
+          "published": "2026-12-08T23:00:00+00:00",
+          "regional": true
+        },
+        {
+          "title": "The woman behind the telescope: Nancy Grace Roman",
+          "link": "https://www.mpg.de/27121397/nancy-grace-roman-the-woman-behind-the-telescope",
+          "source": "Max Planck Society",
+          "summary": "She had to fight hard to earn her place in astronomy. Today, a modern space telescope bears her name",
+          "published": "2026-12-07T23:00:00+00:00",
           "regional": true
         },
         {
