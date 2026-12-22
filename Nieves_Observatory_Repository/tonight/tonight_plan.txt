@@ -1,18 +1,10 @@
 ; ACP observing plan -- Nieves Observatory
-; Generated 2026-12-21 11:07 PST
-; Observing window starts 2026-12-21 18:18 PST  (LST 00:29:42)
+; Generated 2026-12-22 11:07 PST
+; Observing window starts 2026-12-22 18:18 PST  (LST 00:33:39)
 ; Targets sorted by RA from the western horizon eastward.
 
 #AUTOFOCUS
 #TRACKON
-
-; Open Cluster  mag 4.6  size 19.50'
-#posang 0
-#count 1,1,1,1
-#interval 600,600,600,600
-#binning 1,1,1,1
-#filter r',g',i',z'
-M 39
 
 ; Cluster + Nebula  mag 7.2  size 10.00'  Cocoon Nebula
 #posang 0
@@ -87,14 +79,6 @@ NGC 0869
 #binning 1,1,1,1
 #filter r',g',i',z'
 NGC 0884
-
-; Open Cluster  mag 5.2  size 22.50'
-#posang 0
-#count 1,1,1,1
-#interval 600,600,600,600
-#binning 1,1,1,1
-#filter r',g',i',z'
-M 34
 
 ; Planet: Uranus
 #posang 0
@@ -258,6 +242,14 @@ Jupiter
 #filter r',g',i',z'
 NGC 3115
 
+; Planetary Nebula  mag 7.7  size 0.42'  Jupiter's Ghost Nebula
+#posang 0
+#count 1,1,1,1
+#interval 600,600,600,600
+#binning 1,3,3,3
+#filter r',Ha,OIII,SII
+NGC 3242
+
 ; Galaxy  mag 10.5  size 12.91'  Coddington's Nebula
 #posang 0
 #count 1,1,1,1
@@ -403,6 +395,14 @@ M 63
 #filter r',g',i',z'
 M 51
 
+; Globular Cluster  mag 5.8  size 16.50'  Hercules Globular Cluster
+#posang 0
+#count 1,1,1,1
+#interval 600,600,600,600
+#binning 1,1,1,1
+#filter r',g',i',z'
+M 13
+
 ; Open Cluster  mag 7.3  size 6.90'  Foxhead Cluster
 #posang 0
 #count 1,1,1,1
@@ -410,14 +410,6 @@ M 51
 #binning 1,1,1,1
 #filter r',g',i',z'
 NGC 6819
-
-; Planetary Nebula  mag 7.4  size 6.70'  Dumbbell Nebula
-#posang 0
-#count 1,1,1,1
-#interval 600,600,600,600
-#binning 1,3,3,3
-#filter r',Ha,OIII,SII
-M 27
 
 ; HII Region  mag 7.4  size 20.00'  Crescent Nebula
 #posang 0
@@ -474,6 +466,14 @@ NGC 7000
 #binning 1,3,3,3
 #filter r',Ha,OIII,SII
 NGC 7023
+
+; Open Cluster  mag 4.6  size 19.50'
+#posang 0
+#count 1,1,1,1
+#interval 600,600,600,600
+#binning 1,1,1,1
+#filter r',g',i',z'
+M 39
 
 ; Asteroid Vesta (ACP resolves position; WAITINLIMITS guards)
 #posang 0
