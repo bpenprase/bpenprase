@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22T09:04:03.033668+00:00",
-  "generated_human": "22 December 2026, 09:04 UTC",
-  "total_items": 132,
+  "generated": "2026-12-23T09:03:54.685427+00:00",
+  "generated_human": "23 December 2026, 09:03 UTC",
+  "total_items": 134,
   "channels": [
     {
       "key": "ai",
@@ -9,6 +9,22 @@
       "tagline": "AI put to work in science and engineering — new materials, proteins, medicines, and discoveries.",
       "accent": "#5AA9E6",
       "items": [
+        {
+          "title": "AI in science: 5 existential questions, answered",
+          "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+          "source": "MIT Technology Review",
+          "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
+          "published": "2026-12-22T10:00:00+00:00",
+          "regional": false
+        },
+        {
+          "title": "At world’s biggest AI conference, all eyes were on automated research",
+          "link": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
+          "source": "Science (AAAS)",
+          "summary": "As “recursive self-improvement” in AI gains ground, researchers wonder whether other fields can follow",
+          "published": "2026-12-22T02:10:00+00:00",
+          "regional": false
+        },
         {
           "title": "AI could spot early signs of Alzheimer’s in under a minute",
           "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
@@ -42,14 +58,6 @@
           "regional": false
         },
         {
-          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-          "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-          "source": "MIT Technology Review",
-          "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following…",
-          "published": "2026-12-09T14:54:05+00:00",
-          "regional": false
-        },
-        {
           "title": "New Data Center Demos an Energy-Saving Mode",
           "link": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
           "source": "IEEE Spectrum",
@@ -74,12 +82,12 @@
           "regional": false
         },
         {
-          "title": "A tiny electronic device that learns like the brain could transform AI",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
-          "source": "ScienceDaily",
-          "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity.",
-          "published": "2026-12-01T12:25:47+00:00",
-          "regional": false
+          "title": "BOK sees potential financial stability risks from cyberthreats, AI slowdown, private-sector debt",
+          "link": "https://www.koreaherald.com/article/10978383",
+          "source": "The Korea Herald",
+          "summary": "The Bank of Korea (BOK) said Wednesday that widening cyberthreats, a contraction in artificial intelligence (AI)-related investment, global monetary tightening and weak financial soundness in the private sector could…",
+          "published": "2026-12-23T02:32:00+00:00",
+          "regional": true
         },
         {
           "title": "DeepSeek’s new open-weight AI model beats rivals, is able to hack systems for 23 US cents",
@@ -95,14 +103,6 @@
           "source": "The Hindu",
           "summary": "Fields Medallist Akshay Venkatesh joins an in-depth conversation on what artificial intelligence means for the practice of mathematics, exploring how natural-language AI is changing proofs, what mathematicians should…",
           "published": "2026-12-22T03:49:29+00:00",
-          "regional": true
-        },
-        {
-          "title": "Woori to factor AI use into executive performance reviews",
-          "link": "https://www.koreaherald.com/article/10976375",
-          "source": "The Korea Herald",
-          "summary": "Woori Bank plans to include artificial intelligence use in executive performance reviews in 2027, as part of a broader push to deploy AI agents across lending and other core operations.",
-          "published": "2026-12-21T08:43:27+00:00",
           "regional": true
         },
         {
@@ -306,12 +306,44 @@
           "regional": false
         },
         {
-          "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
-          "source": "ScienceDaily",
-          "summary": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength.",
-          "published": "2026-12-01T12:42:15+00:00",
-          "regional": false
+          "title": "Seoul shares end higher on institutional buying",
+          "link": "https://www.koreaherald.com/article/10978747",
+          "source": "The Korea Herald",
+          "summary": "Seoul shares ended higher Wednesday amid concerns over tighter US restrictions on semiconductor exports. The South Korean won rose against the US dollar.",
+          "published": "2026-12-23T07:08:35+00:00",
+          "regional": true
+        },
+        {
+          "title": "Gov't starts external management of W39t in Future Fund",
+          "link": "https://www.koreaherald.com/article/10978536",
+          "source": "The Korea Herald",
+          "summary": "The government has begun external management of 39 trillion won ($29.2 billion) in excess tax revenue allocated to the Future Fund as part of its broader plan to channel windfall revenue from the semiconductor upcycle…",
+          "published": "2026-12-23T05:06:36+00:00",
+          "regional": true
+        },
+        {
+          "title": "Anti-inflammatory molecule and exercise alleviate high-fat-diet-induced depressive-like behavior in mice, Nagoya City University finds",
+          "link": "https://sj.jst.go.jp/news/202612/n1223-02k.html",
+          "source": "Science Japan",
+          "summary": ">A research group including Assistant Professor Koki Matsubara of the Department of Rehabilitation at Nagoya City University Rehabilitation Hospital has confirmed in mice that combining an anti-inflammatory molecule…",
+          "published": "2026-12-23T04:01:55+00:00",
+          "regional": true
+        },
+        {
+          "title": "Nagoya University reveals why male mosquitoes are attracted to female wingbeats",
+          "link": "https://sj.jst.go.jp/news/202612/n1223-03k.html",
+          "source": "Science Japan",
+          "summary": "A research group including Postdoctoral Researcher YuMin Loh, Assistant Professor Matthew Su, and Professor Azusa Kamikouchi of the Graduate School of Science / Institute of Transformative Bio-Molecules (WPI-ITbM) at…",
+          "published": "2026-12-23T04:01:39+00:00",
+          "regional": true
+        },
+        {
+          "title": "Seoul shares open higher despite Wall Street losses",
+          "link": "https://www.koreaherald.com/article/10978020",
+          "source": "The Korea Herald",
+          "summary": "South Korean shares opened higher on Wednesday, bucking overnight losses on Wall Street, amid concerns over tighter US restrictions on semiconductor exports.",
+          "published": "2026-12-23T00:29:42+00:00",
+          "regional": true
         },
         {
           "title": "Samsung chip division employees to receive 100 pct bonus in H2",
@@ -327,46 +359,6 @@
           "source": "The Korea Herald",
           "summary": "Korea’s textile industry, which once helped power the country’s economic rise, is gearing up for a second act by dressing robots — pivoting decades of know-how in functional materials and ergonomic design into robot…",
           "published": "2026-12-22T05:46:05+00:00",
-          "regional": true
-        },
-        {
-          "title": "Gov't to prioritize improving livelihoods in 2027 economic policy: finance minister",
-          "link": "https://www.koreaherald.com/article/10977329",
-          "source": "The Korea Herald",
-          "summary": "South Korea will pursue a livelihood-oriented economic policy in 2027 to ensure the benefits of this year's semiconductor boom gradually spread across the economy while narrowing economic disparities, the finance…",
-          "published": "2026-12-22T05:34:15+00:00",
-          "regional": true
-        },
-        {
-          "title": "Korea projects 3.9% growth, puts jobs and households first",
-          "link": "https://www.koreaherald.com/article/10977222",
-          "source": "The Korea Herald",
-          "summary": "South Korea is counting on another year of semiconductor-led growth in 2027 to deliver more jobs and stronger household finances, while building an economy less dependent on its chipmakers.",
-          "published": "2026-12-22T04:32:36+00:00",
-          "regional": true
-        },
-        {
-          "title": "Could environmental DNA — in air, in dust — help identify those who were at crime scenes?",
-          "link": "https://www.thehindu.com/sci-tech/science/could-environmental-dna-in-air-in-dust-help-identify-those-who-were-at-crime-scenes/article71840780.ece",
-          "source": "The Hindu",
-          "summary": "We shed genetic material all the time, in sloughed-off skin cells and as we breathe or cough. A group of scientists are testing whether detecting those tiny traces could become a forensic tool in carjacking, robberies…",
-          "published": "2026-12-21T11:02:14+00:00",
-          "regional": true
-        },
-        {
-          "title": "Seoul shares end nearly 3% higher on eased AI woes",
-          "link": "https://www.koreaherald.com/article/10976238",
-          "source": "The Korea Herald",
-          "summary": "South Korean stocks rose nearly 3 percent Monday, driven by a rally in tech shares as the country's strong semiconductor exports boosted investor sentiment.",
-          "published": "2026-12-21T06:56:42+00:00",
-          "regional": true
-        },
-        {
-          "title": "Samsung, SK hynix eye 60% jump in chip spending amid memory crunch",
-          "link": "https://www.koreaherald.com/article/10976134",
-          "source": "The Korea Herald",
-          "summary": "Samsung Electronics and SK hynix are set to increase semiconductor investment by roughly 60 percent this year, as the global race to secure production capacity for AI chips gathers pace.",
-          "published": "2026-12-21T06:00:36+00:00",
           "regional": true
         },
         {
@@ -426,11 +418,19 @@
       "accent": "#33C6D6",
       "items": [
         {
+          "title": "NASA faces a nuclear power crunch in 2028",
+          "link": "https://www.scientificamerican.com/article/nasa-faces-a-nuclear-power-crunch-in-2028/",
+          "source": "Scientific American",
+          "summary": "Fueled by fresh supplies of plutonium, NASA is planning multiple ambitious missions that could spark a new, nuclear-powered space age",
+          "published": "2026-12-22T13:00:00+00:00",
+          "regional": false
+        },
+        {
           "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
           "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
           "source": "BBC Science",
           "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-          "published": "2026-12-21T23:06:49+00:00",
+          "published": "2026-12-22T12:25:25+00:00",
           "regional": false
         },
         {
@@ -488,6 +488,14 @@
           "summary": "Global fossil fuel emissions are projected to fall in 2026 as renewable energy and electric vehicles gain ground, but rising emissions from deforestation threaten to push total CO2 emissions to a new record.",
           "published": "2026-11-10T06:05:25+00:00",
           "regional": false
+        },
+        {
+          "title": "Sangmidang Holdings extends winter support for sanitation workers",
+          "link": "https://www.koreaherald.com/article/10978611",
+          "source": "The Korea Herald",
+          "summary": "Sangmidang Holdings has donated 31,800 Samlip steamed buns to sanitation workers across Seoul as part of its year-end community outreach.",
+          "published": "2026-12-23T05:48:36+00:00",
+          "regional": true
         },
         {
           "title": "EU trade talks leave Korean automakers in limbo",
@@ -570,19 +578,83 @@
       "accent": "#F0894E",
       "items": [
         {
-          "title": "SpaceX successfully catches booster after Starship rocket launch",
-          "link": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o?at_medium=RSS&at_campaign=rss",
+          "title": "SpaceX completes first full recovery of Starship rocket",
+          "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Science",
-          "summary": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth.",
-          "published": "2026-12-22T08:53:39+00:00",
+          "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+          "published": "2026-12-23T01:19:18+00:00",
           "regional": false
         },
         {
-          "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-          "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+          "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+          "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+          "source": "NASA",
+          "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida.",
+          "published": "2026-12-22T22:28:49+00:00",
+          "regional": false
+        },
+        {
+          "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+          "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+          "source": "NASA",
+          "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning.",
+          "published": "2026-12-22T20:29:55+00:00",
+          "regional": false
+        },
+        {
+          "title": "SpaceX makes historic double catch of Starship rocket",
+          "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Science",
-          "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-          "published": "2026-12-22T03:30:59+00:00",
+          "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+          "published": "2026-12-22T20:13:34+00:00",
+          "regional": false
+        },
+        {
+          "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+          "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+          "source": "ESA",
+          "summary": "Following a technical event affecting the launcher’s ground support means, the launch has been postponed to early January 2027. The new launch date will be announced soon.",
+          "published": "2026-12-22T20:00:00+00:00",
+          "regional": false
+        },
+        {
+          "title": "SpaceX catches the entire Starship on Flight 16, sparking a new era for spaceflight",
+          "link": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/",
+          "source": "Scientific American",
+          "summary": "Both halves of the largest rocket ever built returned to their launch site on Tuesday. The harder test will be flying them again",
+          "published": "2026-12-22T19:46:00+00:00",
+          "regional": false
+        },
+        {
+          "title": "NASA’s International Space Station reports serious malfunction in a critical component",
+          "link": "https://www.scientificamerican.com/article/nasas-international-space-station-reports-serious-malfunction-in-a-critical-component/",
+          "source": "Scientific American",
+          "summary": "A cooling system that enables the space station’s equipment to operate apparently shut down unexpectedly— efforts to restart it have so far failed",
+          "published": "2026-12-22T14:30:00+00:00",
+          "regional": false
+        },
+        {
+          "title": "NASA faces a nuclear power crunch in 2028",
+          "link": "https://www.scientificamerican.com/article/nasa-faces-a-nuclear-power-crunch-in-2028/",
+          "source": "Scientific American",
+          "summary": "Fueled by fresh supplies of plutonium, NASA is planning multiple ambitious missions that could spark a new, nuclear-powered space age",
+          "published": "2026-12-22T13:00:00+00:00",
+          "regional": false
+        },
+        {
+          "title": "Extended Hera mission will go to unknown asteroid",
+          "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid",
+          "source": "ESA",
+          "summary": "The European Space Agency’s Hera mission for planetary defence will go on to visit a third asteroid once its current exploration of the Didymos and Dimorphos binary system comes to an end next year.",
+          "published": "2026-12-22T09:59:14+00:00",
+          "regional": false
+        },
+        {
+          "title": "Artemis solar wing controller tested in Europe",
+          "link": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
+          "source": "ESA",
+          "summary": "The technology responsible for moving the European Service Module’s solar arrays that power NASA’s Orion spacecraft was recently tested at ESTEC, ESA’s technical centre in the Netherlands.",
+          "published": "2026-12-22T08:58:32+00:00",
           "regional": false
         },
         {
@@ -618,38 +690,6 @@
           "regional": false
         },
         {
-          "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-          "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-          "source": "NASA",
-          "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-          "published": "2026-12-21T20:28:21+00:00",
-          "regional": false
-        },
-        {
-          "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-          "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-          "source": "NASA",
-          "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida.",
-          "published": "2026-12-21T19:56:24+00:00",
-          "regional": false
-        },
-        {
-          "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-          "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-          "source": "ESA",
-          "summary": "Due to unfavourable weather conditions, the launch is rescheduled to 23 December at 01:36 CET (22 December at 21:36 local time).",
-          "published": "2026-12-21T19:45:00+00:00",
-          "regional": false
-        },
-        {
-          "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-          "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-          "source": "NASA",
-          "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites.",
-          "published": "2026-12-21T16:36:57+00:00",
-          "regional": false
-        },
-        {
           "title": "Hera asteroid mission versus boulders: what next?",
           "link": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next",
           "source": "ESA",
@@ -682,14 +722,6 @@
           "regional": false
         },
         {
-          "title": "Europe votes to develop independent astronaut programme",
-          "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Science",
-          "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-          "published": "2026-12-15T16:49:01+00:00",
-          "regional": false
-        },
-        {
           "title": "ESA Member States make historic decision for Europe’s future in space exploration",
           "link": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
           "source": "ESA",
@@ -698,27 +730,11 @@
           "regional": false
         },
         {
-          "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
-          "source": "ScienceDaily",
-          "summary": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama.",
-          "published": "2026-12-15T11:21:03+00:00",
-          "regional": false
-        },
-        {
           "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
           "link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
           "source": "ScienceDaily",
           "summary": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole.",
           "published": "2026-12-12T13:10:49+00:00",
-          "regional": false
-        },
-        {
-          "title": "After eight years in space, two spacecraft make history at Mercury",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
-          "source": "ScienceDaily",
-          "summary": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury.",
-          "published": "2026-12-11T05:11:18+00:00",
           "regional": false
         },
         {
@@ -754,19 +770,11 @@
           "regional": false
         },
         {
-          "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
-          "source": "ScienceDaily",
-          "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste.",
-          "published": "2026-12-02T03:25:23+00:00",
-          "regional": false
-        },
-        {
-          "title": "Xiaohongshu to launch crowdfunding platform for hardware startups and indie games in January",
-          "link": "https://technode.com/2026/12/22/xiaohongshu-to-launch-crowdfunding-platform-for-hardware-startups-and-indie-games-in-january/",
-          "source": "TechNode",
-          "summary": "Chinese lifestyle platform Xiaohongshu, also known as RedNote, plans to launch a crowdfunding service in January 2027, initially targeting consumer technology hardware, independent games, entertainment merchandise, and…",
-          "published": "2026-12-22T06:49:57+00:00",
+          "title": "This is Korea, shot from space with 12-gram camera",
+          "link": "https://www.koreaherald.com/article/10978559",
+          "source": "The Korea Herald",
+          "summary": "An LG Innotek camera module installed on a miniature satellite photographed Earth, marking the first time the South Korean electronic components-maker has proven its camera technology in space, the company said…",
+          "published": "2026-12-23T05:25:14+00:00",
           "regional": true
         },
         {
@@ -850,6 +858,14 @@
       "accent": "#B98CE0",
       "items": [
         {
+          "title": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
+          "source": "ScienceDaily",
+          "summary": "Astronomers analyzing nearly 100,000 quasars have uncovered compelling evidence that supermassive black holes can be violently kicked out of the centers of their galaxies following powerful cosmic collisions.",
+          "published": "2026-12-22T13:00:35+00:00",
+          "regional": false
+        },
+        {
           "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
           "link": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
           "source": "ScienceDaily",
@@ -887,14 +903,6 @@
           "source": "ScienceDaily",
           "summary": "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper.",
           "published": "2026-12-17T02:57:16+00:00",
-          "regional": false
-        },
-        {
-          "title": "Galaxy discovery casts light on how stars form",
-          "link": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Science",
-          "summary": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
-          "published": "2026-12-16T16:10:04+00:00",
           "regional": false
         },
         {
@@ -1047,6 +1055,14 @@
           "source": "Science Japan",
           "summary": "An international research group including Professor Keiichi Maeda of the Graduate School of Science at Kyoto University and researchers at Columbia University in the United States has observed a stellar merger in a…",
           "published": "2026-12-22T05:50:13+00:00",
+          "regional": true
+        },
+        {
+          "title": "Christmas eve ‘supermoon’ 2026: Best IST times to watch",
+          "link": "https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece",
+          "source": "The Hindu",
+          "summary": "A ‘supermoon’ occurs when a full moon coincides with the satellite’s closest point to Earth in its 27-day orbit around the planet",
+          "published": "2026-12-21T10:22:25+00:00",
           "regional": true
         },
         {
