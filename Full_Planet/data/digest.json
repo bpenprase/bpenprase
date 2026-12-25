@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T09:03:48.007187+00:00",
-  "generated_human": "24 December 2026, 09:03 UTC",
+  "generated": "2026-12-25T09:03:42.527549+00:00",
+  "generated_human": "25 December 2026, 09:03 UTC",
   "total_items": 134,
   "channels": [
     {
@@ -9,6 +9,14 @@
       "tagline": "AI put to work in science and engineering — new materials, proteins, medicines, and discoveries.",
       "accent": "#5AA9E6",
       "items": [
+        {
+          "title": "AI medical advice can turn dangerous when patients push back",
+          "link": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
+          "source": "Science (AAAS)",
+          "summary": "One model offered a suicidal “patient” a crisis line and gun choices—in the same message",
+          "published": "2026-12-24T02:00:00+00:00",
+          "regional": false
+        },
         {
           "title": "The Year Mathematics Changed Forever",
           "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
@@ -90,6 +98,14 @@
           "regional": false
         },
         {
+          "title": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
+          "link": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+          "source": "South China Morning Post",
+          "summary": "Tencent Holdings has “restructured” its Hunyuan artificial intelligence team to better compete in the intensifying global and domestic AI race, though it has not conducted mass lay-offs, a person familiar with the…",
+          "published": "2026-12-25T03:00:13+00:00",
+          "regional": true
+        },
+        {
           "title": "More than half of China’s population now uses generative AI",
           "link": "https://technode.com/2026/12/24/more-than-half-of-chinas-population-now-uses-generative-ai/",
           "source": "TechNode",
@@ -160,14 +176,6 @@
           "summary": "DeepSeek’s newest open-weight AI model was trained using advanced chips from both Huawei Technologies and Nvidia, the Chinese artificial intelligence champion revealed on Monday.",
           "published": "2026-12-14T15:20:44+00:00",
           "regional": true
-        },
-        {
-          "title": "Good chance ‘major banks will get taken down’, says ‘godfather of AI’ Geoffrey Hinton",
-          "link": "https://www.scmp.com/tech/big-tech/article/3377923/good-chance-major-banks-will-get-taken-down-says-godfather-ai-geoffrey-hinton",
-          "source": "South China Morning Post",
-          "summary": "Advanced artificial intelligence could devise cyberattacks capable of bringing down major banks, Nobel laureate Geoffrey Hinton has warned, after concerns about AI’s ability to uncover weaknesses in widely used…",
-          "published": "2026-12-14T03:00:14+00:00",
-          "regional": true
         }
       ]
     },
@@ -231,14 +239,6 @@
           "source": "ScienceDaily",
           "summary": "Researchers have devised a promising way to turn graphene into a more effective light-harvesting material using magnetic fields and electrical voltages.",
           "published": "2026-12-17T04:21:43+00:00",
-          "regional": false
-        },
-        {
-          "title": "The weird and wild history of chemistry",
-          "link": "https://www.scientificamerican.com/podcast/episode/the-weird-and-wild-history-of-chemistry/",
-          "source": "Scientific American",
-          "summary": "SciAm Book Club’s December pick is The Age of Alchem y , by Kit Chapman",
-          "published": "2026-12-16T11:00:00+00:00",
           "regional": false
         },
         {
@@ -306,12 +306,12 @@
           "regional": false
         },
         {
-          "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
-          "source": "ScienceDaily",
-          "summary": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen.",
-          "published": "2026-12-03T10:12:00+00:00",
-          "regional": false
+          "title": "Why Korea is preparing to pull plug on leveraged chip ETFs",
+          "link": "https://www.koreaherald.com/article/10979832",
+          "source": "The Korea Herald",
+          "summary": "Six months ago, single-stock leveraged exchange-traded funds arrived on the Korean market amid a rush of investor enthusiasm, offering an amplified way to bet on the rally in semiconductor stocks.",
+          "published": "2026-12-25T07:00:00+00:00",
+          "regional": true
         },
         {
           "title": "SK hynix to invest $10 bln in AI, semiconductor fund",
@@ -362,14 +362,6 @@
           "regional": true
         },
         {
-          "title": "Could environmental DNA — in air, in dust — help identify those who were at crime scenes?",
-          "link": "https://www.thehindu.com/sci-tech/science/could-environmental-dna-in-air-in-dust-help-identify-those-who-were-at-crime-scenes/article71840780.ece",
-          "source": "The Hindu",
-          "summary": "We shed genetic material all the time, in sloughed-off skin cells and as we breathe or cough. A group of scientists are testing whether detecting those tiny traces could become a forensic tool in carjacking, robberies…",
-          "published": "2026-12-21T11:02:14+00:00",
-          "regional": true
-        },
-        {
           "title": "NCL scientist’s chemistry could reduce India’s imports, clean manufacturing",
           "link": "https://www.thehindu.com/sci-tech/science/ncl-scientists-chemistry-offers-to-reduce-indias-imports-clean-manufacturing/article71812853.ece",
           "source": "The Hindu",
@@ -401,6 +393,14 @@
       "tagline": "Engineered organisms and programmed DNA — cells built for computing, data storage, and chemical synthesis.",
       "accent": "#5FBF9B",
       "items": [
+        {
+          "title": "In 2026 scientists came the closest yet to creating artificial lifes",
+          "link": "https://www.scientificamerican.com/article/in-2026-scientists-came-the-closest-yet-to-creating-artificial-life/",
+          "source": "Scientific American",
+          "summary": "A new synthetic cell marked a breakthrough in the quest to build life from scratch",
+          "published": "2026-12-24T11:00:00+00:00",
+          "regional": false
+        },
         {
           "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
           "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
@@ -586,6 +586,30 @@
       "accent": "#F0894E",
       "items": [
         {
+          "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+          "link": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Science",
+          "summary": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
+          "published": "2026-12-24T21:34:42+00:00",
+          "regional": false
+        },
+        {
+          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+          "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Science",
+          "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+          "published": "2026-12-24T20:54:43+00:00",
+          "regional": false
+        },
+        {
+          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Science",
+          "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+          "published": "2026-12-24T12:52:12+00:00",
+          "regional": false
+        },
+        {
           "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
           "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
           "source": "NASA",
@@ -626,35 +650,11 @@
           "regional": false
         },
         {
-          "title": "SpaceX completes first full recovery of Starship rocket",
-          "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Science",
-          "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-          "published": "2026-12-23T01:19:18+00:00",
-          "regional": false
-        },
-        {
           "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
           "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
           "source": "NASA",
           "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida.",
           "published": "2026-12-22T22:28:49+00:00",
-          "regional": false
-        },
-        {
-          "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-          "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-          "source": "NASA",
-          "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning.",
-          "published": "2026-12-22T20:29:55+00:00",
-          "regional": false
-        },
-        {
-          "title": "SpaceX makes historic double catch of Starship rocket",
-          "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Science",
-          "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-          "published": "2026-12-22T20:13:34+00:00",
           "regional": false
         },
         {
@@ -1026,6 +1026,14 @@
           "regional": false
         },
         {
+          "title": "Astronomers discover the first known “disappearing planet”",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+          "source": "ScienceDaily",
+          "summary": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor.",
+          "published": "2026-12-10T12:52:44+00:00",
+          "regional": false
+        },
+        {
           "title": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
           "link": "https://www.eso.org/public/news/eso2615/",
           "source": "ESO",
@@ -1047,14 +1055,6 @@
           "source": "ScienceDaily",
           "summary": "Astronomers have discovered an extreme planet that circles a scorching-hot star every two days in a bizarre orbit that hints at a violent cosmic past.",
           "published": "2026-12-06T21:13:51+00:00",
-          "regional": false
-        },
-        {
-          "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
-          "source": "ScienceDaily",
-          "summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist.",
-          "published": "2026-12-03T09:34:08+00:00",
           "regional": false
         },
         {
