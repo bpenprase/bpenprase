@@ -1,6 +1,6 @@
 ; ACP observing plan -- Nieves Observatory
-; Generated 2026-12-25 11:07 PST
-; Observing window starts 2026-12-25 18:20 PST  (LST 00:47:29)
+; Generated 2026-12-26 11:06 PST
+; Observing window starts 2026-12-26 18:20 PST  (LST 00:51:25)
 ; Targets sorted by RA from the western horizon eastward.
 
 #AUTOFOCUS
@@ -79,6 +79,14 @@ NGC 0869
 #binning 1,1,1,1
 #filter r',g',i',z'
 NGC 0884
+
+; Open Cluster  mag 5.2  size 22.50'
+#posang 0
+#count 1,1,1,1
+#interval 600,600,600,600
+#binning 1,1,1,1
+#filter r',g',i',z'
+M 34
 
 ; Planet: Uranus
 #posang 0
@@ -402,14 +410,6 @@ M 51
 #binning 1,1,1,1
 #filter r',g',i',z'
 M 13
-
-; Open Cluster  mag 7.3  size 6.90'  Foxhead Cluster
-#posang 0
-#count 1,1,1,1
-#interval 600,600,600,600
-#binning 1,1,1,1
-#filter r',g',i',z'
-NGC 6819
 
 ; HII Region  mag 7.4  size 20.00'  Crescent Nebula
 #posang 0
