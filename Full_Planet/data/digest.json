@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-28T09:05:01.050272+00:00",
-  "generated_human": "28 December 2026, 09:05 UTC",
-  "total_items": 132,
+  "generated": "2026-12-29T09:04:09.149285+00:00",
+  "generated_human": "29 December 2026, 09:04 UTC",
+  "total_items": 129,
   "channels": [
     {
       "key": "ai",
@@ -9,6 +9,14 @@
       "tagline": "AI put to work in science and engineering — new materials, proteins, medicines, and discoveries.",
       "accent": "#5AA9E6",
       "items": [
+        {
+          "title": "The weird and wonderful books Scientific American loved reading in 2026",
+          "link": "https://www.scientificamerican.com/podcast/episode/the-weird-and-wonderful-books-scientific-american-loved-reading-in-2026/",
+          "source": "Scientific American",
+          "summary": "From an artificial intelligence “god” to a T. rex named Snaggletooth—here are the books we couldn’t stop talking about in 2026",
+          "published": "2026-12-28T11:00:00+00:00",
+          "regional": false
+        },
         {
           "title": "AI medical advice can turn dangerous when patients push back",
           "link": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
@@ -98,6 +106,22 @@
           "regional": false
         },
         {
+          "title": "ZYX Technology pioneers AI-powered spatial design",
+          "link": "https://www.koreaherald.com/article/10983151",
+          "source": "The Korea Herald",
+          "summary": "ZYX Technology, a Korean AI digital twin specialist led by Chairman Choi Jong-bok, is transforming architectural drafting and spatial design through its proprietary artificial intelligence technologies.",
+          "published": "2026-12-29T06:15:55+00:00",
+          "regional": true
+        },
+        {
+          "title": "S. Korea vows to expand public access, narrow AI gaps through gov't-led AI service",
+          "link": "https://www.koreaherald.com/article/10982138",
+          "source": "The Korea Herald",
+          "summary": "South Korea plans to expand public access to artificial intelligence and narrow technology gaps across the population through its newly launched AI service, a chief presidential secretary said Monday.",
+          "published": "2026-12-28T10:23:13+00:00",
+          "regional": true
+        },
+        {
           "title": "Tencent restructures Hunyuan AI team, source says, amid ‘life and death’ race",
           "link": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
           "source": "South China Morning Post",
@@ -159,22 +183,6 @@
           "source": "South China Morning Post",
           "summary": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a major retreat in its China business as Washington…",
           "published": "2026-12-15T11:00:09+00:00",
-          "regional": true
-        },
-        {
-          "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
-          "link": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
-          "source": "South China Morning Post",
-          "summary": "DeepSeek’s newest open-weight AI model was trained using advanced chips from both Huawei Technologies and Nvidia, the Chinese artificial intelligence champion revealed on Monday.",
-          "published": "2026-12-14T15:20:44+00:00",
-          "regional": true
-        },
-        {
-          "title": "Good chance ‘major banks will get taken down’, says ‘godfather of AI’ Geoffrey Hinton",
-          "link": "https://www.scmp.com/tech/big-tech/article/3377923/good-chance-major-banks-will-get-taken-down-says-godfather-ai-geoffrey-hinton",
-          "source": "South China Morning Post",
-          "summary": "Advanced artificial intelligence could devise cyberattacks capable of bringing down major banks, Nobel laureate Geoffrey Hinton has warned, after concerns about AI’s ability to uncover weaknesses in widely used…",
-          "published": "2026-12-14T03:00:14+00:00",
           "regional": true
         }
       ]
@@ -290,12 +298,20 @@
           "regional": false
         },
         {
-          "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
-          "source": "ScienceDaily",
-          "summary": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals.",
-          "published": "2026-12-08T03:20:21+00:00",
-          "regional": false
+          "title": "Sealink brings homegrown innovation to chipmaking equipment",
+          "link": "https://www.koreaherald.com/article/10983159",
+          "source": "The Korea Herald",
+          "summary": "Sealink has developed and commercialized a sealing solution for semiconductor manufacturing equipment, offering a homegrown alternative to components traditionally sourced from overseas suppliers.",
+          "published": "2026-12-29T06:17:31+00:00",
+          "regional": true
+        },
+        {
+          "title": "S. Korea's chip boom set to extend into 2027, but challenges remain",
+          "link": "https://www.koreaherald.com/article/10982447",
+          "source": "The Korea Herald",
+          "summary": "South Korea's semiconductor industry is poised for another strong year in 2027, as the artificial intelligence boom continues to drive demand for memory chips.",
+          "published": "2026-12-29T00:30:57+00:00",
+          "regional": true
         },
         {
           "title": "SK On pushes back domestic battery plant expansion to end-2027",
@@ -303,22 +319,6 @@
           "source": "The Korea Herald",
           "summary": "South Korean battery maker SK On said Monday it has delayed its planned investment in expanding domestic production capacity by another year to the end of 2027, amid a prolonged downturn in the electric vehicle (EV)…",
           "published": "2026-12-28T08:48:00+00:00",
-          "regional": true
-        },
-        {
-          "title": "Korean retail margin debt rises yet again despite foreign chip selloff",
-          "link": "https://www.koreaherald.com/article/10980840",
-          "source": "The Korea Herald",
-          "summary": "Debt-funded stock investing is picking up again among Korean retail investors, whose borrowed money is flowing away from chipmakers and into a widening range of non-semiconductor sectors as foreign investors pare their…",
-          "published": "2026-12-27T02:28:28+00:00",
-          "regional": true
-        },
-        {
-          "title": "Why Korea is preparing to pull plug on leveraged chip ETFs",
-          "link": "https://www.koreaherald.com/article/10979832",
-          "source": "The Korea Herald",
-          "summary": "Six months ago, single-stock leveraged exchange-traded funds arrived on the Korean market amid a rush of investor enthusiasm, offering an amplified way to bet on the rally in semiconductor stocks.",
-          "published": "2026-12-25T07:00:00+00:00",
           "regional": true
         },
         {
@@ -368,14 +368,6 @@
           "summary": "The Fritz Haber Institute Director is honoured for her contributions to electrocatalysis and the use of CO2 as a raw material",
           "published": "2026-12-09T23:00:00+00:00",
           "regional": true
-        },
-        {
-          "title": "Algorithmic detection measures of child sexual abuse material concern privacy experts",
-          "link": "https://www.mpg.de/27128369/eu-trilogue-privacy-issues-related-to-csam-detection-algorithms",
-          "source": "Max Planck Society",
-          "summary": "Final negotiations of EU‘s legislative procedure: Experts in cybersecurity and privacy warn that algorithmic detection methods and chat control pose a threat to the privacy of innocent people",
-          "published": "2026-12-07T18:00:00+00:00",
-          "regional": true
         }
       ]
     },
@@ -400,14 +392,6 @@
           "summary": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable.",
           "published": "2026-12-17T05:50:58+00:00",
           "regional": false
-        },
-        {
-          "title": "Bengaluru start-up builds vast database linking DNA and protein data, open-sources key protein catalogues",
-          "link": "https://www.thehindu.com/news/cities/bangalore/bengaluru-start-up-builds-vast-database-linking-dna-and-protein-data-open-sources-key-protein-catalogues/article71799914.ece",
-          "source": "The Hindu",
-          "summary": "Database may support a range of molecular design applications, including designing better antibodies, gene-editing systems, drug delivery systems and enzymes for various applications, such as breaking down plastics",
-          "published": "2026-12-10T15:43:40+00:00",
-          "regional": true
         }
       ]
     },
@@ -570,6 +554,22 @@
       "accent": "#F0894E",
       "items": [
         {
+          "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+          "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+          "source": "NASA",
+          "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration.",
+          "published": "2026-12-28T20:58:44+00:00",
+          "regional": false
+        },
+        {
+          "title": "Six radar satellites join Italy’s IRIDE",
+          "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+          "source": "ESA",
+          "summary": "Six Nimbus SAR satellites have joined the IRIDE constellation. The satellites were launched on Vega-C from Europe’s Spaceport in French Guiana.",
+          "published": "2026-12-28T12:30:00+00:00",
+          "regional": false
+        },
+        {
           "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
           "link": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Science",
@@ -607,30 +607,6 @@
           "source": "BBC Science",
           "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
           "published": "2026-12-24T20:54:43+00:00",
-          "regional": false
-        },
-        {
-          "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-          "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-          "source": "NASA",
-          "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec.",
-          "published": "2026-12-23T22:42:08+00:00",
-          "regional": false
-        },
-        {
-          "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-          "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-          "source": "NASA",
-          "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet…",
-          "published": "2026-12-23T17:00:09+00:00",
-          "regional": false
-        },
-        {
-          "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-          "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-          "source": "NASA",
-          "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone.",
-          "published": "2026-12-23T16:02:41+00:00",
           "regional": false
         },
         {
@@ -722,6 +698,14 @@
           "regional": false
         },
         {
+          "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+          "source": "ScienceDaily",
+          "summary": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama.",
+          "published": "2026-12-15T11:21:03+00:00",
+          "regional": false
+        },
+        {
           "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
           "link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
           "source": "ScienceDaily",
@@ -762,11 +746,27 @@
           "regional": false
         },
         {
-          "title": "S. Korea's space, aerospace industry sales in 2025 up nearly 20% on-year: data",
-          "link": "https://www.koreaherald.com/article/10981704",
-          "source": "The Korea Herald",
-          "summary": "Sales at South Korea's space and aerospace companies rose 19.9 percent in 2025 from a year earlier, boosted by revenues generated from space projectiles, satellites and other aerospace manufacturing projects, industry…",
-          "published": "2026-12-28T04:47:54+00:00",
+          "title": "DJI captures 59% of global wearable camera market ahead of Osmo Nano 2 launch",
+          "link": "https://technode.com/2026/12/29/dji-captures-59-of-global-wearable-camera-market-ahead-of-osmo-nano-2-launch/",
+          "source": "TechNode",
+          "summary": "DJI captured 59% of global shipments in the detachable action camera segment in the 12 months through September 2026, becoming the world’s largest supplier of wearable cameras just a year after entering the category,…",
+          "published": "2026-12-29T06:19:53+00:00",
+          "regional": true
+        },
+        {
+          "title": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
+          "link": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
+          "source": "The Hindu",
+          "summary": "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the…",
+          "published": "2026-12-28T15:00:16+00:00",
+          "regional": true
+        },
+        {
+          "title": "Gaganyaan mission: ISRO conducts environ tests for Orbital Module",
+          "link": "https://www.thehindu.com/sci-tech/science/gaganyaan-mission-isro-conducts-environ-tests-for-orbital-module/article71865354.ece",
+          "source": "The Hindu",
+          "summary": "These tests confirm the integrated functioning of all systems under the various environmental conditions encountered during the launch and on-orbit phases",
+          "published": "2026-12-28T13:46:55+00:00",
           "regional": true
         },
         {
@@ -818,27 +818,11 @@
           "regional": true
         },
         {
-          "title": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
-          "link": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
-          "source": "The Hindu",
-          "summary": "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the…",
-          "published": "2026-12-19T01:13:55+00:00",
-          "regional": true
-        },
-        {
           "title": "Gaganyaan: ISRO conducts new test to validate design of main parachute",
           "link": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
           "source": "The Hindu",
           "summary": "The space agency said that the test conducted in Sheopur, Madhya Pradesh, was the first time that a two-stage reefing configuration was introduced in a parachute system in India",
           "published": "2026-12-16T03:59:50+00:00",
-          "regional": true
-        },
-        {
-          "title": "Resistance mounts to SpaceX Starmind megaconstellation of 1M satellites",
-          "link": "https://www.thehindu.com/sci-tech/science/resistance-mounts-to-spacex-starmind-megaconstellation-of-1m-satellites/article71798431.ece",
-          "source": "The Hindu",
-          "summary": "The International Astronomical Union has warned that Starmind could undermine billions of dollars’ worth of public investments in astronomical facilities worldwide",
-          "published": "2026-12-10T05:24:25+00:00",
           "regional": true
         }
       ]
@@ -849,6 +833,14 @@
       "tagline": "New telescopes, satellites, and discoveries across the cosmos.",
       "accent": "#B98CE0",
       "items": [
+        {
+          "title": "Strange distortions in cosmic light could unmask dark matter",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+          "source": "ScienceDaily",
+          "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects.",
+          "published": "2026-12-28T16:53:48+00:00",
+          "regional": false
+        },
         {
           "title": "The Moon may be hiding 100 million years of exploding stars",
           "link": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
@@ -911,14 +903,6 @@
           "source": "ScienceDaily",
           "summary": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars.",
           "published": "2026-12-21T11:10:21+00:00",
-          "regional": false
-        },
-        {
-          "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
-          "source": "ScienceDaily",
-          "summary": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe.",
-          "published": "2026-12-19T14:39:40+00:00",
           "regional": false
         },
         {
@@ -1095,14 +1079,6 @@
           "source": "Max Planck Society",
           "summary": "NASA has unveiled the first seven images from its Nancy Grace Roman Space Telescope. The observatory also carries technology developed by Max Planck researchers",
           "published": "2026-12-08T23:00:00+00:00",
-          "regional": true
-        },
-        {
-          "title": "The woman behind the telescope: Nancy Grace Roman",
-          "link": "https://www.mpg.de/27121397/nancy-grace-roman-the-woman-behind-the-telescope",
-          "source": "Max Planck Society",
-          "summary": "She had to fight hard to earn her place in astronomy. Today, a modern space telescope bears her name",
-          "published": "2026-12-07T23:00:00+00:00",
           "regional": true
         }
       ]
