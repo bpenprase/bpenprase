@@ -1,6 +1,6 @@
 ; ACP observing plan -- Nieves Observatory
-; Generated 2026-12-29 11:07 PST
-; Observing window starts 2026-12-29 18:22 PST  (LST 01:05:15)
+; Generated 2026-12-30 11:08 PST
+; Observing window starts 2026-12-30 18:22 PST  (LST 01:09:12)
 ; Targets sorted by RA from the western horizon eastward.
 
 #AUTOFOCUS
@@ -23,6 +23,14 @@ Neptune
 #filter r'
 Saturn
 #WAITINLIMITS 60
+
+; Supernova AT2026ahaw in none  Type CV  mag 14.0  z=n/a
+#posang 0
+#count 3,3
+#interval 300,300
+#binning 1,1
+#filter r',g'
+AT2026ahaw	00:35:16.317	+34:30:00.50
 
 ; Galaxy  mag 3.4  size 177.83'  Andromeda Galaxy
 #posang 0
