@@ -1,6 +1,6 @@
 ; ACP observing plan -- Nieves Observatory
-; Generated 2026-12-30 11:08 PST
-; Observing window starts 2026-12-30 18:22 PST  (LST 01:09:12)
+; Generated 2026-12-31 11:07 PST
+; Observing window starts 2026-12-31 18:24 PST  (LST 01:15:09)
 ; Targets sorted by RA from the western horizon eastward.
 
 #AUTOFOCUS
@@ -298,6 +298,14 @@ NGC 4038
 #binning 1,1,1,1
 #filter r',g',i',z'
 NGC 4039
+
+; Supernova 2026apxg in UGC 7236  Type II  mag 13.6  z=0.003162
+#posang 0
+#count 3,3
+#interval 300,300
+#binning 1,1
+#filter r',g'
+2026apxg	12:13:48.089	+24:16:01.93
 
 ; Galaxy  mag 9.8  size 5.04'  Coma Pinwheel,Virgo Cluster Pinwheel
 #posang 0
